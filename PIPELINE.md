@@ -31,3 +31,10 @@ One video, two audio tracks: English (Kokoro am_onyx, speed 0.9) + Hindi (Kokoro
 Each scene lasts the longer of the two narrations (ep2.mjs reads en_tim.json + hi_tim.json). On-screen text is bilingual (English + Hindi in Tiro Devanagari Hindi / Noto Sans Devanagari); no burned-in subtitles — upload captions_en.srt and captions_hi.srt instead.
 Audio: mix.py places each language's lines on the shared timeline, music ducked under the voice, then gain to -14 LUFS + limiter (no loudnorm: it lifts the music in pauses).
 Upload: main video with English audio; add the Hindi track in Studio > Languages > Add audio (Hindi). Fallback if that is not available: the Hindi-only version.
+
+## Daily automation (from 7 Dec 2026)
+Three episodes a day, published 09:30, 15:30, 21:30 IST. Each scheduled run builds ONE episode (the lowest number in ROADMAP.md that is not in STATUS.json "posted"), saves it under episodes/epNN/, uploads it, then updates STATUS.json.
+Build in a fresh session: clone this repo; `cd pipeline && npm i @napi-rs/canvas world-atlas topojson-client d3-geo @fontsource/inter @fontsource/playfair-display @fontsource/tiro-devanagari-hindi @fontsource/noto-sans-devanagari`;
+voice model: curl -L the two files from https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/ (kokoro-v1.0.onnx, voices-v1.0.bin); `pip install kokoro-onnx soundfile --break-system-packages`.
+Renderer template: pipeline/ep3.mjs (copy to epNN.mjs; change D2 path, EP, PAD, SITES, S scenes, icons). Voices: voice_gen_bilingual.py (en am_onyx speed 0.9; hi hm_omega HISPEED=1.0). Audio: mix.py then gain to -14 LUFS + alimiter. Video ≤ 5 min.
+Upload with Zapier YouTube "upload_video" using the raw GitHub URL of episodes/epNN/epNN.mp4 and connection_id above (never the default connection); then thumbnail (Canva export URL), Hindi localization (videos.update part=localizations), quiz-answer comment.
