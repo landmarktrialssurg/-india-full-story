@@ -1,0 +1,43 @@
+{
+ "ep": 3,
+ "key": "ep3",
+ "video": "/home/claude/ep3/video.mp4",
+ "title": "Bhimbetka: India's First Artists",
+ "title_hi": "भीमबेटका: भारत के पहले कलाकार",
+ "questions": [
+  {
+   "en": "Who painted these rocks, over 10,000 years ago?",
+   "hi": "10,000 साल से भी पहले, इन चट्टानों पर चित्र किसने बनाए?",
+   "vo": "Who painted these rocks, more than ten thousand years ago?",
+   "t": 9.0793625,
+   "cx": 480
+  },
+  {
+   "en": "How did they make colours, with no shops?",
+   "hi": "बिना दुकानों के, उन्होंने रंग कैसे बनाए?",
+   "vo": "How did they make their colours, with no shops at all?",
+   "t": 144.88490833333333,
+   "cx": 480
+  },
+  {
+   "en": "Why is one shelter called the Zoo Rock?",
+   "hi": "एक आश्रय को ज़ू रॉक क्यों कहते हैं?",
+   "vo": "Why is one shelter called the Zoo Rock?",
+   "t": 108.25070833333334,
+   "cx": 480
+  },
+  {
+   "en": "And who found them, from a moving train?",
+   "hi": "और इन्हें चलती ट्रेन से किसने खोजा?",
+   "vo": "And who discovered them, from a moving train?",
+   "t": 54.256908333333335,
+   "cx": 480
+  }
+ ],
+ "cta": {
+  "en": "Answered in Episode 3",
+  "hi": "जवाब एपिसोड 3 में",
+  "vo": "Find out in Episode three. Bhimbetka, India's first artists.",
+  "t": 3.2
+ }
+}

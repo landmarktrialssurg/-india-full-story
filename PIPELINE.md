@@ -38,3 +38,11 @@ Build in a fresh session: clone this repo; `cd pipeline && npm i @napi-rs/canvas
 voice model: curl -L the two files from https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/ (kokoro-v1.0.onnx, voices-v1.0.bin); `pip install kokoro-onnx soundfile --break-system-packages`.
 Renderer template: pipeline/ep3.mjs (copy to epNN.mjs; change D2 path, EP, PAD, SITES, S scenes, icons). Voices: voice_gen_bilingual.py (en am_onyx speed 0.9; hi hm_omega HISPEED=1.0). Audio: mix.py then gain to -14 LUFS + alimiter. Video ≤ 5 min.
 Upload with Zapier YouTube "upload_video" using the raw GitHub URL of episodes/epNN/epNN.mp4 and connection_id above (never the default connection); then thumbnail (Canva export URL), Hindi localization (videos.update part=localizations), quiz-answer comment.
+
+## Shorts (from 7 Dec 2026): calm question teasers, one per episode
+Ujjwal's brief: attractive but not haphazard; only ask questions that the episode answers; no overused whoosh/zap sounds.
+Format (pipeline/build_q.py + shorts_q_text.mjs, example spec pipeline/ep3.json): 9:16, ~20–30 s; 3–4 questions then a call to action.
+Each beat: one slow-zooming clip of the episode in a rounded gold-framed card (crop x offset `cx`: 480 for icon/fact scenes on the right, 240 for centred scenes) over a dark blurred background; "QUESTION n OF 4", the question in Playfair + Hindi below; "Answered in Episode N" at the bottom; soft fades only.
+Voice: Onyx (ENSPEED=0.95) reads the questions. Sound: soft ambient pad, a gentle chime per question, one low rise into the CTA. -14 LUFS.
+Never reveal the answers. Post the Short shortly before its episode, title "<question>? 🤔 #Shorts", description links the episode.
+Run from the pipeline folder: `node shorts_q_text.mjs` is called by build_q.py (it expects fonts in pipeline/node_modules; adjust the cwd in build_q.py).
