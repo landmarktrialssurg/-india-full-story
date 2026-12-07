@@ -6,31 +6,18 @@
  "posted": {
   "1": "Hp1rK7QwpVU",
   "2": "C0-Mo3IkaII",
-  "3": "ydj1c9c1V5M"
+  "3": "ydj1c9c1V5M",
+  "4": "6GDSBO8BHb4"
  },
- "built_not_posted": [
-  4
- ],
+ "built_not_posted": [],
  "shorts_posted": {
   "series": "4ihpePKfhUs",
   "ep1": "kK5Y0L2xWIg",
-  "ep2": "WdjJbGbIy8g"
+  "ep2": "WdjJbGbIy8g",
+  "ep3": "OmY7UE8GHtI",
+  "ep4": "ZynPia8TQKk"
  },
- "shorts_pending": [
-  {
-   "key": "ep3",
-   "file": "shorts/Short_ep3_questions_v2.mp4",
-   "title": "Who Painted These Rocks 10,000 Years Ago? 🤔 #Shorts",
-   "episode_link": "https://www.youtube.com/watch?v=ydj1c9c1V5M",
-   "note": "replaces old Short E5BpBIEW0nw (deleted)"
-  },
-  {
-   "key": "ep4",
-   "file": "shorts/Short_ep4_questions.mp4",
-   "title": "The Tiny Tools That Changed Everything? 🤔 #Shorts",
-   "episode_link": "(add Episode 4 link after it is published)"
-  }
- ],
+ "shorts_pending": [],
  "canva_thumbnail_designs": {
   "1": "DAHbo61inNM",
   "2": "DAHb0nfXxpk",
@@ -38,6 +25,7 @@
   "4": "DAHdDT6P7Ao"
  },
  "quiz_comments": {
-  "3": "UgxSj1ur9PxANPcbMUN4AaABAg"
+  "3": "UgxSj1ur9PxANPcbMUN4AaABAg",
+  "4": "UgzIflvYxUxEL3AB9px4AaABAg"
  }
 }
