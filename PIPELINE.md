@@ -33,7 +33,7 @@ Audio: mix.py places each language's lines on the shared timeline, music ducked 
 Upload: main video with English audio; add the Hindi track in Studio > Languages > Add audio (Hindi). Fallback if that is not available: the Hindi-only version.
 
 ## Daily automation (from 7 Dec 2026)
-Three episodes a day, published 09:30, 15:30, 21:30 IST. Each scheduled run builds ONE episode (the lowest number in ROADMAP.md that is not in STATUS.json "posted"), saves it under episodes/epNN/, uploads it, then updates STATUS.json.
+Two episodes a day, published 09:30 and 21:30 IST. Each scheduled run builds ONE episode (the lowest number in ROADMAP.md that is not in STATUS.json "posted"), saves it under episodes/epNN/, uploads it, then updates STATUS.json.
 Build in a fresh session: clone this repo; `cd pipeline && npm i @napi-rs/canvas world-atlas topojson-client d3-geo @fontsource/inter @fontsource/playfair-display @fontsource/tiro-devanagari-hindi @fontsource/noto-sans-devanagari`;
 voice model: curl -L the two files from https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/ (kokoro-v1.0.onnx, voices-v1.0.bin); `pip install kokoro-onnx soundfile --break-system-packages`.
 Renderer template: pipeline/ep3.mjs (copy to epNN.mjs; change D2 path, EP, PAD, SITES, S scenes, icons). Voices: voice_gen_bilingual.py (en am_onyx speed 0.9; hi hm_omega HISPEED=1.0). Audio: mix.py then gain to -14 LUFS + alimiter. Video ≤ 5 min.

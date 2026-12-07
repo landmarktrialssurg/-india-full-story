@@ -57,7 +57,7 @@ for (const variant of ['map', 'monogram']) {
   text(ctx, 'India: The Full Story', tx - 4, sy + 175, '128px Playfair', CREAM, { align: 'left', glow: 'rgba(227,180,95,0.6)', blur: 45 });
   ctx.fillStyle = GOLD; ctx.fillRect(tx, sy + 255, 160, 4);
   text(ctx, 'Prehistoric  ·  Ancient  ·  Medieval  ·  Mughal  ·  British', tx, sy + 305, 'italic 42px PlayfairI', GOLD, { align: 'left' });
-  text(ctx, 'NEW EPISODES DAILY  ·  9:30 AM  ·  3:30 PM  ·  9:30 PM IST', tx, sy + 375, '26px InterB', CREAM, { align: 'left', spacing: '5px' });
+  text(ctx, 'NEW EPISODES EVERY DAY  ·  9:30 AM & 9:30 PM IST', tx, sy + 375, '26px InterB', CREAM, { align: 'left', spacing: '5px' });
   // letterbox-style thin gold rules at safe-area edges (subtle)
   ctx.globalAlpha = .35; ctx.fillStyle = GOLD; ctx.fillRect(0, sy - 30, W, 2); ctx.fillRect(0, sy + 453, W, 2); ctx.globalAlpha = 1;
   fs.writeFileSync('brand/Banner_2560x1440.png', c.toBuffer('image/png'));
