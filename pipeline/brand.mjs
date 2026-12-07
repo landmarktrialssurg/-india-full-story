@@ -3,7 +3,7 @@ import { createCanvas, GlobalFonts } from '@napi-rs/canvas';
 import { geoMercator } from 'd3-geo';
 const F = 'node_modules/@fontsource/';
 const reg = (pkg, w, name, st = 'normal') => GlobalFonts.registerFromPath(`${F}${pkg}/files/${pkg}-latin-${w}-${st}.woff2`, name);
-reg('inter', 700, 'InterB'); reg('playfair-display', 700, 'Playfair'); reg('playfair-display', 400, 'PlayfairI', 'italic');
+reg('inter', 700, 'InterB'); GlobalFonts.registerFromPath('node_modules/@fontsource/noto-sans-devanagari/files/noto-sans-devanagari-devanagari-700-normal.woff2','NotoDevB'); reg('playfair-display', 700, 'Playfair'); reg('playfair-display', 400, 'PlayfairI', 'italic');
 const GOLD = '#e3b45f', CREAM = '#f3e6cc';
 const land = JSON.parse(fs.readFileSync('land.json'));
 const geo = { type: 'MultiPolygon', coordinates: [...land.main, ...land.lanka].map(r => [r]) };
@@ -53,11 +53,11 @@ for (const variant of ['map', 'monogram']) {
   ctx.strokeStyle = 'rgba(243,230,204,0.25)'; ctx.lineWidth = 3; ctx.setLineDash([14, 12]); ctx.beginPath(); ctx.moveTo(0, 560); ctx.bezierCurveTo(500, 520, 900, 470, 1250, 500); ctx.stroke(); ctx.setLineDash([]);
   const sx = W / 2 - 773, sy = H / 2 - 211; // safe area top-left (1546 x 423)
   const tx = sx + 60;
-  text(ctx, 'INDIAN HISTORY · FROM THE VERY BEGINNING', tx, sy + 62, '30px InterB', GOLD, { align: 'left', spacing: '9px' });
+  text(ctx, 'INDIAN HISTORY FROM THE BEGINNING  ·  ENGLISH + HINDI', tx, sy + 62, '28px InterB', GOLD, { align: 'left', spacing: '6px' });
   text(ctx, 'India: The Full Story', tx - 4, sy + 175, '128px Playfair', CREAM, { align: 'left', glow: 'rgba(227,180,95,0.6)', blur: 45 });
   ctx.fillStyle = GOLD; ctx.fillRect(tx, sy + 255, 160, 4);
   text(ctx, 'Prehistoric  ·  Ancient  ·  Medieval  ·  Mughal  ·  British', tx, sy + 305, 'italic 42px PlayfairI', GOLD, { align: 'left' });
-  text(ctx, 'NEW EPISODES EVERY MONDAY & THURSDAY', tx, sy + 375, '26px InterB', CREAM, { align: 'left', spacing: '7px' });
+  text(ctx, 'NEW EPISODES DAILY  ·  9:30 AM  ·  3:30 PM  ·  9:30 PM IST', tx, sy + 375, '26px InterB', CREAM, { align: 'left', spacing: '5px' });
   // letterbox-style thin gold rules at safe-area edges (subtle)
   ctx.globalAlpha = .35; ctx.fillStyle = GOLD; ctx.fillRect(0, sy - 30, W, 2); ctx.fillRect(0, sy + 453, W, 2); ctx.globalAlpha = 1;
   fs.writeFileSync('brand/Banner_2560x1440.png', c.toBuffer('image/png'));
