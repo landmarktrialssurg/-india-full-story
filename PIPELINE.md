@@ -46,3 +46,8 @@ Each beat: one slow-zooming clip of the episode in a rounded gold-framed card (c
 Voice: Onyx (ENSPEED=0.95) reads the questions. Sound: soft ambient pad, a gentle chime per question, one low rise into the CTA. -14 LUFS.
 Never reveal the answers. Post the Short shortly before its episode, title "<question>? 🤔 #Shorts", description links the episode.
 Run from the pipeline folder: `node shorts_q_text.mjs` is called by build_q.py (it expects fonts in pipeline/node_modules; adjust the cwd in build_q.py).
+
+## Upload route (from 8 Dec 2026)
+1. Zapier YouTube upload_video (connection 02ae6a33-dd23-8e59-afba-1e59553f57c6 only), one retry after 10 min if "throttled".
+2. If that fails: vidIQ (channel UCT0rRfdaL2x4Rni2hyN4Vgg connected, canPublish true): vidiq_video_upload from the raw GitHub URL → vidiq_social_post_draft_create (YOUTUBE, categoryId 27, public) → vidiq_social_post_publish. YouTube posting through vidIQ costs no credits. Custom thumbnails through vidIQ need a phone-verified channel.
+3. Thumbnail, Hindi localisation, quiz comment and Short-description link still go through Zapier API requests (these were not throttled).
