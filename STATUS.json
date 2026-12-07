@@ -11,14 +11,16 @@
  "built_not_posted": [],
  "shorts_posted": {
   "series": "4ihpePKfhUs",
-  "ep1": "kK5Y0L2xWIg"
+  "ep1": "kK5Y0L2xWIg",
+  "ep2": "WdjJbGbIy8g"
  },
- "shorts_pending": [
-  "shorts/Short_ep2.mp4"
- ],
+ "shorts_pending": [],
  "canva_thumbnail_designs": {
   "1": "DAHbo61inNM",
   "2": "DAHb0nfXxpk",
   "3": "DAHc-JXTHzk"
+ },
+ "quiz_comments": {
+  "3": "UgxSj1ur9PxANPcbMUN4AaABAg"
  }
 }
