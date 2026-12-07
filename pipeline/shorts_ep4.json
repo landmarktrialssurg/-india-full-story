@@ -1,0 +1,43 @@
+{
+ "ep": 4,
+ "key": "ep4",
+ "video": "/home/claude/ep4/video.mp4",
+ "title": "The Middle Stone Age",
+ "title_hi": "मध्य पाषाण काल",
+ "questions": [
+  {
+   "en": "What tiny tools changed everything?",
+   "hi": "किन छोटे औज़ारों ने सब कुछ बदल दिया?",
+   "vo": "What tiny tools, no bigger than a fingernail, changed everything?",
+   "t": 31.5,
+   "cx": 480
+  },
+  {
+   "en": "Which animal may have been our first friend?",
+   "hi": "कौन-सा जानवर शायद हमारा पहला दोस्त था?",
+   "vo": "Which animal may have been humanity's first friend?",
+   "t": 113.5,
+   "cx": 480
+  },
+  {
+   "en": "What was found in ancient graves in Uttar Pradesh?",
+   "hi": "उत्तर प्रदेश की प्राचीन क़ब्रों में क्या मिला?",
+   "vo": "What was found in ancient graves in Uttar Pradesh?",
+   "t": 128.8,
+   "cx": 480
+  },
+  {
+   "en": "Where were India's first tamed sheep and goats found?",
+   "hi": "भारत की पहली पालतू भेड़-बकरियाँ कहाँ मिलीं?",
+   "vo": "And where were some of India's first tamed sheep and goats found?",
+   "t": 85.0,
+   "cx": 480
+  }
+ ],
+ "cta": {
+  "en": "Answered in Episode 4",
+  "hi": "जवाब एपिसोड 4 में",
+  "vo": "Find out in Episode four. The Middle Stone Age.",
+  "t": 3.2
+ }
+}
