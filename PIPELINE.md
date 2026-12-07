@@ -51,3 +51,13 @@ Run from the pipeline folder: `node shorts_q_text.mjs` is called by build_q.py (
 1. Zapier YouTube upload_video (connection 02ae6a33-dd23-8e59-afba-1e59553f57c6 only), one retry after 10 min if "throttled".
 2. If that fails: vidIQ (channel UCT0rRfdaL2x4Rni2hyN4Vgg connected, canPublish true): vidiq_video_upload from the raw GitHub URL → vidiq_social_post_draft_create (YOUTUBE, categoryId 27, public) → vidiq_social_post_publish. YouTube posting through vidIQ costs no credits. Custom thumbnails through vidIQ need a phone-verified channel.
 3. Thumbnail, Hindi localisation, quiz comment and Short-description link still go through Zapier API requests (these were not throttled).
+
+## Reach rules (from 8 Dec 2026)
+- **Every episode goes out with its own question Short.** Never publish an episode without its Short; the Short links the episode, and the episode description links the Short-friendly playlist.
+- **Playlists:** add every episode to "All Episodes in Order" (STATUS.json playlists.all_in_order) and to its era playlist. Stone Age episodes → playlists.stone_age. When a new era starts (Indus Valley, Vedic, Mahajanapadas, Mauryas …), create a public era playlist titled "<Era> | <Hindi> | UPSC Ancient/Medieval/Modern History", record its id in STATUS.json, and use it from then on. Add each episode's Short to the era playlist too is NOT needed.
+- **Search-friendly titles:** lead with the searchable topic name, then the hook, then "| India: The Full Story Ep N". Keep under 100 characters. Tags always include "UPSC history" plus the era and key site/ruler names, in English and Hindi.
+- **Description:** after the summary add "📝 Quick revision (UPSC/SSC):" with 3–4 one-line facts from the episode, and a line "▶️ Watch the full series in order: https://www.youtube.com/playlist?list=<all_in_order>".
+- **Hook first:** open the episode with the narrated hook line, then a short 3-second brand sting (LEAD ≈ 3 s, not 6.5 s).
+- **Thumbnail test:** make one alternative thumbnail in Canva (different 3–4 word text, same art) and send Ujjwal its Canva link so he can run YouTube Studio "Test & compare".
+- **Comments:** every run reads new comments on the 5 latest videos and replies (as the channel) to genuine questions, quiz answers and praise: short, warm, in the commenter's language, facts only. Skip spam, abuse and political arguments; never reply to our own comments; one reply per comment.
+- **Extra fact Shorts:** on Wednesday and Saturday, the morning run also makes a 20–30 s "Did you know?" Short (calm style, one surprising fact from any posted episode, not the quiz answers) and posts it right after the episode; it links that episode.
