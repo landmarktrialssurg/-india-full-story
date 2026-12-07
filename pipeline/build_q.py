@@ -15,7 +15,13 @@ for i, (png, ts, cx) in enumerate(beats):
           f"[2:v]format=gray[m];[cl][m]alphamerge[clr];"
           f"[bg][clr]overlay=60:880[v1];[1:v]format=rgba[tx];[v1][tx]overlay=0:0,"
           f"fade=in:st=0:d=0.45,fade=out:st={d-0.4:.2f}:d=0.4,format=yuv420p[v]")
-    run(['-ss', f'{ts:.2f}', '-t', f'{d:.3f}', '-i', spec['video'], '-loop', '1', '-t', f'{d:.3f}', '-i', png, '-loop', '1', '-t', f'{d:.3f}', '-i', f'{work}/mask.png',
+    is_cta = (i == len(beats) - 1)
+    if is_cta:  # hold the title card as a still so the slow zoom stays centred on it
+        run(['-ss', f'{ts:.2f}', '-i', spec['video'], '-frames:v', '1', f'{work}/cta_frame.png'])
+        src = ['-loop', '1', '-t', f'{d:.3f}', '-i', f'{work}/cta_frame.png']
+    else:
+        src = ['-ss', f'{ts:.2f}', '-t', f'{d:.3f}', '-i', spec['video']]
+    run(src + ['-loop', '1', '-t', f'{d:.3f}', '-i', png, '-loop', '1', '-t', f'{d:.3f}', '-i', f'{work}/mask.png',
          '-filter_complex', fc, '-map', '[v]', '-frames:v', str(nf), '-r', '30', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-an', out])
     parts.append(out); t += nf / 30
 D = t
