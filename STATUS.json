@@ -46,6 +46,9 @@
   "upload_route": "zapier"
  },
  "in_progress": {
-  "6": "Being built and posted at 21:30 IST on 8 Dec by Ujjwal's chat session (he approved it). Scheduled runs: do not build or upload Episode 6."
+  "6": "Uploaded and scheduled by Ujjwal's chat session: episode nXFzlFQ2et8 (public 21:30 IST, via vidIQ), Short rgN_RE1zAKk (public 21:05 IST). Scheduled runs: do not build or upload Episode 6; the chat session finishes it at 21:36."
+ },
+ "thumbnails_local": {
+  "6": "episodes/ep06/ep06_thumb.jpg (alt: ep06_thumb_alt.jpg); Canva AI quota was used up on 8 Dec"
  }
 }
