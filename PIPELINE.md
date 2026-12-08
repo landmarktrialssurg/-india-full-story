@@ -51,6 +51,7 @@ Run from the pipeline folder: `node shorts_q_text.mjs` is called by build_q.py (
 1. Zapier YouTube upload_video (connection 02ae6a33-dd23-8e59-afba-1e59553f57c6 only), one retry after 10 min if "throttled".
 2. If that fails: vidIQ (channel UCT0rRfdaL2x4Rni2hyN4Vgg connected, canPublish true): vidiq_video_upload from the raw GitHub URL → vidiq_social_post_draft_create (YOUTUBE, categoryId 27, public) → vidiq_social_post_publish. YouTube posting through vidIQ costs no credits. Custom thumbnails through vidIQ need a phone-verified channel.
 3. Thumbnail, Hindi localisation, quiz comment and Short-description link still go through Zapier API requests (these were not throttled).
+4. IMPORTANT (8 Dec 2026): the direct Zapier YouTube tools (youtube_upload_video, youtube_make_api_*_request) run on the DEFAULT connection = Landmark Trials channel; an X-Zapier-Connection-Id header does NOT switch accounts. Always call execute_zapier_write_action / execute_zapier_read_action with selected_api YouTubeV4CLIAPI, connection_id 02ae6a33-dd23-8e59-afba-1e59553f57c6 (upload_video, upload_video_thumbnail, _zap_raw_request with tool_name youtube_make_api_mutating_request).
 
 ## Reach rules (from 8 Dec 2026)
 - **Every episode goes out with its own question Short.** Never publish an episode without its Short; the Short links the episode, and the episode description links the Short-friendly playlist.
