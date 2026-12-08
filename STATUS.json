@@ -9,7 +9,9 @@
   "3": "ydj1c9c1V5M",
   "4": "6GDSBO8BHb4"
  },
- "built_not_posted": [],
+ "built_not_posted": [
+  5
+ ],
  "shorts_posted": {
   "series": "4ihpePKfhUs",
   "ep1": "kK5Y0L2xWIg",
@@ -17,12 +19,15 @@
   "ep3": "OmY7UE8GHtI",
   "ep4": "ZynPia8TQKk"
  },
- "shorts_pending": [],
+ "shorts_pending": [
+  "ep5 (shorts/Short_ep5_questions.mp4)"
+ ],
  "canva_thumbnail_designs": {
   "1": "DAHbo61inNM",
   "2": "DAHb0nfXxpk",
   "3": "DAHc-JXTHzk",
-  "4": "DAHdDT6P7Ao"
+  "4": "DAHdDT6P7Ao",
+  "5": "DAHdGjfaXbc"
  },
  "quiz_comments": {
   "3": "UgxSj1ur9PxANPcbMUN4AaABAg",
@@ -31,5 +36,13 @@
  "playlists": {
   "all_in_order": "PLY_QE-2Q_8yg",
   "stone_age": "PLElYDiVyyvK4"
+ },
+ "canva_thumbnail_alt_designs": {
+  "5": "DAHdGhqpiYU"
+ },
+ "replied_comments": [],
+ "last_run": {
+  "date": "2026-12-08 09:30 IST slot",
+  "result": "Ep5 + Short built and pushed; uploads blocked by the run's permission check (Zapier upload_video and vidIQ import refused without live approval). Nothing posted. Ep5 MP4 is already imported into vidIQ (uploadId 73cbd36e-a83d-4455-82fe-6561178c4061), no draft created."
  }
 }
