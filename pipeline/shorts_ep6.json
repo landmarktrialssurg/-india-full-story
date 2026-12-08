@@ -1,0 +1,43 @@
+{
+ "ep": 6,
+ "key": "ep6",
+ "video": "/home/claude/ep6/video.mp4",
+ "title": "Neolithic Villages",
+ "title_hi": "नवपाषाण गाँव",
+ "questions": [
+  {
+   "en": "Why did people in Kashmir live underground?",
+   "hi": "कश्मीर के लोग ज़मीन के नीचे क्यों रहते थे?",
+   "vo": "Why did people in Kashmir once live underground?",
+   "t": 78.4,
+   "cx": 480
+  },
+  {
+   "en": "Who was buried with their dogs?",
+   "hi": "किसे उनके कुत्तों के साथ दफ़नाया गया?",
+   "vo": "Who was buried with their dogs, five thousand years ago?",
+   "t": 104.6,
+   "cx": 480
+  },
+  {
+   "en": "What did they use when there was no stone?",
+   "hi": "जब पत्थर नहीं था, तो उन्होंने क्या इस्तेमाल किया?",
+   "vo": "What did villagers use, where there was almost no stone?",
+   "t": 143.6,
+   "cx": 480
+  },
+  {
+   "en": "How old is India's earliest rice?",
+   "hi": "भारत का सबसे पुराना धान कितना पुराना है?",
+   "vo": "And how old is some of India's earliest rice?",
+   "t": 165.9,
+   "cx": 480
+  }
+ ],
+ "cta": {
+  "en": "Answered in Episode 6",
+  "hi": "जवाब एपिसोड 6 में",
+  "vo": "Find out in Episode six. Neolithic villages.",
+  "t": 8.3
+ }
+}
