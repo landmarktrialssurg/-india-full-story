@@ -8,7 +8,8 @@
   "2": "C0-Mo3IkaII",
   "3": "ydj1c9c1V5M",
   "4": "6GDSBO8BHb4",
-  "5": "Rt26YhGbtnM"
+  "5": "Rt26YhGbtnM",
+  "6": "nXFzlFQ2et8"
  },
  "built_not_posted": [],
  "shorts_posted": {
@@ -17,7 +18,8 @@
   "ep2": "WdjJbGbIy8g",
   "ep3": "OmY7UE8GHtI",
   "ep4": "ZynPia8TQKk",
-  "ep5": "kBhYCQbmCjg"
+  "ep5": "kBhYCQbmCjg",
+  "ep6": "rgN_RE1zAKk"
  },
  "shorts_pending": [],
  "canva_thumbnail_designs": {
@@ -30,7 +32,8 @@
  "quiz_comments": {
   "3": "UgxSj1ur9PxANPcbMUN4AaABAg",
   "4": "UgweYWVswB4-voSiRIF4AaABAg",
-  "5": "UgzPurbIzJZFDZBWvBF4AaABAg"
+  "5": "UgzPurbIzJZFDZBWvBF4AaABAg",
+  "6": "UgzoJKtPWGOLC9mHeZx4AaABAg"
  },
  "playlists": {
   "all_in_order": "PLY_QE-2Q_8yg",
@@ -45,10 +48,11 @@
   "result": "Ep5 + Short posted via Zapier (connection 02ae6a33) at ~14:00 IST after Ujjwal approved live; scheduled 09:30 slot was missed because the permission check blocked uploads without live approval. Thumbnail, Hindi localization, quiz comment, Short link, playlists all_in_order + stone_age done.",
   "upload_route": "zapier"
  },
- "in_progress": {
-  "6": "Uploaded and scheduled by Ujjwal's chat session: episode nXFzlFQ2et8 (public 21:30 IST, via vidIQ), Short rgN_RE1zAKk (public 21:05 IST). Scheduled runs: do not build or upload Episode 6; the chat session finishes it at 21:36."
- },
+ "in_progress": {},
  "thumbnails_local": {
   "6": "episodes/ep06/ep06_thumb.jpg (alt: ep06_thumb_alt.jpg); Canva AI quota was used up on 8 Dec"
+ },
+ "upload_routes": {
+  "6": "episode via vidIQ (Zapier throttled), Short via Zapier"
  }
 }
