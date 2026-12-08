@@ -2,7 +2,7 @@
 import json, subprocess, sys, os, re
 spec = json.load(open(sys.argv[1])); VO = sys.argv[2]; tim = json.load(open(sys.argv[3])); OUT = sys.argv[4]
 key = spec['key']; work = f'work_{key}'; os.makedirs(work, exist_ok=True)
-subprocess.run(['node', 'shorts_q_text.mjs', os.path.abspath(sys.argv[1]), os.path.abspath(work)], cwd='/home/claude/ep1', check=True)
+subprocess.run(['node', 'shorts_q_text.mjs', os.path.abspath(sys.argv[1]), os.path.abspath(work)], cwd=os.path.dirname(os.path.abspath(__file__)), check=True)
 def run(a): subprocess.run(['ffmpeg', '-y', '-loglevel', 'error'] + a, check=True)
 beats = [(f'{work}/q{i}.png', q['t'], q.get('cx', 240)) for i, q in enumerate(spec['questions'])] + [(f'{work}/cta.png', spec['cta']['t'], spec['cta'].get('cx', 240))]
 parts, starts, t = [], [], 0.0

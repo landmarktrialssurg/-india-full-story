@@ -1,0 +1,43 @@
+{
+ "ep": 5,
+ "key": "ep5",
+ "video": "/home/claude/ep5/video.mp4",
+ "title": "Mehrgarh",
+ "title_hi": "मेहरगढ़",
+ "questions": [
+  {
+   "en": "Who drilled into teeth thousands of years ago?",
+   "hi": "हज़ारों साल पहले दाँतों में छेद किसने किया?",
+   "vo": "Who drilled into living people's teeth, thousands of years ago?",
+   "t": 1.4,
+   "cx": 480
+  },
+  {
+   "en": "How old is this village, really?",
+   "hi": "यह गाँव असल में कितना पुराना है?",
+   "vo": "How old is this ancient village, really? Even the experts disagree.",
+   "t": 60.13,
+   "cx": 240
+  },
+  {
+   "en": "Where did its precious blue stones come from?",
+   "hi": "इसके क़ीमती नीले पत्थर कहाँ से आए?",
+   "vo": "Where did its precious blue stones come from?",
+   "t": 159.8,
+   "cx": 480
+  },
+  {
+   "en": "Did farming begin here, or come from the west?",
+   "hi": "खेती यहीं शुरू हुई, या पश्चिम से आई?",
+   "vo": "And did farming begin here, or arrive from the west?",
+   "t": 118.63,
+   "cx": 240
+  }
+ ],
+ "cta": {
+  "en": "Answered in Episode 5",
+  "hi": "जवाब एपिसोड 5 में",
+  "vo": "Find out in Episode five. Mehrgarh, the first farmers.",
+  "t": 10.65
+ }
+}
