@@ -44,5 +44,8 @@
   "date": "2026-12-08",
   "result": "Ep5 + Short posted via Zapier (connection 02ae6a33) at ~14:00 IST after Ujjwal approved live; scheduled 09:30 slot was missed because the permission check blocked uploads without live approval. Thumbnail, Hindi localization, quiz comment, Short link, playlists all_in_order + stone_age done.",
   "upload_route": "zapier"
+ },
+ "in_progress": {
+  "6": "Being built and posted at 21:30 IST on 8 Dec by Ujjwal's chat session (he approved it). Scheduled runs: do not build or upload Episode 6."
  }
 }
