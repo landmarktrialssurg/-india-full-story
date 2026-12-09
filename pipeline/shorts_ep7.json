@@ -1,0 +1,43 @@
+{
+ "ep": 7,
+ "key": "ep7",
+ "video": "/home/claude/ep7/video.mp4",
+ "title": "The Copper Age",
+ "title_hi": "ताम्र-पाषाण युग",
+ "questions": [
+  {
+   "en": "Which ancient town was named after copper?",
+   "hi": "कौन-सा प्राचीन नगर ताँबे के नाम पर था?",
+   "vo": "Which ancient Indian town was named after copper?",
+   "t": 76.0,
+   "cx": 480
+  },
+  {
+   "en": "Which village hid behind a mud wall and a ditch?",
+   "hi": "कौन-सा गाँव मिट्टी की दीवार और खाई के पीछे था?",
+   "vo": "Which Copper Age village hid behind a mud wall and a ditch?",
+   "t": 154.0,
+   "cx": 480
+  },
+  {
+   "en": "Who made India's mysterious bronze chariot?",
+   "hi": "भारत का रहस्यमय काँसे का रथ किसने बनाया?",
+   "vo": "Who made India's mysterious bronze chariot?",
+   "t": 179.3,
+   "cx": 480
+  },
+  {
+   "en": "Which pottery is the richest of the Copper Age?",
+   "hi": "ताम्र-पाषाण युग के सबसे समृद्ध बर्तन कौन-से?",
+   "vo": "And which pottery is called the richest of the Copper Age?",
+   "t": 38.2,
+   "cx": 240
+  }
+ ],
+ "cta": {
+  "en": "Answered in Episode 7",
+  "hi": "जवाब एपिसोड 7 में",
+  "vo": "Find out in Episode seven. The Copper Age.",
+  "t": 8.3
+ }
+}

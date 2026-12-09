@@ -1,0 +1,33 @@
+{
+ "ep": 6,
+ "key": "fact1",
+ "video": "/home/claude/-india-full-story/episodes/ep06/ep06.mp4",
+ "title": "Neolithic Villages",
+ "title_hi": "नवपाषाण गाँव",
+ "footer": "FROM EPISODE 6 · NEOLITHIC VILLAGES",
+ "footer_hi": "एपिसोड 6 से · नवपाषाण गाँव",
+ "questions": [
+  {
+   "k": "DID YOU KNOW?",
+   "en": "In Kashmir, people were buried with their dogs",
+   "hi": "कश्मीर में लोगों को उनके कुत्तों के साथ दफ़नाया गया",
+   "vo": "Did you know? Around four thousand years ago, at Burzahom in Kashmir, some people were buried along with their dogs.",
+   "t": 104.3,
+   "cx": 480
+  },
+  {
+   "k": "AND THERE'S MORE",
+   "en": "A stone carving there shows hunters with a dog",
+   "hi": "वहाँ एक पत्थर पर शिकारियों के साथ कुत्ते का चित्र है",
+   "vo": "A stone engraving found there even shows a hunting scene, with hunters and a dog at their side.",
+   "t": 109.6,
+   "cx": 480
+  }
+ ],
+ "cta": {
+  "en": "From Episode 6",
+  "hi": "एपिसोड 6 से",
+  "vo": "See the full story in Episode six of India, the Full Story. Neolithic villages.",
+  "t": 8.3
+ }
+}

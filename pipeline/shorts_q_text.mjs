@@ -20,12 +20,12 @@ function base(x) {
 function hi(x, s, y, px, col) { x.font = `${px}px Tiro`; x.fillStyle = col; x.fillText(s, W / 2, y); }
 spec.questions.forEach((q, i) => {
   const c = createCanvas(W, H), x = c.getContext('2d'); base(x);
-  x.font = '24px InterB'; x.letterSpacing = '7px'; x.fillStyle = GOLD; x.fillText(`QUESTION ${i + 1} OF ${spec.questions.length}`, W / 2, 330); x.letterSpacing = '0px';
+  x.font = '24px InterB'; x.letterSpacing = '7px'; x.fillStyle = GOLD; x.fillText(q.k ?? `QUESTION ${i + 1} OF ${spec.questions.length}`, W / 2, 330); x.letterSpacing = '0px';
   x.font = '72px Playfair'; const L = wrap(x, q.en, 940); const y0 = 450 + (L.length === 2 ? 0 : 40);
   L.forEach((s, k) => { x.save(); x.shadowColor = 'rgba(0,0,0,0.8)'; x.shadowBlur = 18; x.fillStyle = CREAM; x.fillText(s, W / 2, y0 + k * 92); x.restore(); });
   x.font = '46px Tiro'; const LH = wrap(x, q.hi, 940); LH.forEach((s, k) => hi(x, s, y0 + L.length * 92 + 20 + k * 62, 46, GOLD));
-  x.font = '24px InterB'; x.letterSpacing = '6px'; x.fillStyle = 'rgba(243,230,204,0.75)'; x.fillText(`ANSWERED IN EPISODE ${spec.ep}`, W / 2, 1560); x.letterSpacing = '0px';
-  x.font = '30px NotoDev'; x.fillStyle = 'rgba(227,180,95,0.85)'; x.fillText(`जवाब एपिसोड ${spec.ep} में`, W / 2, 1610);
+  x.font = '24px InterB'; x.letterSpacing = '6px'; x.fillStyle = 'rgba(243,230,204,0.75)'; x.fillText(spec.footer ?? `ANSWERED IN EPISODE ${spec.ep}`, W / 2, 1560); x.letterSpacing = '0px';
+  x.font = '30px NotoDev'; x.fillStyle = 'rgba(227,180,95,0.85)'; x.fillText(spec.footer_hi ?? `जवाब एपिसोड ${spec.ep} में`, W / 2, 1610);
   fs.writeFileSync(`${out}/q${i}.png`, c.toBuffer('image/png'));
 });
 { const c = createCanvas(W, H), x = c.getContext('2d'); base(x);
