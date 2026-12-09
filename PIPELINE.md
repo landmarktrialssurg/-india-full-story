@@ -62,3 +62,13 @@ Run from the pipeline folder: `node shorts_q_text.mjs` is called by build_q.py (
 - **Thumbnail test:** make one alternative thumbnail in Canva (different 3–4 word text, same art) and send Ujjwal its Canva link so he can run YouTube Studio "Test & compare".
 - **Comments:** every run reads new comments on the 5 latest videos and replies (as the channel) to genuine questions, quiz answers and praise: short, warm, in the commenter's language, facts only. Skip spam, abuse and political arguments; never reply to our own comments; one reply per comment.
 - **Extra fact Shorts:** on Wednesday and Saturday, the morning run also makes a 20–30 s "Did you know?" Short (calm style, one surprising fact from any posted episode, not the quiz answers) and posts it right after the episode; it links that episode.
+
+## Cover (thumbnail) rule (from 9 Dec 2026, Ujjwal)
+Every cover must look like the covers of Episodes 1–4, with colour grading as close as possible to the Episode 1 cover (Canva DAHbo61inNM): near-black background, warm amber/gold light, high contrast, painted/photoreal art (never flat vector drawings).
+How to make it (no Canva AI design credits needed):
+1. Art: Canva generate-image, prompt ending "cinematic, near-black background, warm amber and gold light, high contrast, painterly-photoreal, left third dark and empty for title text, no text".
+2. Copy the template design DAHdPY7mKxA (Episode 7 cover, built from the Episode 1 cover) with copy-design.
+3. read-design with open_transaction, then edit-design: update_fill on the full-page image element (…-LBbBcqqRcB5fsHJp) with the new art; replace_text "ep N" in the gold badge (…-LBQ7t8375lr9Vvr1); two-line title in the same heavy condensed font: line 1 gold #ffbd3c (…-LBCP52FHSVJ5hC9R), line 2 white (…-LB1CyzzVz3FJ1gnV), 1–3 words each, all caps style, a question or a hook.
+4. Grade: the full-page warm overlay (…-LBMHKh57PspFKGD3) stays #3a1a02 at 0.35 for warm art; for cool/blue art use #5a2a04 at 0.5. The six stepped dark rectangles make the left-side fade: keep them.
+5. Look at the thumbnail, commit, export JPG 1280×720, and set it on YouTube with Zapier upload_video_thumbnail using the export URL (Zapier can fetch it). Record the design id in STATUS.json canva_thumbnail_designs.
+If Canva generate-image is out of credits, say so in the run message and reuse the closest earlier art rather than drawing a vector cover.

@@ -30,7 +30,9 @@
   "2": "DAHb0nfXxpk",
   "3": "DAHc-JXTHzk",
   "4": "DAHdDT6P7Ao",
-  "5": "DAHdGjfaXbc"
+  "5": "DAHdGjfaXbc",
+  "6": "DAHdPd3U7rs",
+  "7": "DAHdPY7mKxA"
  },
  "quiz_comments": {
   "3": "UgxSj1ur9PxANPcbMUN4AaABAg",
@@ -53,10 +55,6 @@
   "upload_route": "zapier"
  },
  "in_progress": {},
- "thumbnails_local": {
-  "6": "episodes/ep06/ep06_thumb.jpg (alt: ep06_thumb_alt.jpg); Canva AI quota was used up on 8 Dec",
-  "7": "episodes/ep07/ep07_thumb.jpg (set on YouTube; alt: ep07_thumb_alt.jpg); Canva create-design quota exceeded on 9 Dec, Canva art MAHdMgyYoWw generated but not usable at full size"
- },
  "upload_routes": {
   "6": "episode via vidIQ (Zapier throttled), Short via Zapier",
   "7": "episode, question Short and fact Short all via Zapier (connection 02ae6a33)"
@@ -66,5 +64,6 @@
    "all_in_order",
    "stone_age"
   ]
- }
+ },
+ "thumbnail_template": "DAHdPY7mKxA"
 }
