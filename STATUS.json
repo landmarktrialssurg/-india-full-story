@@ -21,7 +21,8 @@
   "ep4": "ZynPia8TQKk",
   "ep5": "kBhYCQbmCjg",
   "ep6": "rgN_RE1zAKk",
-  "ep7": "PbiHyIYjmfg"
+  "ep7": "PbiHyIYjmfg",
+  "fact1_ep6_dogs": "yuljWZkNq6I"
  },
  "shorts_pending": [],
  "canva_thumbnail_designs": {
@@ -35,7 +36,8 @@
   "3": "UgxSj1ur9PxANPcbMUN4AaABAg",
   "4": "UgweYWVswB4-voSiRIF4AaABAg",
   "5": "UgzPurbIzJZFDZBWvBF4AaABAg",
-  "6": "UgzoJKtPWGOLC9mHeZx4AaABAg"
+  "6": "UgzoJKtPWGOLC9mHeZx4AaABAg",
+  "7": "Ugwvb-4ywR2GN5xGgEx4AaABAg"
  },
  "playlists": {
   "all_in_order": "PLY_QE-2Q_8yg",
@@ -46,15 +48,23 @@
  },
  "replied_comments": [],
  "last_run": {
-  "date": "2026-12-08",
-  "result": "Ep5 + Short posted via Zapier (connection 02ae6a33) at ~14:00 IST after Ujjwal approved live; scheduled 09:30 slot was missed because the permission check blocked uploads without live approval. Thumbnail, Hindi localization, quiz comment, Short link, playlists all_in_order + stone_age done.",
+  "date": "2026-12-09",
+  "result": "Ep7 (Copper Age) published 09:30 IST via Zapier; question Short PbiHyIYjmfg at 09:00; Wednesday fact Short yuljWZkNq6I right after. Thumbnail, Hindi localization, quiz comment, Short link, playlists all_in_order + stone_age done. 0 new viewer comments to answer.",
   "upload_route": "zapier"
  },
  "in_progress": {},
  "thumbnails_local": {
-  "6": "episodes/ep06/ep06_thumb.jpg (alt: ep06_thumb_alt.jpg); Canva AI quota was used up on 8 Dec"
+  "6": "episodes/ep06/ep06_thumb.jpg (alt: ep06_thumb_alt.jpg); Canva AI quota was used up on 8 Dec",
+  "7": "episodes/ep07/ep07_thumb.jpg (set on YouTube; alt: ep07_thumb_alt.jpg); Canva create-design quota exceeded on 9 Dec, Canva art MAHdMgyYoWw generated but not usable at full size"
  },
  "upload_routes": {
-  "6": "episode via vidIQ (Zapier throttled), Short via Zapier"
+  "6": "episode via vidIQ (Zapier throttled), Short via Zapier",
+  "7": "episode, question Short and fact Short all via Zapier (connection 02ae6a33)"
+ },
+ "playlist_additions": {
+  "7": [
+   "all_in_order",
+   "stone_age"
+  ]
  }
 }
