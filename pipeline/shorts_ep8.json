@@ -1,0 +1,43 @@
+{
+ "ep": 8,
+ "key": "ep8",
+ "video": "/home/claude/ep8/video.mp4",
+ "title": "The Megaliths",
+ "title_hi": "महापाषाण युग",
+ "questions": [
+  {
+   "en": "Who buried their dead under giant stone tables?",
+   "hi": "किसने अपने मृतकों को विशाल पत्थर की मेज़ों के नीचे दफ़नाया?",
+   "vo": "Who buried their dead under giant stone tables?",
+   "t": 64.0,
+   "cx": 480
+  },
+  {
+   "en": "Whose ancient grave held 33 gold beads?",
+   "hi": "किसकी प्राचीन कब्र में 33 सोने के मनके थे?",
+   "vo": "Whose ancient grave held thirty-three gold beads?",
+   "t": 125.5,
+   "cx": 480
+  },
+  {
+   "en": "What did they put inside these tombs?",
+   "hi": "इन कब्रों के अंदर क्या रखा जाता था?",
+   "vo": "What did they put inside these tombs?",
+   "t": 90.3,
+   "cx": 480
+  },
+  {
+   "en": "And who really built them?",
+   "hi": "और इन्हें असल में किसने बनाया?",
+   "vo": "And who really built them?",
+   "t": 84.5,
+   "cx": 480
+  }
+ ],
+ "cta": {
+  "en": "Answered in Episode 8",
+  "hi": "जवाब एपिसोड 8 में",
+  "vo": "Find out in Episode eight. The Megaliths.",
+  "t": 22.5
+ }
+}
