@@ -11,7 +11,8 @@
   "5": "Rt26YhGbtnM",
   "6": "nXFzlFQ2et8",
   "7": "X2Him-DHSqg",
-  "8": "slTidysik74"
+  "8": "slTidysik74",
+  "9": "1gzONIE8ayc"
  },
  "built_not_posted": [],
  "shorts_posted": {
@@ -24,7 +25,8 @@
   "ep6": "rgN_RE1zAKk",
   "ep7": "PbiHyIYjmfg",
   "fact1_ep6_dogs": "yuljWZkNq6I",
-  "ep8": "QKeZeyGLYHQ"
+  "ep8": "QKeZeyGLYHQ",
+  "ep9": "ObFJnouoPao"
  },
  "shorts_pending": [],
  "canva_thumbnail_designs": {
@@ -35,7 +37,8 @@
   "5": "DAHdGjfaXbc",
   "6": "DAHdPd3U7rs",
   "7": "DAHdPY7mKxA",
-  "8": "DAHdPkZGBCY"
+  "8": "DAHdPkZGBCY",
+  "9": "DAHdSs1ZXX8"
  },
  "quiz_comments": {
   "3": "UgxSj1ur9PxANPcbMUN4AaABAg",
@@ -43,27 +46,31 @@
   "5": "UgzPurbIzJZFDZBWvBF4AaABAg",
   "6": "UgzoJKtPWGOLC9mHeZx4AaABAg",
   "7": "Ugwvb-4ywR2GN5xGgEx4AaABAg",
-  "8": "Ugzm7MqiVHYoreQzrBx4AaABAg"
+  "8": "Ugzm7MqiVHYoreQzrBx4AaABAg",
+  "9": "UgxuTdLGvEbkcI4Dip54AaABAg"
  },
  "playlists": {
   "all_in_order": "PLY_QE-2Q_8yg",
-  "stone_age": "PLElYDiVyyvK4"
+  "stone_age": "PLElYDiVyyvK4",
+  "indus_valley": "PLFlbodZrLE1I"
  },
  "canva_thumbnail_alt_designs": {
   "5": "DAHdGhqpiYU",
-  "8": "DAHdPiUxCdk"
+  "8": "DAHdPiUxCdk",
+  "9": "DAHdSteIjDE"
  },
  "replied_comments": [],
  "last_run": {
-  "date": "2026-12-09",
-  "result": "Ep8 (Megaliths + Prehistory GK) published ~21:33 IST via vidIQ (Zapier throttled); question Short QKeZeyGLYHQ at ~21:14. Thumbnail, Hindi localization, quiz comment, Short link, playlists all_in_order + stone_age done via Zapier. 0 new viewer comments to answer. Cover art reused from Ep2 (Canva generate-image failing, vidIQ out of credits). Next episode 9 starts the Indus Valley era: create its era playlist.",
-  "upload_route": "vidiq"
+  "date": "2026-12-10",
+  "result": "Ep9 (The Discovery of Harappa) published 09:30 IST via Zapier; question Short ObFJnouoPao at 09:00. Cover: Canva generate-image failed (and vidIQ has 0 credits), so the cover reuses the Episode 1 cover art (dark background MAHbo_KvSeM + golden Indus seal MAHbo_6evAg) in template DAHdPY7mKxA. New era playlist Indus Valley created (PLFlbodZrLE1I). 0 new viewer comments to answer.",
+  "upload_route": "zapier"
  },
  "in_progress": {},
  "upload_routes": {
   "6": "episode via vidIQ (Zapier throttled), Short via Zapier",
   "7": "episode, question Short and fact Short all via Zapier (connection 02ae6a33)",
-  "8": "episode and question Short via vidIQ (Zapier upload_video throttled 3 times, 21:03-21:30 IST); thumbnail, Hindi localization, quiz comment, Short link and playlists via Zapier API requests"
+  "8": "episode and question Short via vidIQ (Zapier upload_video throttled 3 times, 21:03-21:30 IST); thumbnail, Hindi localization, quiz comment, Short link and playlists via Zapier API requests",
+  "9": "episode and question Short via Zapier upload_video (connection 02ae6a33); thumbnail, Hindi localization, quiz comment, Short link, playlists via Zapier API requests"
  },
  "playlist_additions": {
   "7": [
@@ -73,6 +80,10 @@
   "8": [
    "all_in_order",
    "stone_age"
+  ],
+  "9": [
+   "all_in_order",
+   "indus_valley"
   ]
  },
  "thumbnail_template": "DAHdPY7mKxA"
