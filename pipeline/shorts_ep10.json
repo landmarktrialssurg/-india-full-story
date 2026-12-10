@@ -1,0 +1,13 @@
+{
+ "ep": 10,
+ "key": "ep10",
+ "video": "/home/claude/ep10/video.mp4",
+ "title": "Mohenjo-daro",
+ "title_hi": "मोहनजोदड़ो",
+ "questions": [
+  {"en": "What made this 4,500-year-old city so far ahead of its time?", "hi": "साढ़े चार हज़ार साल पुराना यह शहर अपने समय से इतना आगे कैसे था?", "vo": "What made this four and a half thousand year old city so far ahead of its time?", "t": 46.0, "cx": 240},
+  {"en": "What was the Great Bath, and how did it hold water?", "hi": "विशाल स्नानागार क्या था, और उसमें पानी कैसे टिका रहता था?", "vo": "What was the Great Bath, and how did it hold its water?", "t": 148.0, "cx": 240},
+  {"en": "No palace, no great temple. So who ruled the city?", "hi": "न महल, न बड़ा मंदिर। तो शहर पर शासन किसका था?", "vo": "No palace. No great temple. So who ruled the city?", "t": 216.0, "cx": 240}
+ ],
+ "cta": {"en": "Answered in Episode 10", "hi": "जवाब एपिसोड 10 में", "vo": "Find out in Episode ten. Mohenjo-daro.", "t": 22.5, "cx": 240}
+}
