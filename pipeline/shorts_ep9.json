@@ -1,0 +1,13 @@
+{
+ "ep": 9,
+ "key": "ep9",
+ "video": "/home/claude/ep9/video.mp4",
+ "title": "The Discovery of Harappa",
+ "title_hi": "हड़प्पा की खोज",
+ "questions": [
+  {"en": "Why were ancient bricks laid under a railway?", "hi": "प्राचीन ईंटें रेल की पटरियों के नीचे क्यों बिछाई गईं?", "vo": "Why were ancient bricks laid under a railway?", "t": 2.0, "cx": 480},
+  {"en": "Who found this strange seal, and got its age wrong?", "hi": "यह अजीब मुहर किसे मिली, और उसकी उम्र का अंदाज़ा क्यों गलत निकला?", "vo": "Who found this strange seal, and got its age so wrong?", "t": 85.0, "cx": 480},
+  {"en": "Which headline stunned the world in 1924?", "hi": "1924 में किस शीर्षक ने दुनिया को चौंका दिया?", "vo": "And which headline stunned the world in 1924?", "t": 163.2, "cx": 480}
+ ],
+ "cta": {"en": "Answered in Episode 9", "hi": "जवाब एपिसोड 9 में", "vo": "Find out in Episode nine. The Discovery of Harappa.", "t": 27.0, "cx": 240}
+}
