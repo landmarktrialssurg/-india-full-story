@@ -13,7 +13,8 @@
   "7": "X2Him-DHSqg",
   "8": "slTidysik74",
   "9": "1gzONIE8ayc",
-  "10": "_GAXg90GtMg"
+  "10": "_GAXg90GtMg",
+  "11": "4geW43bq8sw"
  },
  "built_not_posted": [],
  "shorts_posted": {
@@ -28,7 +29,8 @@
   "fact1_ep6_dogs": "yuljWZkNq6I",
   "ep8": "QKeZeyGLYHQ",
   "ep9": "ObFJnouoPao",
-  "ep10": "gs52Ewv7AsU"
+  "ep10": "gs52Ewv7AsU",
+  "ep11": "MMXexGjAhM8"
  },
  "shorts_pending": [],
  "canva_thumbnail_designs": {
@@ -41,7 +43,8 @@
   "7": "DAHdPY7mKxA",
   "8": "DAHdPkZGBCY",
   "9": "DAHdSs1ZXX8",
-  "10": "DAHdVheRrhc"
+  "10": "DAHdVheRrhc",
+  "11": "DAHdYloieRM"
  },
  "quiz_comments": {
   "3": "UgxSj1ur9PxANPcbMUN4AaABAg",
@@ -51,7 +54,8 @@
   "7": "Ugwvb-4ywR2GN5xGgEx4AaABAg",
   "8": "Ugzm7MqiVHYoreQzrBx4AaABAg",
   "9": "UgxuTdLGvEbkcI4Dip54AaABAg",
-  "10": "Ugz_6okV3WcwwDcLq594AaABAg"
+  "10": "Ugz_6okV3WcwwDcLq594AaABAg",
+  "11": "Ugxpq2er2f5ke7r7xIh4AaABAg"
  },
  "playlists": {
   "all_in_order": "PLY_QE-2Q_8yg",
@@ -62,13 +66,14 @@
   "5": "DAHdGhqpiYU",
   "8": "DAHdPiUxCdk",
   "9": "DAHdSteIjDE",
-  "10": "DAHdVoT78f8"
+  "10": "DAHdVoT78f8",
+  "11": "DAHdYgm_Fps"
  },
  "replied_comments": [],
  "last_run": {
-  "date": "2026-12-10",
-  "result": "Ep10 (Mohenjo-daro) published ~21:35 IST via vidIQ; question Short gs52Ewv7AsU at 21:10. Canva generate-image failed again and vidIQ has 0 credits, so the cover reuses the golden Indus seal art (MAHbo_6evAg) on the template DAHdPY7mKxA (main DAHdVheRrhc, alt DAHdVoT78f8). 0 new viewer comments to answer.",
-  "upload_route": "vidiq"
+  "date": "2026-12-11",
+  "result": "Ep11 (Lothal, Dholavira, Kalibangan, Rakhigarhi) published 09:30 IST via Zapier; question Short MMXexGjAhM8 at 09:00. Canva generate-image failed again, so the cover reuses the golden Indus seal (MAHbo_6evAg) over the amber ruins art (MAHbo_KvSeM) on template DAHdPY7mKxA (main DAHdYloieRM, alt DAHdYgm_Fps). 0 new viewer comments to answer.",
+  "upload_route": "zapier"
  },
  "in_progress": {},
  "upload_routes": {
@@ -76,7 +81,8 @@
   "7": "episode, question Short and fact Short all via Zapier (connection 02ae6a33)",
   "8": "episode and question Short via vidIQ (Zapier upload_video throttled 3 times, 21:03-21:30 IST); thumbnail, Hindi localization, quiz comment, Short link and playlists via Zapier API requests",
   "9": "episode and question Short via Zapier upload_video (connection 02ae6a33); thumbnail, Hindi localization, quiz comment, Short link, playlists via Zapier API requests",
-  "10": "episode and question Short via vidIQ (Zapier upload_video throttled 3 times, 21:00-21:30 IST); thumbnail, Hindi localization, quiz comment, Short link and playlists via Zapier API requests"
+  "10": "episode and question Short via vidIQ (Zapier upload_video throttled 3 times, 21:00-21:30 IST); thumbnail, Hindi localization, quiz comment, Short link and playlists via Zapier API requests",
+  "11": "episode and question Short via Zapier upload_video (connection 02ae6a33); thumbnail, Hindi localization, quiz comment, Short link, playlists via Zapier API requests"
  },
  "playlist_additions": {
   "7": [
@@ -92,6 +98,10 @@
    "indus_valley"
   ],
   "10": [
+   "all_in_order",
+   "indus_valley"
+  ],
+  "11": [
    "all_in_order",
    "indus_valley"
   ]
