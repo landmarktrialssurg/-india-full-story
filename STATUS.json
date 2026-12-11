@@ -14,7 +14,8 @@
   "8": "slTidysik74",
   "9": "1gzONIE8ayc",
   "10": "_GAXg90GtMg",
-  "11": "4geW43bq8sw"
+  "11": "4geW43bq8sw",
+  "12": "2FWOpwhWRow"
  },
  "built_not_posted": [],
  "shorts_posted": {
@@ -57,7 +58,8 @@
   "8": "Ugzm7MqiVHYoreQzrBx4AaABAg",
   "9": "UgxuTdLGvEbkcI4Dip54AaABAg",
   "10": "Ugz_6okV3WcwwDcLq594AaABAg",
-  "11": "Ugxpq2er2f5ke7r7xIh4AaABAg"
+  "11": "Ugxpq2er2f5ke7r7xIh4AaABAg",
+  "12": "UgxyiOUN8HohlJ7nRIV4AaABAg"
  },
  "playlists": {
   "all_in_order": "PLY_QE-2Q_8yg",
@@ -75,8 +77,8 @@
  "replied_comments": [],
  "last_run": {
   "date": "2026-12-11",
-  "result": "Ep11 (Lothal, Dholavira, Kalibangan, Rakhigarhi) published 09:30 IST via Zapier; question Short MMXexGjAhM8 at 09:00. Canva generate-image failed again, so the cover reuses the golden Indus seal (MAHbo_6evAg) over the amber ruins art (MAHbo_KvSeM) on template DAHdPY7mKxA (main DAHdYloieRM, alt DAHdYgm_Fps). 0 new viewer comments to answer.",
-  "upload_route": "zapier"
+  "result": "Ep12 (Trade with Mesopotamia) published ~21:43 IST via vidIQ after Zapier throttling; question Short zCJLzEboMqI at 21:00 via Zapier. Canva generate-image failed again, so the cover reuses the golden Indus seal (MAHbo_6evAg) over the flipped amber ruins art (MAHbo_KvSeM) on template DAHdPY7mKxA (main DAHdbo-F0rY, alt DAHdbvtUtCE). Ep12 was briefly added to the Stone Age playlist by mistake and removed. 0 new viewer comments to answer.",
+  "upload_route": "vidiq"
  },
  "in_progress": {},
  "upload_routes": {
@@ -85,7 +87,8 @@
   "8": "episode and question Short via vidIQ (Zapier upload_video throttled 3 times, 21:03-21:30 IST); thumbnail, Hindi localization, quiz comment, Short link and playlists via Zapier API requests",
   "9": "episode and question Short via Zapier upload_video (connection 02ae6a33); thumbnail, Hindi localization, quiz comment, Short link, playlists via Zapier API requests",
   "10": "episode and question Short via vidIQ (Zapier upload_video throttled 3 times, 21:00-21:30 IST); thumbnail, Hindi localization, quiz comment, Short link and playlists via Zapier API requests",
-  "11": "episode and question Short via Zapier upload_video (connection 02ae6a33); thumbnail, Hindi localization, quiz comment, Short link, playlists via Zapier API requests"
+  "11": "episode and question Short via Zapier upload_video (connection 02ae6a33); thumbnail, Hindi localization, quiz comment, Short link, playlists via Zapier API requests",
+  "12": "question Short via Zapier upload_video; episode via vidIQ (Zapier upload_video throttled twice, 21:29 and 21:39 IST); thumbnail, Hindi localization, quiz comment, Short link and playlists via Zapier API requests"
  },
  "playlist_additions": {
   "7": [
@@ -105,6 +108,10 @@
    "indus_valley"
   ],
   "11": [
+   "all_in_order",
+   "indus_valley"
+  ],
+  "12": [
    "all_in_order",
    "indus_valley"
   ]
