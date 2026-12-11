@@ -1,0 +1,14 @@
+{
+ "ep": 11,
+ "key": "ep11",
+ "video": "/home/claude/ep11/video.mp4",
+ "title": "Four Great Indus Cities",
+ "title_hi": "सिंधु के चार महान शहर",
+ "questions": [
+  {"en": "Did ships once sail into a giant brick basin in Gujarat?", "hi": "क्या कभी गुजरात में ईंटों के एक विशाल बेसिन में जहाज़ आते थे?", "vo": "Did ships once sail into a giant brick basin in Gujarat?", "t": 1.5, "cx": 480},
+  {"en": "How did a city in a salt desert store its water?", "hi": "नमकीन रेगिस्तान का एक शहर अपना पानी कैसे जमा करता था?", "vo": "How did a city in a salt desert store its water?", "t": 127.6, "cx": 480},
+  {"en": "What is called the world's oldest signboard?", "hi": "दुनिया का सबसे पुराना साइनबोर्ड किसे कहा जाता है?", "vo": "What is often called the world's oldest signboard?", "t": 137.4, "cx": 480},
+  {"en": "Where was a 4,500-year-old ploughed field found?", "hi": "साढ़े चार हज़ार साल पुराना जुता हुआ खेत कहाँ मिला?", "vo": "And where was a ploughed field from four and a half thousand years ago found?", "t": 179.4, "cx": 480}
+ ],
+ "cta": {"en": "Answered in Episode 11", "hi": "जवाब एपिसोड 11 में", "vo": "Find out in Episode eleven. Four great Indus cities.", "t": 26.5, "cx": 240}
+}
