@@ -59,9 +59,15 @@ Run from the pipeline folder: `node shorts_q_text.mjs` is called by build_q.py (
 - **Search-friendly titles:** lead with the searchable topic name, then the hook, then "| India: The Full Story Ep N". Keep under 100 characters. Tags always include "UPSC history" plus the era and key site/ruler names, in English and Hindi.
 - **Description:** after the summary add "📝 Quick revision (UPSC/SSC):" with 3–4 one-line facts from the episode, and a line "▶️ Watch the full series in order: https://www.youtube.com/playlist?list=<all_in_order>".
 - **Hook first:** open the episode with the narrated hook line, then a short 3-second brand sting (LEAD ≈ 3 s, not 6.5 s).
-- **Thumbnail test:** make one alternative thumbnail in Canva (different 3–4 word text, same art) and send Ujjwal its Canva link so he can run YouTube Studio "Test & compare".
+- **Thumbnail test:** make one alternative thumbnail (Adobe Express by default; Canva only if Adobe fails), different 3–4 word text, same art, and send Ujjwal its link so he can run YouTube Studio "Test & compare".
 - **Comments:** every run reads new comments on the 5 latest videos and replies (as the channel) to genuine questions, quiz answers and praise: short, warm, in the commenter's language, facts only. Skip spam, abuse and political arguments; never reply to our own comments; one reply per comment.
 - **Extra fact Shorts:** on Wednesday and Saturday, the morning run also makes a 20–30 s "Did you know?" Short (calm style, one surprising fact from any posted episode, not the quiz answers) and posts it right after the episode; it links that episode.
+
+## Tool rule: Adobe by default, Canva only where needed (12 Dec 2026, Ujjwal)
+- Adobe is the default for all design, art and image work: cover art (Adobe Stock), the cover itself (HTML -> Adobe Express, see "Cover via Adobe"), the alternative A/B cover (second page of the same Express doc), image fixes (crop, grade, generative expand, background removal) and any other graphics.
+- Canva is used only for covers, and only when Adobe cannot do the job in that run (Adobe tools missing, or the Adobe export or download fails). Then copy template DAHdPY7mKxA as described below. Do not use Canva generate-image or other Canva tools for anything else.
+- Note: Adobe's connector here has no text-to-image; art comes from Adobe Stock (free assets only, unless Ujjwal says otherwise), edited with Adobe image tools if needed.
+- Always say in the run message which tool made the cover and why, if Canva was used.
 
 ## Cover (thumbnail) rule (from 9 Dec 2026, Ujjwal)
 Every cover must look like the covers of Episodes 1–4, with colour grading as close as possible to the Episode 1 cover (Canva DAHbo61inNM): near-black background, warm amber/gold light, high contrast, painted/photoreal art (never flat vector drawings).
@@ -73,7 +79,7 @@ How to make it (no Canva AI design credits needed):
 5. Grade and brightness (9 Dec: "a little more visible"): the full-page warm overlay (…-LBMHKh57PspFKGD3) is #3a1a02 at 0.15 for warm art; for cool/blue art use #5a2a04 at 0.3. The six stepped dark rectangles making the left-side fade sit at about 0.08–0.10 each: keep them light. The art must stay clearly visible.
 6. Look at the thumbnail, commit, export JPG 1280×720, and set it on YouTube with Zapier upload_video_thumbnail using the export URL (Zapier can fetch it). Record the design id in STATUS.json canva_thumbnail_designs.
 If Canva generate-image is out of credits, say so in the run message and reuse the closest earlier art rather than drawing a vector cover.
-7. No repeats (12 Dec, Ujjwal): a cover must never reuse the art of either of the two previous episodes. Art source order: Adobe (Firefly) if the Adobe connector is available, then Canva generate-image, then vidIQ image generation. If none has credits, say so in the run message and build the cover from the closest *different* art; never the same picture as the last two covers.
+7. No repeats (12 Dec, Ujjwal): a cover must never reuse the art of either of the two previous episodes. Art source order: Adobe (Stock; Firefly if it becomes available), then Canva generate-image only if Adobe has nothing usable, then vidIQ image generation. If none has credits, say so in the run message and build the cover from the closest *different* art; never the same picture as the last two covers.
 
 ### Cover via Adobe (working method, 12 Dec)
 Adobe Stock search -> asset_license_and_download_stock (free assets) -> HTML 1280x720 in Ep1 style (template: covers/covers_10_12.html; Typekit kit mdh2fue: oswald + yantramanav for Hindi) -> html_export_readiness_skill -> export_html_to_express -> download_design image/jpeg -> Zapier upload_video_thumbnail (connection 02ae6a33…) with the to.adobe.com URL. Never reuse a Stock id used by the previous two episodes.
