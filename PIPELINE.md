@@ -74,3 +74,6 @@ How to make it (no Canva AI design credits needed):
 6. Look at the thumbnail, commit, export JPG 1280×720, and set it on YouTube with Zapier upload_video_thumbnail using the export URL (Zapier can fetch it). Record the design id in STATUS.json canva_thumbnail_designs.
 If Canva generate-image is out of credits, say so in the run message and reuse the closest earlier art rather than drawing a vector cover.
 7. No repeats (12 Dec, Ujjwal): a cover must never reuse the art of either of the two previous episodes. Art source order: Adobe (Firefly) if the Adobe connector is available, then Canva generate-image, then vidIQ image generation. If none has credits, say so in the run message and build the cover from the closest *different* art; never the same picture as the last two covers.
+
+### Cover via Adobe (working method, 12 Dec)
+Adobe Stock search -> asset_license_and_download_stock (free assets) -> HTML 1280x720 in Ep1 style (template: covers/covers_10_12.html; Typekit kit mdh2fue: oswald + yantramanav for Hindi) -> html_export_readiness_skill -> export_html_to_express -> download_design image/jpeg -> Zapier upload_video_thumbnail (connection 02ae6a33…) with the to.adobe.com URL. Never reuse a Stock id used by the previous two episodes.

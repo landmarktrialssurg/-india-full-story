@@ -1,120 +1,126 @@
 {
- "channel": "INDIA : The full Story (UCT0rRfdaL2x4Rni2hyN4Vgg)",
- "zapier_youtube_connection_id": "02ae6a33-dd23-8e59-afba-1e59553f57c6",
- "never_use_connection": "02443250-7a21-87c3-ae4c-7923547ac1cf (Landmark Trials channel)",
- "schedule": "2 episodes a day, published at 09:30 and 21:30 IST",
- "posted": {
-  "1": "Hp1rK7QwpVU",
-  "2": "C0-Mo3IkaII",
-  "3": "ydj1c9c1V5M",
-  "4": "6GDSBO8BHb4",
-  "5": "Rt26YhGbtnM",
-  "6": "nXFzlFQ2et8",
-  "7": "X2Him-DHSqg",
-  "8": "slTidysik74",
-  "9": "1gzONIE8ayc",
-  "10": "_GAXg90GtMg",
-  "11": "4geW43bq8sw",
-  "12": "2FWOpwhWRow"
- },
- "built_not_posted": [],
- "shorts_posted": {
-  "series": "4ihpePKfhUs",
-  "ep1": "kK5Y0L2xWIg",
-  "ep2": "WdjJbGbIy8g",
-  "ep3": "OmY7UE8GHtI",
-  "ep4": "ZynPia8TQKk",
-  "ep5": "kBhYCQbmCjg",
-  "ep6": "rgN_RE1zAKk",
-  "ep7": "PbiHyIYjmfg",
-  "fact1_ep6_dogs": "yuljWZkNq6I",
-  "ep8": "QKeZeyGLYHQ",
-  "ep9": "ObFJnouoPao",
-  "ep10": "gs52Ewv7AsU",
-  "ep11": "MMXexGjAhM8",
-  "ep12": "zCJLzEboMqI"
- },
- "shorts_pending": [],
- "canva_thumbnail_designs": {
-  "1": "DAHbo61inNM",
-  "2": "DAHb0nfXxpk",
-  "3": "DAHc-JXTHzk",
-  "4": "DAHdDT6P7Ao",
-  "5": "DAHdGjfaXbc",
-  "6": "DAHdPd3U7rs",
-  "7": "DAHdPY7mKxA",
-  "8": "DAHdPkZGBCY",
-  "9": "DAHdSs1ZXX8",
-  "10": "DAHdVheRrhc",
-  "11": "DAHdYloieRM",
-  "12": "DAHdbo-F0rY"
- },
- "quiz_comments": {
-  "3": "UgxSj1ur9PxANPcbMUN4AaABAg",
-  "4": "UgweYWVswB4-voSiRIF4AaABAg",
-  "5": "UgzPurbIzJZFDZBWvBF4AaABAg",
-  "6": "UgzoJKtPWGOLC9mHeZx4AaABAg",
-  "7": "Ugwvb-4ywR2GN5xGgEx4AaABAg",
-  "8": "Ugzm7MqiVHYoreQzrBx4AaABAg",
-  "9": "UgxuTdLGvEbkcI4Dip54AaABAg",
-  "10": "Ugz_6okV3WcwwDcLq594AaABAg",
-  "11": "Ugxpq2er2f5ke7r7xIh4AaABAg",
-  "12": "UgxyiOUN8HohlJ7nRIV4AaABAg"
- },
- "playlists": {
-  "all_in_order": "PLY_QE-2Q_8yg",
-  "stone_age": "PLElYDiVyyvK4",
-  "indus_valley": "PLFlbodZrLE1I"
- },
- "canva_thumbnail_alt_designs": {
-  "5": "DAHdGhqpiYU",
-  "8": "DAHdPiUxCdk",
-  "9": "DAHdSteIjDE",
-  "10": "DAHdVoT78f8",
-  "11": "DAHdYgm_Fps",
-  "12": "DAHdbvtUtCE"
- },
- "replied_comments": [],
- "last_run": {
-  "date": "2026-12-11",
-  "result": "Ep12 (Trade with Mesopotamia) published ~21:43 IST via vidIQ after Zapier throttling; question Short zCJLzEboMqI at 21:00 via Zapier. Canva generate-image failed again, so the cover reuses the golden Indus seal (MAHbo_6evAg) over the flipped amber ruins art (MAHbo_KvSeM) on template DAHdPY7mKxA (main DAHdbo-F0rY, alt DAHdbvtUtCE). Ep12 was briefly added to the Stone Age playlist by mistake and removed. 0 new viewer comments to answer.",
-  "upload_route": "vidiq"
- },
- "in_progress": {},
- "upload_routes": {
-  "6": "episode via vidIQ (Zapier throttled), Short via Zapier",
-  "7": "episode, question Short and fact Short all via Zapier (connection 02ae6a33)",
-  "8": "episode and question Short via vidIQ (Zapier upload_video throttled 3 times, 21:03-21:30 IST); thumbnail, Hindi localization, quiz comment, Short link and playlists via Zapier API requests",
-  "9": "episode and question Short via Zapier upload_video (connection 02ae6a33); thumbnail, Hindi localization, quiz comment, Short link, playlists via Zapier API requests",
-  "10": "episode and question Short via vidIQ (Zapier upload_video throttled 3 times, 21:00-21:30 IST); thumbnail, Hindi localization, quiz comment, Short link and playlists via Zapier API requests",
-  "11": "episode and question Short via Zapier upload_video (connection 02ae6a33); thumbnail, Hindi localization, quiz comment, Short link, playlists via Zapier API requests",
-  "12": "question Short via Zapier upload_video; episode via vidIQ (Zapier upload_video throttled twice, 21:29 and 21:39 IST); thumbnail, Hindi localization, quiz comment, Short link and playlists via Zapier API requests"
- },
- "playlist_additions": {
-  "7": [
-   "all_in_order",
-   "stone_age"
-  ],
-  "8": [
-   "all_in_order",
-   "stone_age"
-  ],
-  "9": [
-   "all_in_order",
-   "indus_valley"
-  ],
-  "10": [
-   "all_in_order",
-   "indus_valley"
-  ],
-  "11": [
-   "all_in_order",
-   "indus_valley"
-  ],
-  "12": [
-   "all_in_order",
-   "indus_valley"
-  ]
- },
- "thumbnail_template": "DAHdPY7mKxA"
+  "channel": "INDIA : The full Story (UCT0rRfdaL2x4Rni2hyN4Vgg)",
+  "zapier_youtube_connection_id": "02ae6a33-dd23-8e59-afba-1e59553f57c6",
+  "never_use_connection": "02443250-7a21-87c3-ae4c-7923547ac1cf (Landmark Trials channel)",
+  "schedule": "2 episodes a day, published at 09:30 and 21:30 IST",
+  "posted": {
+    "1": "Hp1rK7QwpVU",
+    "2": "C0-Mo3IkaII",
+    "3": "ydj1c9c1V5M",
+    "4": "6GDSBO8BHb4",
+    "5": "Rt26YhGbtnM",
+    "6": "nXFzlFQ2et8",
+    "7": "X2Him-DHSqg",
+    "8": "slTidysik74",
+    "9": "1gzONIE8ayc",
+    "10": "_GAXg90GtMg",
+    "11": "4geW43bq8sw",
+    "12": "2FWOpwhWRow"
+  },
+  "built_not_posted": [],
+  "shorts_posted": {
+    "series": "4ihpePKfhUs",
+    "ep1": "kK5Y0L2xWIg",
+    "ep2": "WdjJbGbIy8g",
+    "ep3": "OmY7UE8GHtI",
+    "ep4": "ZynPia8TQKk",
+    "ep5": "kBhYCQbmCjg",
+    "ep6": "rgN_RE1zAKk",
+    "ep7": "PbiHyIYjmfg",
+    "fact1_ep6_dogs": "yuljWZkNq6I",
+    "ep8": "QKeZeyGLYHQ",
+    "ep9": "ObFJnouoPao",
+    "ep10": "gs52Ewv7AsU",
+    "ep11": "MMXexGjAhM8",
+    "ep12": "zCJLzEboMqI"
+  },
+  "shorts_pending": [],
+  "canva_thumbnail_designs": {
+    "1": "DAHbo61inNM",
+    "2": "DAHb0nfXxpk",
+    "3": "DAHc-JXTHzk",
+    "4": "DAHdDT6P7Ao",
+    "5": "DAHdGjfaXbc",
+    "6": "DAHdPd3U7rs",
+    "7": "DAHdPY7mKxA",
+    "8": "DAHdPkZGBCY",
+    "9": "DAHdSs1ZXX8",
+    "10": "DAHdVheRrhc",
+    "11": "DAHdYloieRM",
+    "12": "DAHdbo-F0rY"
+  },
+  "quiz_comments": {
+    "3": "UgxSj1ur9PxANPcbMUN4AaABAg",
+    "4": "UgweYWVswB4-voSiRIF4AaABAg",
+    "5": "UgzPurbIzJZFDZBWvBF4AaABAg",
+    "6": "UgzoJKtPWGOLC9mHeZx4AaABAg",
+    "7": "Ugwvb-4ywR2GN5xGgEx4AaABAg",
+    "8": "Ugzm7MqiVHYoreQzrBx4AaABAg",
+    "9": "UgxuTdLGvEbkcI4Dip54AaABAg",
+    "10": "Ugz_6okV3WcwwDcLq594AaABAg",
+    "11": "Ugxpq2er2f5ke7r7xIh4AaABAg",
+    "12": "UgxyiOUN8HohlJ7nRIV4AaABAg"
+  },
+  "playlists": {
+    "all_in_order": "PLY_QE-2Q_8yg",
+    "stone_age": "PLElYDiVyyvK4",
+    "indus_valley": "PLFlbodZrLE1I"
+  },
+  "canva_thumbnail_alt_designs": {
+    "5": "DAHdGhqpiYU",
+    "8": "DAHdPiUxCdk",
+    "9": "DAHdSteIjDE",
+    "10": "DAHdVoT78f8",
+    "11": "DAHdYgm_Fps",
+    "12": "DAHdbvtUtCE"
+  },
+  "replied_comments": [],
+  "last_run": {
+    "date": "2026-12-11",
+    "result": "Ep12 (Trade with Mesopotamia) published ~21:43 IST via vidIQ after Zapier throttling; question Short zCJLzEboMqI at 21:00 via Zapier. Canva generate-image failed again, so the cover reuses the golden Indus seal (MAHbo_6evAg) over the flipped amber ruins art (MAHbo_KvSeM) on template DAHdPY7mKxA (main DAHdbo-F0rY, alt DAHdbvtUtCE). Ep12 was briefly added to the Stone Age playlist by mistake and removed. 0 new viewer comments to answer.",
+    "upload_route": "vidiq"
+  },
+  "in_progress": {},
+  "upload_routes": {
+    "6": "episode via vidIQ (Zapier throttled), Short via Zapier",
+    "7": "episode, question Short and fact Short all via Zapier (connection 02ae6a33)",
+    "8": "episode and question Short via vidIQ (Zapier upload_video throttled 3 times, 21:03-21:30 IST); thumbnail, Hindi localization, quiz comment, Short link and playlists via Zapier API requests",
+    "9": "episode and question Short via Zapier upload_video (connection 02ae6a33); thumbnail, Hindi localization, quiz comment, Short link, playlists via Zapier API requests",
+    "10": "episode and question Short via vidIQ (Zapier upload_video throttled 3 times, 21:00-21:30 IST); thumbnail, Hindi localization, quiz comment, Short link and playlists via Zapier API requests",
+    "11": "episode and question Short via Zapier upload_video (connection 02ae6a33); thumbnail, Hindi localization, quiz comment, Short link, playlists via Zapier API requests",
+    "12": "question Short via Zapier upload_video; episode via vidIQ (Zapier upload_video throttled twice, 21:29 and 21:39 IST); thumbnail, Hindi localization, quiz comment, Short link and playlists via Zapier API requests"
+  },
+  "playlist_additions": {
+    "7": [
+      "all_in_order",
+      "stone_age"
+    ],
+    "8": [
+      "all_in_order",
+      "stone_age"
+    ],
+    "9": [
+      "all_in_order",
+      "indus_valley"
+    ],
+    "10": [
+      "all_in_order",
+      "indus_valley"
+    ],
+    "11": [
+      "all_in_order",
+      "indus_valley"
+    ],
+    "12": [
+      "all_in_order",
+      "indus_valley"
+    ]
+  },
+  "thumbnail_template": "DAHdPY7mKxA",
+  "adobe_express_covers": {
+    "10": "urn:aaid:sc:AP:816b0e40-9c7e-4eb5-8cae-a679df2f77a9#p1 (AdobeStock 281849696)",
+    "11": "same doc p2 (AdobeStock 365761479)",
+    "12": "same doc p3 (AdobeStock 301744944)"
+  },
+  "cover_art_source": "Adobe Stock (free, licensed) rendered via Adobe Express HTML import; Canva AI quota exhausted"
 }
