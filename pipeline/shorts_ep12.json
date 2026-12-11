@@ -1,0 +1,44 @@
+{
+ "ep": 12,
+ "key": "ep12",
+ "video": "/home/claude/ep12/video.mp4",
+ "title": "Trade with Mesopotamia",
+ "title_hi": "मेसोपोटामिया से व्यापार",
+ "questions": [
+  {
+   "en": "Which faraway land sent ships to a Mesopotamian king?",
+   "hi": "किस दूर देश के जहाज़ मेसोपोटामिया के राजा तक पहुँचे?",
+   "vo": "Which faraway land sent its ships to a Mesopotamian king?",
+   "t": 37.9,
+   "cx": 240
+  },
+  {
+   "en": "Where did a precious blue stone come from?",
+   "hi": "एक क़ीमती नीला पत्थर कहाँ से आता था?",
+   "vo": "Where did a precious blue stone come from?",
+   "t": 90.0,
+   "cx": 240
+  },
+  {
+   "en": "What small objects link the Indus to Iraq?",
+   "hi": "कौन सी छोटी चीज़ें सिंधु को इराक़ से जोड़ती हैं?",
+   "vo": "What small objects link the Indus cities to Iraq?",
+   "t": 131.4,
+   "cx": 240
+  },
+  {
+   "en": "Who was the interpreter of a lost language?",
+   "hi": "एक खोई हुई भाषा का दुभाषिया कौन था?",
+   "vo": "And who was the interpreter of a lost language?",
+   "t": 147.6,
+   "cx": 480
+  }
+ ],
+ "cta": {
+  "en": "Answered in Episode 12",
+  "hi": "जवाब एपिसोड 12 में",
+  "vo": "Find out in Episode twelve. Trade with Mesopotamia.",
+  "t": 24.5,
+  "cx": 240
+ }
+}
