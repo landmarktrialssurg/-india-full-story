@@ -130,7 +130,7 @@
     "10": "urn:aaid:sc:AP:816b0e40-9c7e-4eb5-8cae-a679df2f77a9#p1 (AdobeStock 281849696)",
     "11": "same doc p2 (AdobeStock 365761479)",
     "12": "same doc p3 (AdobeStock 301744944)",
-    "13": "urn:aaid:sc:AP:eabb2a89-769e-42a5-a60c-62750e9f315b p1 main \"NO ONE CAN / READ THIS\", p2 alt \"THE UNREAD / INDUS SCRIPT\" (AdobeStock 1862401796, Mohenjo-daro brick well, free licence; graded with Adobe image_apply_adjustments for the local preview, Express page uses the Stock photo + warm/dark overlays). Main JPG https://to.adobe.com/H2cA1hS1, alt https://to.adobe.com/9fjK3PVo"
+    "13": "v2 (live, 12 Dec): urn:aaid:sc:AP:81888a60-4e19-4df3-a819-207e264f2c05 p1 main \"NO ONE CAN / READ THIS\" (https://to.adobe.com/RQy6zBHU), p2 alt \"CAN YOU / READ IT?\" (https://to.adobe.com/0COs1eMj). Art: Indus stamp-seal impression with script, The Met 49.40.1 (public domain), cropped, graded with Adobe image_apply_adjustments. v1 (replaced): urn:aaid:sc:AP:eabb2a89-... AdobeStock 1862401796 brick well."
   },
   "cover_art_source": "Adobe Stock (free, licensed) rendered via Adobe Express HTML import; Canva AI quota exhausted",
   "cover_tool": {
@@ -138,5 +138,8 @@
   },
   "episode_lengths": {
     "13": "6:54"
+  },
+  "cover_art_used": {
+    "13": "Met 49.40.1 Indus seal impression (public domain)"
   }
 }

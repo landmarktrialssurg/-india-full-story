@@ -26,3 +26,5 @@ Pages opened and read for this episode (12 Dec 2026):
 Background (search results consulted, not used for specific figures): Business Today on the Ministry of Culture's "world's oldest known signboard" post (Dholavira), July 2026.
 
 Not used: Britannica / asi.nic.in pages could not be fetched in this run.
+
+Cover art (v2): "Stamp seal and modern impression: unicorn and incense burner (?)", Indus Valley, ca. 2600–1900 BCE, The Metropolitan Museum of Art 49.40.1 (Dodge Fund, 1949), public domain image — https://www.metmuseum.org/art/collection/search/324062
