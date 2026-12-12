@@ -1,6 +1,6 @@
 # India: The Full Story — episode pipeline
 
-Faceless YouTube channel: Indian history in chronological order, 3–5 min episodes, uploads every Monday and Thursday.
+Faceless YouTube channel: Indian history in chronological order, 5–7 min episodes (from 12 Dec 2026), 2 a day at 09:30 and 21:30 IST.
 
 ## Style (locked)
 Cinematic: near-black/brown background, gold #E3B45F, cream #F3E6CC, letterbox bars, dust particles, glowing gold map outline,
@@ -36,7 +36,7 @@ Upload: main video with English audio; add the Hindi track in Studio > Languages
 Two episodes a day, published 09:30 and 21:30 IST. Each scheduled run builds ONE episode (the lowest number in ROADMAP.md that is not in STATUS.json "posted"), saves it under episodes/epNN/, uploads it, then updates STATUS.json.
 Build in a fresh session: clone this repo; `cd pipeline && npm i @napi-rs/canvas world-atlas topojson-client d3-geo @fontsource/inter @fontsource/playfair-display @fontsource/tiro-devanagari-hindi @fontsource/noto-sans-devanagari`;
 voice model: curl -L the two files from https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/ (kokoro-v1.0.onnx, voices-v1.0.bin); `pip install kokoro-onnx soundfile --break-system-packages`.
-Renderer template: pipeline/ep3.mjs (copy to epNN.mjs; change D2 path, EP, PAD, SITES, S scenes, icons). Voices: voice_gen_bilingual.py (en am_onyx speed 0.9; hi hm_omega HISPEED=1.0). Audio: mix.py then gain to -14 LUFS + alimiter. Video ≤ 5 min.
+Renderer template: pipeline/ep3.mjs (copy to epNN.mjs; change D2 path, EP, PAD, SITES, S scenes, icons). Voices: voice_gen_bilingual.py (en am_onyx speed 0.9; hi hm_omega HISPEED=1.0). Audio: mix.py then gain to -14 LUFS + alimiter. Video 5–7 min (see "Depth and sources rule").
 Upload with Zapier YouTube "upload_video" using the raw GitHub URL of episodes/epNN/epNN.mp4 and connection_id above (never the default connection); then thumbnail (Canva export URL), Hindi localization (videos.update part=localizations), quiz-answer comment.
 
 ## Shorts (from 7 Dec 2026): calm question teasers, one per episode
@@ -62,6 +62,18 @@ Run from the pipeline folder: `node shorts_q_text.mjs` is called by build_q.py (
 - **Thumbnail test:** make one alternative thumbnail (Adobe Express by default; Canva only if Adobe fails), different 3–4 word text, same art, and send Ujjwal its link so he can run YouTube Studio "Test & compare".
 - **Comments:** every run reads new comments on the 5 latest videos and replies (as the channel) to genuine questions, quiz answers and praise: short, warm, in the commenter's language, facts only. Skip spam, abuse and political arguments; never reply to our own comments; one reply per comment.
 - **Extra fact Shorts:** on Wednesday and Saturday, the morning run also makes a 20–30 s "Did you know?" Short (calm style, one surprising fact from any posted episode, not the quiz answers) and posts it right after the episode; it links that episode.
+
+## Depth and sources rule (12 Dec 2026, Ujjwal)
+Episodes must be detailed enough to be genuinely useful for study, not just a teaser.
+- Length: 5–7 minutes (never under 5, never over 7). Script about 45–60 narration lines.
+- Depth: besides the story, cover the key facts an exam student needs: dates, places (with modern state/district), who excavated or recorded it and when, key finds or features, why it matters, and what is still debated (present debates neutrally). Add a "Key facts" or "Remember" scene before the quiz.
+- Research before writing, from these sources (open the pages, do not rely on memory):
+  - old NCERT history textbooks (e.g. Class 6 "Our Pasts", Class 11 "Ancient India" by R. S. Sharma, Class 12 "Themes in Indian History"),
+  - Wikipedia (as a starting point; confirm key facts elsewhere),
+  - Archaeological Survey of India (asi.nic.in and its circle sites),
+  - and similar reliable sites: UNESCO World Heritage, harappa.com, national/state museums, IGNCA, Britannica, university or journal pages.
+- Keep a sources file episodes/epNN/sources.md listing every page used (title + URL) and which facts came from it. Put the main sources in the YouTube description under "📚 Sources" (names, and links where useful).
+- Quiz and Quick revision facts must come from these sources.
 
 ## Tool rule: Adobe by default, Canva only where needed (12 Dec 2026, Ujjwal)
 - Adobe is the default for all design, art and image work: cover art (Adobe Stock), the cover itself (HTML -> Adobe Express, see "Cover via Adobe"), the alternative A/B cover (second page of the same Express doc), image fixes (crop, grade, generative expand, background removal) and any other graphics.

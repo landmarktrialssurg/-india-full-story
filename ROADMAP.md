@@ -1,6 +1,6 @@
 # India: The Full Story — episode roadmap (chronological)
 
-Each episode: 4–5 min, bilingual (EN + HI audio tracks, bilingual on-screen text), cinematic style, quiz of 3 questions, custom thumbnail.
+Each episode: 5–7 min (detailed, sourced from old NCERT, Wikipedia, ASI and similar), bilingual (EN + HI audio tracks, bilingual on-screen text), cinematic style, quiz of 3 questions, custom thumbnail.
 
 ## Prehistoric
 1 Sources of Indian History (how we know India's past) — DONE
