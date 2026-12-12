@@ -1,0 +1,44 @@
+{
+ "ep": 13,
+ "key": "ep13",
+ "video": "/home/claude/ep13/video.mp4",
+ "title": "Seals, Religion & the Indus Script",
+ "title_hi": "मुहरें, धर्म और सिंधु लिपि",
+ "questions": [
+  {
+   "en": "Why can't anyone read the Indus script?",
+   "hi": "सिंधु लिपि कोई पढ़ क्यों नहीं पाता?",
+   "vo": "Why can't anyone read the writing of the Indus cities?",
+   "t": 87.72,
+   "cx": 480
+  },
+  {
+   "en": "How was a tiny stone square a security tag?",
+   "hi": "पत्थर का छोटा टुकड़ा सुरक्षा-टैग कैसे था?",
+   "vo": "What did a tiny stone square have to do with security, four thousand years ago?",
+   "t": 39.07,
+   "cx": 480
+  },
+  {
+   "en": "Who is the horned figure on this seal?",
+   "hi": "इस मुहर पर सींगों वाली आकृति कौन है?",
+   "vo": "Who is the horned figure sitting among wild animals on this seal?",
+   "t": 1.0,
+   "cx": 480
+  },
+  {
+   "en": "Where did they put up a giant signboard?",
+   "hi": "उन्होंने विशाल साइनबोर्ड कहाँ लगाया?",
+   "vo": "And where did the Harappans put up a giant signboard?",
+   "t": 18.3,
+   "cx": 240
+  }
+ ],
+ "cta": {
+  "en": "Answered in Episode 13",
+  "hi": "जवाब एपिसोड 13 में",
+  "vo": "Find out in Episode thirteen. Seals, religion and the Indus script.",
+  "t": 26.13,
+  "cx": 240
+ }
+}

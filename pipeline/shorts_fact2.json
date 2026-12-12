@@ -1,0 +1,34 @@
+{
+ "ep": 12,
+ "key": "fact2",
+ "video": "/home/claude/-india-full-story/episodes/ep12/ep12.mp4",
+ "title": "Trade with Mesopotamia",
+ "title_hi": "मेसोपोटामिया से व्यापार",
+ "footer": "FROM EPISODE 12 · TRADE WITH MESOPOTAMIA",
+ "footer_hi": "एपिसोड 12 से · मेसोपोटामिया से व्यापार",
+ "questions": [
+  {
+   "k": "DID YOU KNOW?",
+   "en": "4,000 years ago, Mesopotamia had an interpreter of 'Meluhhan'",
+   "hi": "4000 साल पहले मेसोपोटामिया में 'मेलुहा' भाषा का दुभाषिया था",
+   "vo": "Did you know? More than four thousand years ago, a man in Mesopotamia was known as an interpreter of the Meluhhan language.",
+   "t": 197.01,
+   "cx": 480
+  },
+  {
+   "k": "AND THERE'S MORE",
+   "en": "Mesopotamian texts even name a 'village of Meluhha'",
+   "hi": "मेसोपोटामिया के लेखों में 'मेलुहा गाँव' का भी ज़िक्र है",
+   "vo": "His name was Shu-ilishu, and texts there even mention a settlement called the village of Meluhha.",
+   "t": 188.23,
+   "cx": 480
+  }
+ ],
+ "cta": {
+  "en": "From Episode 12",
+  "hi": "एपिसोड 12 से",
+  "vo": "See the full story in Episode twelve of India, the Full Story. Trade with Mesopotamia.",
+  "t": 27.52,
+  "cx": 240
+ }
+}
