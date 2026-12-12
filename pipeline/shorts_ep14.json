@@ -1,0 +1,44 @@
+{
+ "ep": 14,
+ "key": "ep14",
+ "video": "/home/claude/ep14/video.mp4",
+ "title": "The Decline of the Indus Cities",
+ "title_hi": "सिंधु के शहरों का पतन",
+ "questions": [
+  {
+   "en": "Why did the great Indus cities empty?",
+   "hi": "सिंधु के महान शहर खाली क्यों हुए?",
+   "vo": "Why did the great cities of the Indus empty, four thousand years ago?",
+   "t": 2.85,
+   "cx": 480
+  },
+  {
+   "en": "Who blamed a god for their fall?",
+   "hi": "उनके पतन का दोष किस देवता पर लगा?",
+   "vo": "Which archaeologist blamed a god for their fall, and was he right?",
+   "t": 94.77,
+   "cx": 240
+  },
+  {
+   "en": "What can snail shells tell us?",
+   "hi": "घोंघों के खोल क्या बताते हैं?",
+   "vo": "What can tiny snail shells in an old lake tell us about their end?",
+   "t": 172.87,
+   "cx": 240
+  },
+  {
+   "en": "Did a great river really dry up?",
+   "hi": "क्या सचमुच एक बड़ी नदी सूख गई?",
+   "vo": "And did a great river really dry up?",
+   "t": 216.62,
+   "cx": 240
+  }
+ ],
+ "cta": {
+  "en": "Answered in Episode 14",
+  "hi": "जवाब एपिसोड 14 में",
+  "vo": "Find out in Episode fourteen. The decline of the Indus cities.",
+  "t": 20.15,
+  "cx": 240
+ }
+}
