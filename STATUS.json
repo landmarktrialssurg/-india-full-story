@@ -15,7 +15,8 @@
     "9": "1gzONIE8ayc",
     "10": "_GAXg90GtMg",
     "11": "4geW43bq8sw",
-    "12": "2FWOpwhWRow"
+    "12": "2FWOpwhWRow",
+    "13": "8eeEHJm06JE"
   },
   "built_not_posted": [],
   "shorts_posted": {
@@ -32,7 +33,9 @@
     "ep9": "ObFJnouoPao",
     "ep10": "gs52Ewv7AsU",
     "ep11": "MMXexGjAhM8",
-    "ep12": "zCJLzEboMqI"
+    "ep12": "zCJLzEboMqI",
+    "ep13": "ya5lhwucIq8",
+    "fact2_ep12_interpreter": "sjExsnGW-S0"
   },
   "shorts_pending": [],
   "canva_thumbnail_designs": {
@@ -59,7 +62,8 @@
     "9": "UgxuTdLGvEbkcI4Dip54AaABAg",
     "10": "Ugz_6okV3WcwwDcLq594AaABAg",
     "11": "Ugxpq2er2f5ke7r7xIh4AaABAg",
-    "12": "UgxyiOUN8HohlJ7nRIV4AaABAg"
+    "12": "UgxyiOUN8HohlJ7nRIV4AaABAg",
+    "13": "UgxhyZauhleTJG3YeCJ4AaABAg"
   },
   "playlists": {
     "all_in_order": "PLY_QE-2Q_8yg",
@@ -76,9 +80,9 @@
   },
   "replied_comments": [],
   "last_run": {
-    "date": "2026-12-11",
-    "result": "Ep12 (Trade with Mesopotamia) published ~21:43 IST via vidIQ after Zapier throttling; question Short zCJLzEboMqI at 21:00 via Zapier. Canva generate-image failed again, so the cover reuses the golden Indus seal (MAHbo_6evAg) over the flipped amber ruins art (MAHbo_KvSeM) on template DAHdPY7mKxA (main DAHdbo-F0rY, alt DAHdbvtUtCE). Ep12 was briefly added to the Stone Age playlist by mistake and removed. 0 new viewer comments to answer.",
-    "upload_route": "vidiq"
+    "date": "2026-12-12",
+    "result": "Ep13 (Seals, religion and the Indus script, 6:54) published 09:30 IST via Zapier; question Short ya5lhwucIq8 at 09:00; Saturday fact Short sjExsnGW-S0 (Shu-ilishu, from Ep12) right after. Cover made in Adobe (Stock 1862401796 + Express doc urn:aaid:sc:AP:eabb2a89-...). 0 new viewer comments to answer.",
+    "upload_route": "zapier"
   },
   "in_progress": {},
   "upload_routes": {
@@ -88,7 +92,8 @@
     "9": "episode and question Short via Zapier upload_video (connection 02ae6a33); thumbnail, Hindi localization, quiz comment, Short link, playlists via Zapier API requests",
     "10": "episode and question Short via vidIQ (Zapier upload_video throttled 3 times, 21:00-21:30 IST); thumbnail, Hindi localization, quiz comment, Short link and playlists via Zapier API requests",
     "11": "episode and question Short via Zapier upload_video (connection 02ae6a33); thumbnail, Hindi localization, quiz comment, Short link, playlists via Zapier API requests",
-    "12": "question Short via Zapier upload_video; episode via vidIQ (Zapier upload_video throttled twice, 21:29 and 21:39 IST); thumbnail, Hindi localization, quiz comment, Short link and playlists via Zapier API requests"
+    "12": "question Short via Zapier upload_video; episode via vidIQ (Zapier upload_video throttled twice, 21:29 and 21:39 IST); thumbnail, Hindi localization, quiz comment, Short link and playlists via Zapier API requests",
+    "13": "episode, question Short and fact Short all via Zapier upload_video (connection 02ae6a33); thumbnail, localizations (hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests"
   },
   "playlist_additions": {
     "7": [
@@ -114,13 +119,24 @@
     "12": [
       "all_in_order",
       "indus_valley"
+    ],
+    "13": [
+      "all_in_order",
+      "indus_valley"
     ]
   },
   "thumbnail_template": "DAHdPY7mKxA",
   "adobe_express_covers": {
     "10": "urn:aaid:sc:AP:816b0e40-9c7e-4eb5-8cae-a679df2f77a9#p1 (AdobeStock 281849696)",
     "11": "same doc p2 (AdobeStock 365761479)",
-    "12": "same doc p3 (AdobeStock 301744944)"
+    "12": "same doc p3 (AdobeStock 301744944)",
+    "13": "urn:aaid:sc:AP:eabb2a89-769e-42a5-a60c-62750e9f315b p1 main \"NO ONE CAN / READ THIS\", p2 alt \"THE UNREAD / INDUS SCRIPT\" (AdobeStock 1862401796, Mohenjo-daro brick well, free licence; graded with Adobe image_apply_adjustments for the local preview, Express page uses the Stock photo + warm/dark overlays). Main JPG https://to.adobe.com/H2cA1hS1, alt https://to.adobe.com/9fjK3PVo"
   },
-  "cover_art_source": "Adobe Stock (free, licensed) rendered via Adobe Express HTML import; Canva AI quota exhausted"
+  "cover_art_source": "Adobe Stock (free, licensed) rendered via Adobe Express HTML import; Canva AI quota exhausted",
+  "cover_tool": {
+    "13": "Adobe (Stock + Express)"
+  },
+  "episode_lengths": {
+    "13": "6:54"
+  }
 }
