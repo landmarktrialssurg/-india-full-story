@@ -1,0 +1,44 @@
+{
+ "ep": 16,
+ "key": "ep16",
+ "video": "/home/claude/ep16/video.mp4",
+ "title": "Who Were the Vedic People?",
+ "title_hi": "वैदिक लोग कौन थे?",
+ "questions": [
+  {
+   "en": "Did the Aryans really invade India?",
+   "hi": "क्या आर्यों ने सच में भारत पर आक्रमण किया?",
+   "vo": "Did the Aryans really invade India? Or is the story more complicated?",
+   "t": 123.34,
+   "cx": 240
+  },
+  {
+   "en": "Which seven rivers fill the oldest hymns?",
+   "hi": "सबसे पुराने सूक्तों में कौन-सी सात नदियाँ हैं?",
+   "vo": "Which seven rivers flow through India's oldest hymns?",
+   "t": 12.85,
+   "cx": 240
+  },
+  {
+   "en": "What did a Harappan woman's DNA reveal?",
+   "hi": "एक हड़प्पा महिला के डीएनए ने क्या बताया?",
+   "vo": "What did the DNA of a woman buried at an Indus city reveal?",
+   "t": 227.57,
+   "cx": 240
+  },
+  {
+   "en": "Why do Sanskrit and Latin sound alike?",
+   "hi": "संस्कृत और लैटिन एक जैसी क्यों लगती हैं?",
+   "vo": "And why do Sanskrit and Latin share the same words for mother and father?",
+   "t": 100.75,
+   "cx": 240
+  }
+ ],
+ "cta": {
+  "en": "Answered in Episode 16",
+  "hi": "जवाब एपिसोड 16 में",
+  "vo": "Find out in Episode sixteen. Who were the Vedic people? What the evidence says.",
+  "t": 19.37,
+  "cx": 240
+ }
+}
