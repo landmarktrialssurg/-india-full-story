@@ -1,0 +1,46 @@
+{
+ "ep": "SPECIAL",
+ "key": "sp01",
+ "video": "/home/claude/sp01/video.mp4",
+ "title": "Megalithic Burials",
+ "title_hi": "महापाषाण क़ब्रें",
+ "questions": [
+  {
+   "en": "Why put a stone umbrella over a grave?",
+   "hi": "क़ब्र पर पत्थर की छतरी क्यों?",
+   "vo": "Why would anyone put a stone umbrella over a grave?",
+   "t": 41.89,
+   "cx": 240
+  },
+  {
+   "en": "What were the five ancient ways to treat the dead?",
+   "hi": "मृतकों के साथ बर्ताव के पाँच प्राचीन तरीक़े क्या थे?",
+   "vo": "What were the five ancient ways of treating the dead?",
+   "t": 54.15,
+   "cx": 480
+  },
+  {
+   "en": "Cist or dolmen: how do you tell them apart?",
+   "hi": "सिस्ट या डोलमेन: फ़र्क़ कैसे पहचानें?",
+   "vo": "Cist or dolmen. How do you tell them apart?",
+   "t": 87.8,
+   "cx": 240
+  },
+  {
+   "en": "Where is India's most famous urn burial field?",
+   "hi": "भारत का सबसे प्रसिद्ध कलश-क़ब्रिस्तान कहाँ है?",
+   "vo": "And where is India's most famous field of burial urns?",
+   "t": 215.99,
+   "cx": 480
+  }
+ ],
+ "cta": {
+  "en": "Answered in today's Special",
+  "hi": "जवाब आज के स्पेशल में",
+  "vo": "Find out in our special: eleven types of megalithic burials.",
+  "t": 18.76,
+  "cx": 240
+ },
+ "footer": "ANSWERED IN TODAY'S SPECIAL",
+ "footer_hi": "जवाब आज के स्पेशल में"
+}
