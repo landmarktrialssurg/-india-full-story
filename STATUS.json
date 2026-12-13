@@ -18,7 +18,8 @@
     "12": "2FWOpwhWRow",
     "13": "8eeEHJm06JE",
     "14": "f-94DtinLWU",
-    "15": "Uxpa1_nY6Bg"
+    "15": "Uxpa1_nY6Bg",
+    "16": "-swyZod_InM"
   },
   "built_not_posted": [],
   "shorts_posted": {
@@ -70,13 +71,15 @@
     "12": "UgxyiOUN8HohlJ7nRIV4AaABAg",
     "13": "UgxhyZauhleTJG3YeCJ4AaABAg",
     "14": "UgzMpyIffdbiLXYbykJ4AaABAg",
-    "15": "UgynL6o0AwLTofKw_MB4AaABAg"
+    "15": "UgynL6o0AwLTofKw_MB4AaABAg",
+    "16": "Ugxz7iTwvxrkAV8aTtR4AaABAg"
   },
   "playlists": {
     "all_in_order": "PLY_QE-2Q_8yg",
     "stone_age": "PLElYDiVyyvK4",
     "indus_valley": "PLFlbodZrLE1I",
-    "vedic": "PLOsTTDj2b8HI"
+    "vedic": "PLOsTTDj2b8HI",
+    "vedic_note": "PLOsTTDj2b8HI = \"Vedic Age & Mahajanapadas | वैदिक युग | UPSC Ancient History\" (created 13 Dec 2026, Eps 16-23)"
   },
   "canva_thumbnail_alt_designs": {
     "5": "DAHdGhqpiYU",
@@ -89,8 +92,8 @@
   "replied_comments": [],
   "last_run": {
     "date": "2026-12-13",
-    "result": "Ep15 (Indus Valley summary + GK special, 6:49) published 09:30 IST via Zapier; question Short 8_1rQxdnAuA at 08:57 via Zapier. Cover in Adobe (Stock 281683590 + Express doc 0fac6983). No new viewer comments. Web page fetching was not permitted in this run, so Ep15 (a revision episode) reuses facts researched for Eps 9-14. Hindi narration sped up 1.2x (atempo) to keep under 7:00.",
-    "upload_route": "zapier"
+    "result": "Ep16 (Who were the Vedic people?, 6:37) published ~21:41 IST via vidIQ (Zapier throttled 4 times); question Short iShR-lCMln0 ~21:11 IST via vidIQ. Cover in Adobe (Stock 572871895 + Express doc 2b78d91a). New Vedic era playlist PLOsTTDj2b8HI. No new viewer comments. Wikipedia pages could not be fetched; script uses NIOS, NCERT notes, EBSCO and the 2019 Cell/Science DNA papers. Hindi narration sped 1.1x.",
+    "upload_route": "vidiq"
   },
   "in_progress": {},
   "upload_routes": {
@@ -103,7 +106,8 @@
     "12": "question Short via Zapier upload_video; episode via vidIQ (Zapier upload_video throttled twice, 21:29 and 21:39 IST); thumbnail, Hindi localization, quiz comment, Short link and playlists via Zapier API requests",
     "13": "episode, question Short and fact Short all via Zapier upload_video (connection 02ae6a33); thumbnail, localizations (hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests",
     "14": "episode and question Short via vidIQ (Zapier upload_video throttled: Short 20:59 and 21:09, episode 21:30 and 21:40 IST); thumbnail, localizations (hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests",
-    "15": "episode and question Short via Zapier upload_video (connection 02ae6a33); thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests"
+    "15": "episode and question Short via Zapier upload_video (connection 02ae6a33); thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests",
+    "16": "episode and question Short via vidIQ (Zapier upload_video throttled: Short 21:00 and 21:10, episode 21:30 and 21:40 IST); thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests"
   },
   "playlist_additions": {
     "7": [
@@ -141,6 +145,10 @@
     "15": [
       "all_in_order",
       "indus_valley"
+    ],
+    "16": [
+      "all_in_order",
+      "vedic"
     ]
   },
   "thumbnail_template": "DAHdPY7mKxA",
@@ -150,22 +158,26 @@
     "12": "same doc p3 (AdobeStock 301744944)",
     "13": "v2 (live, 12 Dec): urn:aaid:sc:AP:81888a60-4e19-4df3-a819-207e264f2c05 p1 main \"NO ONE CAN / READ THIS\" (https://to.adobe.com/RQy6zBHU), p2 alt \"CAN YOU / READ IT?\" (https://to.adobe.com/0COs1eMj). Art: Indus stamp-seal impression with script, The Met 49.40.1 (public domain), cropped, graded with Adobe image_apply_adjustments. v1 (replaced): urn:aaid:sc:AP:eabb2a89-... AdobeStock 1862401796 brick well.",
     "14": "urn:aaid:sc:AP:ae76d588-20bd-43c0-baf1-da15120983e1 p1 main \"WHY THE INDUS / CITIES DIED\" (https://to.adobe.com/M94qL0b3), p2 alt \"WHAT KILLED / THESE CITIES?\" (https://to.adobe.com/DBkqyMo1). Art: AdobeStock 281849319 (Mohenjo-daro, free). Graded version (covers/art_ep14_AdobeStock_281849319_graded.jpg, Adobe image_apply_adjustments) failed to import into Express (image came through blank), so the ungraded cover is live.",
-    "15": "urn:aaid:sc:AP:0fac6983-6c0f-4ba1-aa07-7f6121a98077 p1 main \"THE WHOLE / INDUS STORY\" (https://to.adobe.com/VqAX7F15), p2 alt \"HOW MUCH DO / YOU KNOW?\" (https://to.adobe.com/vTiBLQtK). Art: AdobeStock 281683590 (Harappa site, free). Warm overlay 0.42. (First ungraded export urn:aaid:sc:AP:eedb25df-... not used.)"
+    "15": "urn:aaid:sc:AP:0fac6983-6c0f-4ba1-aa07-7f6121a98077 p1 main \"THE WHOLE / INDUS STORY\" (https://to.adobe.com/VqAX7F15), p2 alt \"HOW MUCH DO / YOU KNOW?\" (https://to.adobe.com/vTiBLQtK). Art: AdobeStock 281683590 (Harappa site, free). Warm overlay 0.42. (First ungraded export urn:aaid:sc:AP:eedb25df-... not used.)",
+    "16": "urn:aaid:sc:AP:2b78d91a-bda1-4e1c-a515-2478b1560521 p1 main \"WHO WERE THE / VEDIC PEOPLE?\" (https://to.adobe.com/ZG0stExR), p2 alt \"INVASION OR / MIGRATION?\" (https://to.adobe.com/cqL4380X). Art: AdobeStock 572871895 (yajna fire, free), offset right, warm overlay 0.22."
   },
   "cover_art_source": "Adobe Stock (free, licensed) rendered via Adobe Express HTML import; Canva AI quota exhausted",
   "cover_tool": {
     "13": "Adobe (Stock + Express)",
     "14": "Adobe (Stock + Express)",
-    "15": "Adobe (Stock + Express)"
+    "15": "Adobe (Stock + Express)",
+    "16": "Adobe (Stock + Express)"
   },
   "episode_lengths": {
     "13": "6:54",
     "14": "6:41",
-    "15": "6:49"
+    "15": "6:49",
+    "16": "6:37"
   },
   "cover_art_used": {
     "13": "Met 49.40.1 Indus seal impression (public domain)",
     "14": "AdobeStock 281849319 Mohenjo-daro ruins (free licence)",
-    "15": "AdobeStock 281683590 Harappa archaeological site (free licence)"
+    "15": "AdobeStock 281683590 Harappa archaeological site (free licence)",
+    "16": "AdobeStock 572871895 yajna fire ritual (free licence)"
   }
 }
