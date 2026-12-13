@@ -1,0 +1,44 @@
+{
+ "ep": 15,
+ "key": "ep15",
+ "video": "/home/claude/ep15/video.mp4",
+ "title": "Indus Valley: Summary + GK",
+ "title_hi": "सिंधु घाटी: सारांश + जीके",
+ "questions": [
+  {
+   "en": "Why were ancient bricks used for a railway?",
+   "hi": "प्राचीन ईंटें रेलवे में क्यों लगीं?",
+   "vo": "Why did railway builders carry away bricks that were four thousand years old?",
+   "t": 56.6,
+   "cx": 480
+  },
+  {
+   "en": "Where was a 4,500-year-old ploughed field found?",
+   "hi": "4,500 साल पुराना जुता खेत कहाँ मिला?",
+   "vo": "Where in India was a ploughed field found from the Harappan age?",
+   "t": 141.49,
+   "cx": 240
+  },
+  {
+   "en": "What did Mesopotamia call the Indus land?",
+   "hi": "मेसोपोटामिया सिंधु क्षेत्र को क्या कहता था?",
+   "vo": "What name did the kings of Mesopotamia use for the Indus land?",
+   "t": 219.61,
+   "cx": 480
+  },
+  {
+   "en": "Can you beat our Indus GK rapid fire?",
+   "hi": "क्या आप हमारा सिंधु जीके रैपिड फ़ायर जीत पाएँगे?",
+   "vo": "And can you beat our Indus GK rapid fire?",
+   "t": 293.3,
+   "cx": 240
+  }
+ ],
+ "cta": {
+  "en": "Answered in Episode 15",
+  "hi": "जवाब एपिसोड 15 में",
+  "vo": "Find out in Episode fifteen. The whole Indus story, plus a GK special.",
+  "t": 12.0,
+  "cx": 240
+ }
+}
