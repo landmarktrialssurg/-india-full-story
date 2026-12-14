@@ -1,200 +1,212 @@
 {
-  "channel": "INDIA : The full Story (UCT0rRfdaL2x4Rni2hyN4Vgg)",
-  "zapier_youtube_connection_id": "02ae6a33-dd23-8e59-afba-1e59553f57c6",
-  "never_use_connection": "02443250-7a21-87c3-ae4c-7923547ac1cf (Landmark Trials channel)",
-  "schedule": "2 episodes a day, published at 09:30 and 21:30 IST",
-  "posted": {
-    "1": "Hp1rK7QwpVU",
-    "2": "C0-Mo3IkaII",
-    "3": "ydj1c9c1V5M",
-    "4": "6GDSBO8BHb4",
-    "5": "Rt26YhGbtnM",
-    "6": "nXFzlFQ2et8",
-    "7": "X2Him-DHSqg",
-    "8": "slTidysik74",
-    "9": "1gzONIE8ayc",
-    "10": "_GAXg90GtMg",
-    "11": "4geW43bq8sw",
-    "12": "2FWOpwhWRow",
-    "13": "8eeEHJm06JE",
-    "14": "f-94DtinLWU",
-    "15": "Uxpa1_nY6Bg",
-    "16": "-swyZod_InM"
-  },
-  "built_not_posted": [],
-  "shorts_posted": {
-    "series": "4ihpePKfhUs",
-    "ep1": "kK5Y0L2xWIg",
-    "ep2": "WdjJbGbIy8g",
-    "ep3": "OmY7UE8GHtI",
-    "ep4": "ZynPia8TQKk",
-    "ep5": "kBhYCQbmCjg",
-    "ep6": "rgN_RE1zAKk",
-    "ep7": "PbiHyIYjmfg",
-    "fact1_ep6_dogs": "yuljWZkNq6I",
-    "ep8": "QKeZeyGLYHQ",
-    "ep9": "ObFJnouoPao",
-    "ep10": "gs52Ewv7AsU",
-    "ep11": "MMXexGjAhM8",
-    "ep12": "zCJLzEboMqI",
-    "ep13": "ya5lhwucIq8",
-    "fact2_ep12_interpreter": "sjExsnGW-S0",
-    "ep14": "78SsDZo_DoQ",
-    "ep15": "8_1rQxdnAuA",
-    "ep16": "iShR-lCMln0"
-  },
-  "shorts_pending": [],
-  "canva_thumbnail_designs": {
-    "1": "DAHbo61inNM",
-    "2": "DAHb0nfXxpk",
-    "3": "DAHc-JXTHzk",
-    "4": "DAHdDT6P7Ao",
-    "5": "DAHdGjfaXbc",
-    "6": "DAHdPd3U7rs",
-    "7": "DAHdPY7mKxA",
-    "8": "DAHdPkZGBCY",
-    "9": "DAHdSs1ZXX8",
-    "10": "DAHdVheRrhc",
-    "11": "DAHdYloieRM",
-    "12": "DAHdbo-F0rY"
-  },
-  "quiz_comments": {
-    "3": "UgxSj1ur9PxANPcbMUN4AaABAg",
-    "4": "UgweYWVswB4-voSiRIF4AaABAg",
-    "5": "UgzPurbIzJZFDZBWvBF4AaABAg",
-    "6": "UgzoJKtPWGOLC9mHeZx4AaABAg",
-    "7": "Ugwvb-4ywR2GN5xGgEx4AaABAg",
-    "8": "Ugzm7MqiVHYoreQzrBx4AaABAg",
-    "9": "UgxuTdLGvEbkcI4Dip54AaABAg",
-    "10": "Ugz_6okV3WcwwDcLq594AaABAg",
-    "11": "Ugxpq2er2f5ke7r7xIh4AaABAg",
-    "12": "UgxyiOUN8HohlJ7nRIV4AaABAg",
-    "13": "UgxhyZauhleTJG3YeCJ4AaABAg",
-    "14": "UgzMpyIffdbiLXYbykJ4AaABAg",
-    "15": "UgynL6o0AwLTofKw_MB4AaABAg",
-    "16": "Ugxz7iTwvxrkAV8aTtR4AaABAg"
-  },
-  "playlists": {
-    "all_in_order": "PLY_QE-2Q_8yg",
-    "stone_age": "PLElYDiVyyvK4",
-    "indus_valley": "PLFlbodZrLE1I",
-    "vedic": "PLOsTTDj2b8HI",
-    "vedic_note": "PLOsTTDj2b8HI = \"Vedic Age & Mahajanapadas | वैदिक युग | UPSC Ancient History\" (created 13 Dec 2026, Eps 16-23)"
-  },
-  "canva_thumbnail_alt_designs": {
-    "5": "DAHdGhqpiYU",
-    "8": "DAHdPiUxCdk",
-    "9": "DAHdSteIjDE",
-    "10": "DAHdVoT78f8",
-    "11": "DAHdYgm_Fps",
-    "12": "DAHdbvtUtCE"
-  },
-  "replied_comments": [],
-  "last_run": {
-    "date": "2026-12-14",
-    "slot": "09:30 IST",
-    "result": "09:30 slot handled by Ujjwal's chat session (Special sp01, megalithic burials); Ep17 is in_progress so nothing was built or uploaded by the scheduled task. Comments checked on the latest videos at 08:20 IST: no new viewer comments, 0 replies. At 08:20 IST the Special CbnfDUjovA4 and its Short ldu8hfWPuQ4 were still private (planned public 09:00/09:30 by the chat session).",
-    "upload_route": null
-  },
-  "in_progress": {},
-  "upload_routes": {
-    "6": "episode via vidIQ (Zapier throttled), Short via Zapier",
-    "7": "episode, question Short and fact Short all via Zapier (connection 02ae6a33)",
-    "8": "episode and question Short via vidIQ (Zapier upload_video throttled 3 times, 21:03-21:30 IST); thumbnail, Hindi localization, quiz comment, Short link and playlists via Zapier API requests",
-    "9": "episode and question Short via Zapier upload_video (connection 02ae6a33); thumbnail, Hindi localization, quiz comment, Short link, playlists via Zapier API requests",
-    "10": "episode and question Short via vidIQ (Zapier upload_video throttled 3 times, 21:00-21:30 IST); thumbnail, Hindi localization, quiz comment, Short link and playlists via Zapier API requests",
-    "11": "episode and question Short via Zapier upload_video (connection 02ae6a33); thumbnail, Hindi localization, quiz comment, Short link, playlists via Zapier API requests",
-    "12": "question Short via Zapier upload_video; episode via vidIQ (Zapier upload_video throttled twice, 21:29 and 21:39 IST); thumbnail, Hindi localization, quiz comment, Short link and playlists via Zapier API requests",
-    "13": "episode, question Short and fact Short all via Zapier upload_video (connection 02ae6a33); thumbnail, localizations (hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests",
-    "14": "episode and question Short via vidIQ (Zapier upload_video throttled: Short 20:59 and 21:09, episode 21:30 and 21:40 IST); thumbnail, localizations (hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests",
-    "15": "episode and question Short via Zapier upload_video (connection 02ae6a33); thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests",
-    "16": "episode and question Short via vidIQ (Zapier upload_video throttled: Short 21:00 and 21:10, episode 21:30 and 21:40 IST); thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests"
-  },
-  "playlist_additions": {
-    "7": [
-      "all_in_order",
-      "stone_age"
-    ],
-    "8": [
-      "all_in_order",
-      "stone_age"
-    ],
-    "9": [
-      "all_in_order",
-      "indus_valley"
-    ],
-    "10": [
-      "all_in_order",
-      "indus_valley"
-    ],
-    "11": [
-      "all_in_order",
-      "indus_valley"
-    ],
-    "12": [
-      "all_in_order",
-      "indus_valley"
-    ],
-    "13": [
-      "all_in_order",
-      "indus_valley"
-    ],
-    "14": [
-      "all_in_order",
-      "indus_valley"
-    ],
-    "15": [
-      "all_in_order",
-      "indus_valley"
-    ],
-    "16": [
-      "all_in_order",
-      "vedic"
-    ]
-  },
-  "thumbnail_template": "DAHdPY7mKxA",
-  "adobe_express_covers": {
-    "10": "urn:aaid:sc:AP:816b0e40-9c7e-4eb5-8cae-a679df2f77a9#p1 (AdobeStock 281849696)",
-    "11": "same doc p2 (AdobeStock 365761479)",
-    "12": "same doc p3 (AdobeStock 301744944)",
-    "13": "v2 (live, 12 Dec): urn:aaid:sc:AP:81888a60-4e19-4df3-a819-207e264f2c05 p1 main \"NO ONE CAN / READ THIS\" (https://to.adobe.com/RQy6zBHU), p2 alt \"CAN YOU / READ IT?\" (https://to.adobe.com/0COs1eMj). Art: Indus stamp-seal impression with script, The Met 49.40.1 (public domain), cropped, graded with Adobe image_apply_adjustments. v1 (replaced): urn:aaid:sc:AP:eabb2a89-... AdobeStock 1862401796 brick well.",
-    "14": "urn:aaid:sc:AP:ae76d588-20bd-43c0-baf1-da15120983e1 p1 main \"WHY THE INDUS / CITIES DIED\" (https://to.adobe.com/M94qL0b3), p2 alt \"WHAT KILLED / THESE CITIES?\" (https://to.adobe.com/DBkqyMo1). Art: AdobeStock 281849319 (Mohenjo-daro, free). Graded version (covers/art_ep14_AdobeStock_281849319_graded.jpg, Adobe image_apply_adjustments) failed to import into Express (image came through blank), so the ungraded cover is live.",
-    "15": "urn:aaid:sc:AP:0fac6983-6c0f-4ba1-aa07-7f6121a98077 p1 main \"THE WHOLE / INDUS STORY\" (https://to.adobe.com/VqAX7F15), p2 alt \"HOW MUCH DO / YOU KNOW?\" (https://to.adobe.com/vTiBLQtK). Art: AdobeStock 281683590 (Harappa site, free). Warm overlay 0.42. (First ungraded export urn:aaid:sc:AP:eedb25df-... not used.)",
-    "16": "urn:aaid:sc:AP:2b78d91a-bda1-4e1c-a515-2478b1560521 p1 main \"WHO WERE THE / VEDIC PEOPLE?\" (https://to.adobe.com/ZG0stExR), p2 alt \"INVASION OR / MIGRATION?\" (https://to.adobe.com/cqL4380X). Art: AdobeStock 572871895 (yajna fire, free), offset right, warm overlay 0.22."
-  },
-  "cover_art_source": "Adobe Stock (free, licensed) rendered via Adobe Express HTML import; Canva AI quota exhausted",
-  "cover_tool": {
-    "13": "Adobe (Stock + Express)",
-    "14": "Adobe (Stock + Express)",
-    "15": "Adobe (Stock + Express)",
-    "16": "Adobe (Stock + Express)"
-  },
-  "episode_lengths": {
-    "13": "6:54",
-    "14": "6:41",
-    "15": "6:49",
-    "16": "6:37"
-  },
-  "cover_art_used": {
-    "13": "Met 49.40.1 Indus seal impression (public domain)",
-    "14": "AdobeStock 281849319 Mohenjo-daro ruins (free licence)",
-    "15": "AdobeStock 281683590 Harappa archaeological site (free licence)",
-    "16": "AdobeStock 572871895 yajna fire ritual (free licence)"
-  },
-  "specials": {
-    "sp01": {
-      "title": "11 Types of Megalithic Burials (Keeladi Museum panels)",
-      "video": "CbnfDUjovA4",
-      "short": "ldu8hfWPuQ4",
-      "status": "Short public 08:58 IST, video public 09:30 IST, 14 Dec 2026",
-      "length": "6:26",
-      "cover": "Adobe Express urn:aaid:sc:AP:840c8cee-16ec-4cbe-9c7a-d1a454a98d67 p1 \"11 TYPES OF / STONE GRAVES\" (chosen by Ujjwal), p2 alt \"GRAVES OF / GIANT STONES\"; AdobeStock 247986461 (dolmen, Salvatierra, Spain, free)",
-      "playlists": [
-        "stone_age"
-      ],
-      "upload_route": "Zapier upload_video (private), then videos.update to public",
-      "quiz_comment": "Ugygb-X83yU6iAD1Hgh4AaABAg",
-      "localizations": "en, hi, ta, te, bn, mr"
-    }
+ "channel": "INDIA : The full Story (UCT0rRfdaL2x4Rni2hyN4Vgg)",
+ "zapier_youtube_connection_id": "02ae6a33-dd23-8e59-afba-1e59553f57c6",
+ "never_use_connection": "02443250-7a21-87c3-ae4c-7923547ac1cf (Landmark Trials channel)",
+ "schedule": "2 episodes a day, published at 09:30 and 21:30 IST",
+ "posted": {
+  "1": "Hp1rK7QwpVU",
+  "2": "C0-Mo3IkaII",
+  "3": "ydj1c9c1V5M",
+  "4": "6GDSBO8BHb4",
+  "5": "Rt26YhGbtnM",
+  "6": "nXFzlFQ2et8",
+  "7": "X2Him-DHSqg",
+  "8": "slTidysik74",
+  "9": "1gzONIE8ayc",
+  "10": "_GAXg90GtMg",
+  "11": "4geW43bq8sw",
+  "12": "2FWOpwhWRow",
+  "13": "8eeEHJm06JE",
+  "14": "f-94DtinLWU",
+  "15": "Uxpa1_nY6Bg",
+  "16": "-swyZod_InM",
+  "17": "DHGVuwNLWSI"
+ },
+ "built_not_posted": [],
+ "shorts_posted": {
+  "series": "4ihpePKfhUs",
+  "ep1": "kK5Y0L2xWIg",
+  "ep2": "WdjJbGbIy8g",
+  "ep3": "OmY7UE8GHtI",
+  "ep4": "ZynPia8TQKk",
+  "ep5": "kBhYCQbmCjg",
+  "ep6": "rgN_RE1zAKk",
+  "ep7": "PbiHyIYjmfg",
+  "fact1_ep6_dogs": "yuljWZkNq6I",
+  "ep8": "QKeZeyGLYHQ",
+  "ep9": "ObFJnouoPao",
+  "ep10": "gs52Ewv7AsU",
+  "ep11": "MMXexGjAhM8",
+  "ep12": "zCJLzEboMqI",
+  "ep13": "ya5lhwucIq8",
+  "fact2_ep12_interpreter": "sjExsnGW-S0",
+  "ep14": "78SsDZo_DoQ",
+  "ep15": "8_1rQxdnAuA",
+  "ep16": "iShR-lCMln0",
+  "ep17": "DzXNuOChXAw"
+ },
+ "shorts_pending": [],
+ "canva_thumbnail_designs": {
+  "1": "DAHbo61inNM",
+  "2": "DAHb0nfXxpk",
+  "3": "DAHc-JXTHzk",
+  "4": "DAHdDT6P7Ao",
+  "5": "DAHdGjfaXbc",
+  "6": "DAHdPd3U7rs",
+  "7": "DAHdPY7mKxA",
+  "8": "DAHdPkZGBCY",
+  "9": "DAHdSs1ZXX8",
+  "10": "DAHdVheRrhc",
+  "11": "DAHdYloieRM",
+  "12": "DAHdbo-F0rY"
+ },
+ "quiz_comments": {
+  "3": "UgxSj1ur9PxANPcbMUN4AaABAg",
+  "4": "UgweYWVswB4-voSiRIF4AaABAg",
+  "5": "UgzPurbIzJZFDZBWvBF4AaABAg",
+  "6": "UgzoJKtPWGOLC9mHeZx4AaABAg",
+  "7": "Ugwvb-4ywR2GN5xGgEx4AaABAg",
+  "8": "Ugzm7MqiVHYoreQzrBx4AaABAg",
+  "9": "UgxuTdLGvEbkcI4Dip54AaABAg",
+  "10": "Ugz_6okV3WcwwDcLq594AaABAg",
+  "11": "Ugxpq2er2f5ke7r7xIh4AaABAg",
+  "12": "UgxyiOUN8HohlJ7nRIV4AaABAg",
+  "13": "UgxhyZauhleTJG3YeCJ4AaABAg",
+  "14": "UgzMpyIffdbiLXYbykJ4AaABAg",
+  "15": "UgynL6o0AwLTofKw_MB4AaABAg",
+  "16": "Ugxz7iTwvxrkAV8aTtR4AaABAg",
+  "17": "Ugw0OviA0LtiC1NWGG54AaABAg"
+ },
+ "playlists": {
+  "all_in_order": "PLY_QE-2Q_8yg",
+  "stone_age": "PLElYDiVyyvK4",
+  "indus_valley": "PLFlbodZrLE1I",
+  "vedic": "PLOsTTDj2b8HI",
+  "vedic_note": "PLOsTTDj2b8HI = \"Vedic Age & Mahajanapadas | वैदिक युग | UPSC Ancient History\" (created 13 Dec 2026, Eps 16-23)"
+ },
+ "canva_thumbnail_alt_designs": {
+  "5": "DAHdGhqpiYU",
+  "8": "DAHdPiUxCdk",
+  "9": "DAHdSteIjDE",
+  "10": "DAHdVoT78f8",
+  "11": "DAHdYgm_Fps",
+  "12": "DAHdbvtUtCE"
+ },
+ "replied_comments": [],
+ "last_run": {
+  "date": "2026-12-14",
+  "slot": "21:30 IST",
+  "result": "Ep17 (Battle of Ten Kings, 6:43) built and posted; Short DzXNuOChXAw public 21:11 IST, episode DHGVuwNLWSI public 21:41 IST via vidIQ (Zapier throttled). Comments checked on latest videos: no new viewer comments, 0 replies. Research: Wikipedia/Britannica/NCERT/NIOS fetches were blocked this run; used Wikiwand, cbc.gov.in, GKToday, Vision IAS, PW Only IAS, EPFL (see episodes/ep17/sources.md).",
+  "upload_route": "vidIQ"
+ },
+ "in_progress": {},
+ "upload_routes": {
+  "6": "episode via vidIQ (Zapier throttled), Short via Zapier",
+  "7": "episode, question Short and fact Short all via Zapier (connection 02ae6a33)",
+  "8": "episode and question Short via vidIQ (Zapier upload_video throttled 3 times, 21:03-21:30 IST); thumbnail, Hindi localization, quiz comment, Short link and playlists via Zapier API requests",
+  "9": "episode and question Short via Zapier upload_video (connection 02ae6a33); thumbnail, Hindi localization, quiz comment, Short link, playlists via Zapier API requests",
+  "10": "episode and question Short via vidIQ (Zapier upload_video throttled 3 times, 21:00-21:30 IST); thumbnail, Hindi localization, quiz comment, Short link and playlists via Zapier API requests",
+  "11": "episode and question Short via Zapier upload_video (connection 02ae6a33); thumbnail, Hindi localization, quiz comment, Short link, playlists via Zapier API requests",
+  "12": "question Short via Zapier upload_video; episode via vidIQ (Zapier upload_video throttled twice, 21:29 and 21:39 IST); thumbnail, Hindi localization, quiz comment, Short link and playlists via Zapier API requests",
+  "13": "episode, question Short and fact Short all via Zapier upload_video (connection 02ae6a33); thumbnail, localizations (hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests",
+  "14": "episode and question Short via vidIQ (Zapier upload_video throttled: Short 20:59 and 21:09, episode 21:30 and 21:40 IST); thumbnail, localizations (hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests",
+  "15": "episode and question Short via Zapier upload_video (connection 02ae6a33); thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests",
+  "16": "episode and question Short via vidIQ (Zapier upload_video throttled: Short 21:00 and 21:10, episode 21:30 and 21:40 IST); thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests",
+  "17": "episode and question Short via vidIQ (Zapier upload_video throttled: Short 21:00 and 21:10, episode 21:30 and 21:40 IST); thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests"
+ },
+ "playlist_additions": {
+  "7": [
+   "all_in_order",
+   "stone_age"
+  ],
+  "8": [
+   "all_in_order",
+   "stone_age"
+  ],
+  "9": [
+   "all_in_order",
+   "indus_valley"
+  ],
+  "10": [
+   "all_in_order",
+   "indus_valley"
+  ],
+  "11": [
+   "all_in_order",
+   "indus_valley"
+  ],
+  "12": [
+   "all_in_order",
+   "indus_valley"
+  ],
+  "13": [
+   "all_in_order",
+   "indus_valley"
+  ],
+  "14": [
+   "all_in_order",
+   "indus_valley"
+  ],
+  "15": [
+   "all_in_order",
+   "indus_valley"
+  ],
+  "16": [
+   "all_in_order",
+   "vedic"
+  ],
+  "17": [
+   "all_in_order",
+   "vedic"
+  ]
+ },
+ "thumbnail_template": "DAHdPY7mKxA",
+ "adobe_express_covers": {
+  "10": "urn:aaid:sc:AP:816b0e40-9c7e-4eb5-8cae-a679df2f77a9#p1 (AdobeStock 281849696)",
+  "11": "same doc p2 (AdobeStock 365761479)",
+  "12": "same doc p3 (AdobeStock 301744944)",
+  "13": "v2 (live, 12 Dec): urn:aaid:sc:AP:81888a60-4e19-4df3-a819-207e264f2c05 p1 main \"NO ONE CAN / READ THIS\" (https://to.adobe.com/RQy6zBHU), p2 alt \"CAN YOU / READ IT?\" (https://to.adobe.com/0COs1eMj). Art: Indus stamp-seal impression with script, The Met 49.40.1 (public domain), cropped, graded with Adobe image_apply_adjustments. v1 (replaced): urn:aaid:sc:AP:eabb2a89-... AdobeStock 1862401796 brick well.",
+  "14": "urn:aaid:sc:AP:ae76d588-20bd-43c0-baf1-da15120983e1 p1 main \"WHY THE INDUS / CITIES DIED\" (https://to.adobe.com/M94qL0b3), p2 alt \"WHAT KILLED / THESE CITIES?\" (https://to.adobe.com/DBkqyMo1). Art: AdobeStock 281849319 (Mohenjo-daro, free). Graded version (covers/art_ep14_AdobeStock_281849319_graded.jpg, Adobe image_apply_adjustments) failed to import into Express (image came through blank), so the ungraded cover is live.",
+  "15": "urn:aaid:sc:AP:0fac6983-6c0f-4ba1-aa07-7f6121a98077 p1 main \"THE WHOLE / INDUS STORY\" (https://to.adobe.com/VqAX7F15), p2 alt \"HOW MUCH DO / YOU KNOW?\" (https://to.adobe.com/vTiBLQtK). Art: AdobeStock 281683590 (Harappa site, free). Warm overlay 0.42. (First ungraded export urn:aaid:sc:AP:eedb25df-... not used.)",
+  "16": "urn:aaid:sc:AP:2b78d91a-bda1-4e1c-a515-2478b1560521 p1 main \"WHO WERE THE / VEDIC PEOPLE?\" (https://to.adobe.com/ZG0stExR), p2 alt \"INVASION OR / MIGRATION?\" (https://to.adobe.com/cqL4380X). Art: AdobeStock 572871895 (yajna fire, free), offset right, warm overlay 0.22.",
+  "17": "urn:aaid:sc:AP:26ad9e56-a288-4cd2-b3bd-d230471adab0 p1 main \"10 KINGS / VS 1 KING\" (https://to.adobe.com/0H4I6Ez0), p2 alt \"THE RIVER / DECIDED IT\" (https://to.adobe.com/apiWUEfN). Art: AdobeStock 162592506 (free), ungraded with warm overlay 0.45 + top fade (Adobe image_apply_adjustments failed: session token expiring; an ffmpeg-graded copy uploaded via GitHub URL came through blank in Express, urn:aaid:sc:AP:3be78383-... not used)."
+ },
+ "cover_art_source": "Adobe Stock (free, licensed) rendered via Adobe Express HTML import; Canva AI quota exhausted",
+ "cover_tool": {
+  "13": "Adobe (Stock + Express)",
+  "14": "Adobe (Stock + Express)",
+  "15": "Adobe (Stock + Express)",
+  "16": "Adobe (Stock + Express)",
+  "17": "Adobe (Stock + Express)"
+ },
+ "episode_lengths": {
+  "13": "6:54",
+  "14": "6:41",
+  "15": "6:49",
+  "16": "6:37",
+  "17": "6:43"
+ },
+ "cover_art_used": {
+  "13": "Met 49.40.1 Indus seal impression (public domain)",
+  "14": "AdobeStock 281849319 Mohenjo-daro ruins (free licence)",
+  "15": "AdobeStock 281683590 Harappa archaeological site (free licence)",
+  "16": "AdobeStock 572871895 yajna fire ritual (free licence)",
+  "17": "AdobeStock 162592506 Krishna-Arjuna bronze chariot, Brahma Sarovar, Kurukshetra (free licence)"
+ },
+ "specials": {
+  "sp01": {
+   "title": "11 Types of Megalithic Burials (Keeladi Museum panels)",
+   "video": "CbnfDUjovA4",
+   "short": "ldu8hfWPuQ4",
+   "status": "Short public 08:58 IST, video public 09:30 IST, 14 Dec 2026",
+   "length": "6:26",
+   "cover": "Adobe Express urn:aaid:sc:AP:840c8cee-16ec-4cbe-9c7a-d1a454a98d67 p1 \"11 TYPES OF / STONE GRAVES\" (chosen by Ujjwal), p2 alt \"GRAVES OF / GIANT STONES\"; AdobeStock 247986461 (dolmen, Salvatierra, Spain, free)",
+   "playlists": [
+    "stone_age"
+   ],
+   "upload_route": "Zapier upload_video (private), then videos.update to public",
+   "quiz_comment": "Ugygb-X83yU6iAD1Hgh4AaABAg",
+   "localizations": "en, hi, ta, te, bn, mr"
   }
+ }
 }
