@@ -1,0 +1,14 @@
+{
+ "ep": 17,
+ "key": "ep17",
+ "video": "/home/claude/ep17/video.mp4",
+ "title": "The Battle of Ten Kings",
+ "title_hi": "दस राजाओं का युद्ध",
+ "questions": [
+  {"en": "Why did ten kings unite against one?", "hi": "दस राजा एक के ख़िलाफ़ क्यों एकजुट हुए?", "vo": "Why did ten kings unite against just one?", "t": 1.2, "cx": 480},
+  {"en": "How could a river decide a battle?", "hi": "एक नदी युद्ध का फ़ैसला कैसे कर सकती है?", "vo": "How could a river decide a battle?", "t": 200.8, "cx": 240},
+  {"en": "Who could stop a Vedic chief?", "hi": "एक वैदिक मुखिया को कौन रोक सकता था?", "vo": "In the Rigvedic age, who could stop a chief?", "t": 83.2, "cx": 480},
+  {"en": "Where does the name Bharat come from?", "hi": "भारत नाम कहाँ से आया?", "vo": "And where does the name Bharat come from?", "t": 22.6, "cx": 240}
+ ],
+ "cta": {"en": "Answered in Episode 17", "hi": "जवाब एपिसोड 17 में", "vo": "Find out in Episode seventeen. The Battle of Ten Kings.", "t": 18.4, "cx": 240}
+}

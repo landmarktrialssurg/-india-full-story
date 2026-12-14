@@ -15,7 +15,7 @@ reg('noto-sans-devanagari', 'devanagari', 600, 'NotoDev'); reg('noto-sans-devana
 const W = 1920, H = 1080, FPS = 30;
 const GOLD = '#e3b45f', CREAM = '#f3e6cc', OCHRE = '#c8643a', HIC = 'rgba(243,230,204,0.82)';
 const LB = 110;
-const EP = { n: 17, en: 'THE BATTLE OF TEN KINGS', big: 'The Battle of Ten Kings', hi: 'दस राजाओं का युद्ध', title: 'Life in the Rigvedic Age', next: 'The Later Vedic Age: Kuru, Panchala and Iron', nexthi: 'उत्तर वैदिक युग: कुरु, पांचाल और लोहा' };
+const EP = { n: 17, en: 'THE BATTLE OF TEN KINGS', big: 'The Battle of Ten Kings', hi: 'दस राजाओं का युद्ध', title: 'Life in the Rigvedic Age', next: 'The Later Vedic Age', nexthi: 'उत्तर वैदिक युग: कुरु, पांचाल और लोहा' };
 
 // ---------- timeline: each segment fits the longer of the two languages ----------
 const EN = JSON.parse(fs.readFileSync(D2 + 'en_tim.json')), HI = JSON.parse(fs.readFileSync(D2 + 'hi_tim.json'));
