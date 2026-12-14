@@ -181,5 +181,19 @@
     "14": "AdobeStock 281849319 Mohenjo-daro ruins (free licence)",
     "15": "AdobeStock 281683590 Harappa archaeological site (free licence)",
     "16": "AdobeStock 572871895 yajna fire ritual (free licence)"
+  },
+  "specials": {
+    "sp01": {
+      "title": "11 Types of Megalithic Burials (Keeladi Museum panels)",
+      "video": "CbnfDUjovA4",
+      "short": "ldu8hfWPuQ4",
+      "status": "uploaded private 14 Dec 06:00 IST; Short public ~09:00 IST, video public 09:30 IST 14 Dec",
+      "length": "6:26",
+      "cover": "Adobe Express urn:aaid:sc:AP:840c8cee-16ec-4cbe-9c7a-d1a454a98d67 p1 \"11 TYPES OF / STONE GRAVES\" (chosen by Ujjwal), p2 alt \"GRAVES OF / GIANT STONES\"; AdobeStock 247986461 (dolmen, Salvatierra, Spain, free)",
+      "playlists": [
+        "stone_age"
+      ],
+      "upload_route": "Zapier upload_video (private), then videos.update to public"
+    }
   }
 }
