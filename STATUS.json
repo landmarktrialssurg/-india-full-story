@@ -96,9 +96,7 @@
     "result": "09:30 slot handled by Ujjwal's chat session (Special sp01, megalithic burials); Ep17 is in_progress so nothing was built or uploaded by the scheduled task. Comments checked on the latest videos at 08:20 IST: no new viewer comments, 0 replies. At 08:20 IST the Special CbnfDUjovA4 and its Short ldu8hfWPuQ4 were still private (planned public 09:00/09:30 by the chat session).",
     "upload_route": null
   },
-  "in_progress": {
-    "17": "Slot 09:30 IST 14 Dec is used by the megalith Special (sp01), published by Ujjwal's chat session. Do not build Ep17 in the 09:30 run; this entry is removed after the Special is live, so the 21:30 run builds Ep17."
-  },
+  "in_progress": {},
   "upload_routes": {
     "6": "episode via vidIQ (Zapier throttled), Short via Zapier",
     "7": "episode, question Short and fact Short all via Zapier (connection 02ae6a33)",
@@ -188,13 +186,15 @@
       "title": "11 Types of Megalithic Burials (Keeladi Museum panels)",
       "video": "CbnfDUjovA4",
       "short": "ldu8hfWPuQ4",
-      "status": "uploaded private 14 Dec 06:00 IST; Short public ~09:00 IST, video public 09:30 IST 14 Dec",
+      "status": "Short public 08:58 IST, video public 09:30 IST, 14 Dec 2026",
       "length": "6:26",
       "cover": "Adobe Express urn:aaid:sc:AP:840c8cee-16ec-4cbe-9c7a-d1a454a98d67 p1 \"11 TYPES OF / STONE GRAVES\" (chosen by Ujjwal), p2 alt \"GRAVES OF / GIANT STONES\"; AdobeStock 247986461 (dolmen, Salvatierra, Spain, free)",
       "playlists": [
         "stone_age"
       ],
-      "upload_route": "Zapier upload_video (private), then videos.update to public"
+      "upload_route": "Zapier upload_video (private), then videos.update to public",
+      "quiz_comment": "Ugygb-X83yU6iAD1Hgh4AaABAg",
+      "localizations": "en, hi, ta, te, bn, mr"
     }
   }
 }
