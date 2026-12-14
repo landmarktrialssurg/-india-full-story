@@ -91,9 +91,10 @@
   },
   "replied_comments": [],
   "last_run": {
-    "date": "2026-12-13",
-    "result": "Ep16 (Who were the Vedic people?, 6:37) published ~21:41 IST via vidIQ (Zapier throttled 4 times); question Short iShR-lCMln0 ~21:11 IST via vidIQ. Cover in Adobe (Stock 572871895 + Express doc 2b78d91a). New Vedic era playlist PLOsTTDj2b8HI. No new viewer comments. Wikipedia pages could not be fetched; script uses NIOS, NCERT notes, EBSCO and the 2019 Cell/Science DNA papers. Hindi narration sped 1.1x.",
-    "upload_route": "vidiq"
+    "date": "2026-12-14",
+    "slot": "09:30 IST",
+    "result": "09:30 slot handled by Ujjwal's chat session (Special sp01, megalithic burials); Ep17 is in_progress so nothing was built or uploaded by the scheduled task. Comments checked on the latest videos at 08:20 IST: no new viewer comments, 0 replies. At 08:20 IST the Special CbnfDUjovA4 and its Short ldu8hfWPuQ4 were still private (planned public 09:00/09:30 by the chat session).",
+    "upload_route": null
   },
   "in_progress": {
     "17": "Slot 09:30 IST 14 Dec is used by the megalith Special (sp01), published by Ujjwal's chat session. Do not build Ep17 in the 09:30 run; this entry is removed after the Special is live, so the 21:30 run builds Ep17."
