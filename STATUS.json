@@ -95,7 +95,9 @@
     "result": "Ep16 (Who were the Vedic people?, 6:37) published ~21:41 IST via vidIQ (Zapier throttled 4 times); question Short iShR-lCMln0 ~21:11 IST via vidIQ. Cover in Adobe (Stock 572871895 + Express doc 2b78d91a). New Vedic era playlist PLOsTTDj2b8HI. No new viewer comments. Wikipedia pages could not be fetched; script uses NIOS, NCERT notes, EBSCO and the 2019 Cell/Science DNA papers. Hindi narration sped 1.1x.",
     "upload_route": "vidiq"
   },
-  "in_progress": {},
+  "in_progress": {
+    "17": "Slot 09:30 IST 14 Dec is used by the megalith Special (sp01), published by Ujjwal's chat session. Do not build Ep17 in the 09:30 run; this entry is removed after the Special is live, so the 21:30 run builds Ep17."
+  },
   "upload_routes": {
     "6": "episode via vidIQ (Zapier throttled), Short via Zapier",
     "7": "episode, question Short and fact Short all via Zapier (connection 02ae6a33)",
