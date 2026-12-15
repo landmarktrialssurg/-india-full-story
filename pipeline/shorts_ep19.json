@@ -1,0 +1,44 @@
+{
+ "ep": 19,
+ "key": "ep19",
+ "video": "/home/claude/ep19/video.mp4",
+ "title": "The Upanishads",
+ "title_hi": "उपनिषद",
+ "questions": [
+  {
+   "en": "What happens after we die?",
+   "hi": "मरने के बाद क्या होता है?",
+   "vo": "What happens after we die?",
+   "t": 2.2,
+   "cx": 480
+  },
+  {
+   "en": "Can wealth make you immortal?",
+   "hi": "क्या दौलत अमर कर सकती है?",
+   "vo": "Can all the wealth in the world make you immortal?",
+   "t": 142.28,
+   "cx": 480
+  },
+  {
+   "en": "Why drop salt into water?",
+   "hi": "पानी में नमक क्यों डाला गया?",
+   "vo": "Why did a father ask his son to drop salt into water?",
+   "t": 174.58,
+   "cx": 480
+  },
+  {
+   "en": "How old are the Upanishads?",
+   "hi": "उपनिषद कितने पुराने हैं?",
+   "vo": "And how old are the Upanishads, really?",
+   "t": 67.36,
+   "cx": 240
+  }
+ ],
+ "cta": {
+  "en": "Answered in Episode 19",
+  "hi": "जवाब एपिसोड 19 में",
+  "vo": "Find out in Episode nineteen. The Upanishads.",
+  "t": 18.88,
+  "cx": 240
+ }
+}
