@@ -20,7 +20,8 @@
   "14": "f-94DtinLWU",
   "15": "Uxpa1_nY6Bg",
   "16": "-swyZod_InM",
-  "17": "DHGVuwNLWSI"
+  "17": "DHGVuwNLWSI",
+  "18": "Vwi9JisOEJk"
  },
  "built_not_posted": [],
  "shorts_posted": {
@@ -43,7 +44,8 @@
   "ep14": "78SsDZo_DoQ",
   "ep15": "8_1rQxdnAuA",
   "ep16": "iShR-lCMln0",
-  "ep17": "DzXNuOChXAw"
+  "ep17": "DzXNuOChXAw",
+  "ep18": "Yj7UGsZ7dW8"
  },
  "shorts_pending": [],
  "canva_thumbnail_designs": {
@@ -75,7 +77,8 @@
   "14": "UgzMpyIffdbiLXYbykJ4AaABAg",
   "15": "UgynL6o0AwLTofKw_MB4AaABAg",
   "16": "Ugxz7iTwvxrkAV8aTtR4AaABAg",
-  "17": "Ugw0OviA0LtiC1NWGG54AaABAg"
+  "17": "Ugw0OviA0LtiC1NWGG54AaABAg",
+  "18": "UgwksCy35XowoU-THaJ4AaABAg"
  },
  "playlists": {
   "all_in_order": "PLY_QE-2Q_8yg",
@@ -94,10 +97,10 @@
  },
  "replied_comments": [],
  "last_run": {
-  "date": "2026-12-14",
-  "slot": "21:30 IST",
-  "result": "Ep17 (Battle of Ten Kings, 6:43) built and posted; Short DzXNuOChXAw public 21:11 IST, episode DHGVuwNLWSI public 21:41 IST via vidIQ (Zapier throttled). Comments checked on latest videos: no new viewer comments, 0 replies. Research: Wikipedia/Britannica/NCERT/NIOS fetches were blocked this run; used Wikiwand, cbc.gov.in, GKToday, Vision IAS, PW Only IAS, EPFL (see episodes/ep17/sources.md).",
-  "upload_route": "vidIQ"
+  "date": "2026-12-15",
+  "slot": "09:30 IST",
+  "result": "Ep18 (The Later Vedic Age, 6:56) built and posted; Short Yj7UGsZ7dW8 public 09:01 IST, episode Vwi9JisOEJk public 09:30 IST, both via Zapier. Comments: no new viewer comments, 0 replies. Wikipedia pages opened this run; R. S. Sharma / NCERT not reachable (see episodes/ep18/sources.md). Hindi voice made at HISPEED=1.085 to stay under 7:00.",
+  "upload_route": "Zapier"
  },
  "in_progress": {},
  "upload_routes": {
@@ -112,7 +115,8 @@
   "14": "episode and question Short via vidIQ (Zapier upload_video throttled: Short 20:59 and 21:09, episode 21:30 and 21:40 IST); thumbnail, localizations (hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests",
   "15": "episode and question Short via Zapier upload_video (connection 02ae6a33); thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests",
   "16": "episode and question Short via vidIQ (Zapier upload_video throttled: Short 21:00 and 21:10, episode 21:30 and 21:40 IST); thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests",
-  "17": "episode and question Short via vidIQ (Zapier upload_video throttled: Short 21:00 and 21:10, episode 21:30 and 21:40 IST); thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests"
+  "17": "episode and question Short via vidIQ (Zapier upload_video throttled: Short 21:00 and 21:10, episode 21:30 and 21:40 IST); thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests",
+  "18": "episode and question Short via Zapier upload_video (connection 02ae6a33), both first try; thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests"
  },
  "playlist_additions": {
   "7": [
@@ -158,6 +162,10 @@
   "17": [
    "all_in_order",
    "vedic"
+  ],
+  "18": [
+   "all_in_order",
+   "vedic"
   ]
  },
  "thumbnail_template": "DAHdPY7mKxA",
@@ -169,7 +177,8 @@
   "14": "urn:aaid:sc:AP:ae76d588-20bd-43c0-baf1-da15120983e1 p1 main \"WHY THE INDUS / CITIES DIED\" (https://to.adobe.com/M94qL0b3), p2 alt \"WHAT KILLED / THESE CITIES?\" (https://to.adobe.com/DBkqyMo1). Art: AdobeStock 281849319 (Mohenjo-daro, free). Graded version (covers/art_ep14_AdobeStock_281849319_graded.jpg, Adobe image_apply_adjustments) failed to import into Express (image came through blank), so the ungraded cover is live.",
   "15": "urn:aaid:sc:AP:0fac6983-6c0f-4ba1-aa07-7f6121a98077 p1 main \"THE WHOLE / INDUS STORY\" (https://to.adobe.com/VqAX7F15), p2 alt \"HOW MUCH DO / YOU KNOW?\" (https://to.adobe.com/vTiBLQtK). Art: AdobeStock 281683590 (Harappa site, free). Warm overlay 0.42. (First ungraded export urn:aaid:sc:AP:eedb25df-... not used.)",
   "16": "urn:aaid:sc:AP:2b78d91a-bda1-4e1c-a515-2478b1560521 p1 main \"WHO WERE THE / VEDIC PEOPLE?\" (https://to.adobe.com/ZG0stExR), p2 alt \"INVASION OR / MIGRATION?\" (https://to.adobe.com/cqL4380X). Art: AdobeStock 572871895 (yajna fire, free), offset right, warm overlay 0.22.",
-  "17": "urn:aaid:sc:AP:26ad9e56-a288-4cd2-b3bd-d230471adab0 p1 main \"10 KINGS / VS 1 KING\" (https://to.adobe.com/0H4I6Ez0), p2 alt \"THE RIVER / DECIDED IT\" (https://to.adobe.com/apiWUEfN). Art: AdobeStock 162592506 (free), ungraded with warm overlay 0.45 + top fade (Adobe image_apply_adjustments failed: session token expiring; an ffmpeg-graded copy uploaded via GitHub URL came through blank in Express, urn:aaid:sc:AP:3be78383-... not used)."
+  "17": "urn:aaid:sc:AP:26ad9e56-a288-4cd2-b3bd-d230471adab0 p1 main \"10 KINGS / VS 1 KING\" (https://to.adobe.com/0H4I6Ez0), p2 alt \"THE RIVER / DECIDED IT\" (https://to.adobe.com/apiWUEfN). Art: AdobeStock 162592506 (free), ungraded with warm overlay 0.45 + top fade (Adobe image_apply_adjustments failed: session token expiring; an ffmpeg-graded copy uploaded via GitHub URL came through blank in Express, urn:aaid:sc:AP:3be78383-... not used).",
+  "18": "urn:aaid:sc:AP:7680e42f-4731-4063-b61f-3efa14581c99 p1 main \"IRON AGE / KINGS\" (https://to.adobe.com/QXAS97R4), p2 alt \"TRIBES TO / KINGDOMS\" (https://to.adobe.com/hhS0pdYM). Art: AdobeStock 373227696 (hammer on glowing iron, free), ungraded, warm overlay 0.12. Stock presigned URL in the HTML imports fine (use it, not a GitHub URL)."
  },
  "cover_art_source": "Adobe Stock (free, licensed) rendered via Adobe Express HTML import; Canva AI quota exhausted",
  "cover_tool": {
@@ -177,21 +186,24 @@
   "14": "Adobe (Stock + Express)",
   "15": "Adobe (Stock + Express)",
   "16": "Adobe (Stock + Express)",
-  "17": "Adobe (Stock + Express)"
+  "17": "Adobe (Stock + Express)",
+  "18": "Adobe (Stock + Express)"
  },
  "episode_lengths": {
   "13": "6:54",
   "14": "6:41",
   "15": "6:49",
   "16": "6:37",
-  "17": "6:43"
+  "17": "6:43",
+  "18": "6:56"
  },
  "cover_art_used": {
   "13": "Met 49.40.1 Indus seal impression (public domain)",
   "14": "AdobeStock 281849319 Mohenjo-daro ruins (free licence)",
   "15": "AdobeStock 281683590 Harappa archaeological site (free licence)",
   "16": "AdobeStock 572871895 yajna fire ritual (free licence)",
-  "17": "AdobeStock 162592506 Krishna-Arjuna bronze chariot, Brahma Sarovar, Kurukshetra (free licence)"
+  "17": "AdobeStock 162592506 Krishna-Arjuna bronze chariot, Brahma Sarovar, Kurukshetra (free licence)",
+  "18": "AdobeStock 373227696 blacksmith forging iron, sparks (free licence)"
  },
  "specials": {
   "sp01": {
