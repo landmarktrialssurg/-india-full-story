@@ -1,0 +1,44 @@
+{
+ "ep": 18,
+ "key": "ep18",
+ "video": "/home/claude/ep18/video.mp4",
+ "title": "The Later Vedic Age",
+ "title_hi": "उत्तर वैदिक युग",
+ "questions": [
+  {
+   "en": "Why was a royal horse set free?",
+   "hi": "एक शाही घोड़ा खुला क्यों छोड़ा गया?",
+   "vo": "Why was a royal horse set free?",
+   "t": 2.2,
+   "cx": 480
+  },
+  {
+   "en": "How does a chief become a king?",
+   "hi": "मुखिया राजा कैसे बनता है?",
+   "vo": "How does a tribal chief become a king?",
+   "t": 121.0,
+   "cx": 240
+  },
+  {
+   "en": "How old is iron in India?",
+   "hi": "भारत में लोहा कितना पुराना है?",
+   "vo": "How old is iron in India?",
+   "t": 229.44,
+   "cx": 480
+  },
+  {
+   "en": "Why did a royal capital move?",
+   "hi": "एक शाही राजधानी क्यों बदली?",
+   "vo": "And why did a royal capital have to move?",
+   "t": 292.66,
+   "cx": 240
+  }
+ ],
+ "cta": {
+  "en": "Answered in Episode 18",
+  "hi": "जवाब एपिसोड 18 में",
+  "vo": "Find out in Episode eighteen. The Later Vedic Age.",
+  "t": 19.28,
+  "cx": 240
+ }
+}
