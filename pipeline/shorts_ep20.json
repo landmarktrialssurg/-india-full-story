@@ -1,0 +1,10 @@
+{
+ "ep": 20, "key": "ep20", "video": "/home/claude/ep20/video.mp4", "title": "The 16 Mahajanapadas", "title_hi": "सोलह महाजनपद",
+ "questions": [
+  {"en": "Which ancient state had no single king?", "hi": "किस प्राचीन राज्य में एक राजा नहीं था?", "vo": "Which ancient Indian state had no single king?", "seg": 32, "cx": 480},
+  {"en": "Why did these cities build huge walls?", "hi": "इन शहरों ने विशाल दीवारें क्यों बनाईं?", "vo": "Why did its cities build such huge walls?", "seg": 22, "cx": 480},
+  {"en": "Who was kept out of the assembly?", "hi": "सभा से किसे बाहर रखा गया?", "vo": "Who was kept out of the great assembly?", "seg": 35, "cx": 240},
+  {"en": "Sixteen states. Who came out on top?", "hi": "सोलह राज्य। सबसे ऊपर कौन?", "vo": "And of sixteen rival states, which one came out on top?", "seg": 20, "cx": 240}
+ ],
+ "cta": {"en": "Answered in Episode 20", "hi": "जवाब एपिसोड 20 में", "vo": "Find out in Episode twenty. The sixteen Mahaa-jana-padas.", "seg": 2, "cx": 240}
+}

@@ -1,9 +1,9 @@
-# Voice chain, music bed, mix and -14 LUFS gain used from Ep19 (paths say ep19: change per episode)
+# Voice chain, music bed, mix and -14 LUFS gain used from Ep20 (paths say ep20: change per episode)
 set -e
-cd /home/claude/ep19; mkdir -p out
+cd /home/claude/ep20; mkdir -p out
 for L in en hi; do ffmpeg -y -loglevel error -i ${L}_raw.wav -af "aresample=48000,asetrate=44640,aresample=48000,atempo=1.0752688,bass=g=3:f=110,acompressor=threshold=-20dB:ratio=3:attack=8:release=160:makeup=2,aecho=0.85:0.7:45:0.10" $L.wav; ffprobe -v error -show_entries format=duration -of csv=p=0 ${L}_raw.wav $L.wav 2>/dev/null || true; done
 D=$(python3 -c "import json;s=json.load(open('segments.json'))[-1];print(round(s['start']+s['dur'],3))"); echo TOTAL $D
 ffmpeg -y -loglevel error -f lavfi -i "aevalsrc='0.20*sin(2*PI*73.42*t)*(0.7+0.3*sin(2*PI*0.08*t))+0.12*sin(2*PI*110*t)*(0.6+0.4*sin(2*PI*0.06*t+1))+0.08*sin(2*PI*164.8*t)*(0.5+0.5*sin(2*PI*0.05*t+2))+0.035*sin(2*PI*220*t)*(0.5+0.5*sin(2*PI*0.07*t+3))|0.20*sin(2*PI*73.6*t)*(0.7+0.3*sin(2*PI*0.08*t+0.5))+0.12*sin(2*PI*110.3*t)*(0.6+0.4*sin(2*PI*0.06*t+1.5))+0.08*sin(2*PI*165.1*t)*(0.5+0.5*sin(2*PI*0.05*t+2.5))+0.035*sin(2*PI*220.4*t)*(0.5+0.5*sin(2*PI*0.07*t+3.5)):s=48000:d=$D'" -af "volume=0.42,afade=t=in:d=2,afade=t=out:st=$(python3 -c "print($D-3)"):d=3" music.wav 2>/dev/null || ffmpeg -y -loglevel error -f lavfi -i "aevalsrc=0.20*sin(2*PI*73.42*t)*(0.7+0.3*sin(2*PI*0.08*t))+0.12*sin(2*PI*110*t)*(0.6+0.4*sin(2*PI*0.06*t+1))+0.08*sin(2*PI*164.8*t)*(0.5+0.5*sin(2*PI*0.05*t+2))+0.035*sin(2*PI*220*t)*(0.5+0.5*sin(2*PI*0.07*t+3))|0.20*sin(2*PI*73.6*t)*(0.7+0.3*sin(2*PI*0.08*t+0.5))+0.12*sin(2*PI*110.3*t)*(0.6+0.4*sin(2*PI*0.06*t+1.5))+0.08*sin(2*PI*165.1*t)*(0.5+0.5*sin(2*PI*0.05*t+2.5))+0.035*sin(2*PI*220.4*t)*(0.5+0.5*sin(2*PI*0.07*t+3.5)):s=48000:d=$D" -af "volume=0.42,afade=t=in:d=2,afade=t=out:st=$(python3 -c "print($D-3)"):d=3" music.wav
-sed 's/Ep3_captions/Ep19_captions/' /home/claude/-india-full-story/pipeline/mix.py > mix.py; python3 mix.py
+sed 's/Ep3_captions/Ep20_captions/' /home/claude/-india-full-story/pipeline/mix.py > mix.py; python3 mix.py
 for L in en hi; do G=0; for it in 1 2 3; do ffmpeg -y -loglevel error -i track_$L.wav -af "volume=${G}dB,alimiter=limit=0.89:level=false,atrim=0:$D" fin_$L.wav
  I=$(ffmpeg -i fin_$L.wav -af ebur128 -f null - 2>&1 | grep -oE "I: +-[0-9.]+ LUFS" | tail -1 | grep -oE "\-[0-9.]+"); G=$(python3 -c "print(round($G-14-($I),2))"); echo $L $I next $G; done; done

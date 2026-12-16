@@ -1,0 +1,9 @@
+{
+ "ep": 19, "key": "fact3", "video": "/home/claude/-india-full-story/episodes/ep19/ep19.mp4", "title": "The Upanishads", "title_hi": "उपनिषद",
+ "footer": "FROM EPISODE 19 · THE UPANISHADS", "footer_hi": "एपिसोड 19 से · उपनिषद",
+ "questions": [
+  {"k": "DID YOU KNOW?", "en": "A Mughal prince had the Upanishads put into Persian", "hi": "एक मुग़ल शहज़ादे ने उपनिषदों का फ़ारसी अनुवाद करवाया", "vo": "Did you know? In sixteen fifty-seven, a Mughal prince, Dara Shikoh, had about fifty Upanishads put into Persian.", "t": 303.2, "cx": 480},
+  {"k": "AND THERE'S MORE", "en": "That Persian version was then put into Latin", "hi": "उसी फ़ारसी अनुवाद से लैटिन अनुवाद बना", "vo": "From that Persian version came a Latin one, printed in eighteen oh one and eighteen oh two, and read by the philosopher Schopenhauer.", "t": 315.3, "cx": 240}
+ ],
+ "cta": {"en": "From Episode 19", "hi": "एपिसोड 19 से", "vo": "See the full story in Episode nineteen of India, the Full Story. The Upa-nishads.", "t": 18.88, "cx": 240}
+}
