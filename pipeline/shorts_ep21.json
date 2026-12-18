@@ -1,0 +1,14 @@
+{
+ "ep": 21,
+ "key": "ep21",
+ "video": "/home/claude/ep21/video.mp4",
+ "title": "The Rise of Magadha",
+ "title_hi": "मगध का उदय",
+ "questions": [
+  {"en": "What was this king's first weapon?", "hi": "इस राजा का पहला हथियार क्या था?", "vo": "What was this ancient king's very first weapon?", "cx": 480, "t": 50.0},
+  {"en": "Did a son really take his father's throne?", "hi": "क्या बेटे ने सच में पिता की गद्दी छीनी?", "vo": "Did a prince really take his own father's throne?", "cx": 480, "t": 16.0},
+  {"en": "Which war lasted sixteen years?", "hi": "कौन सा युद्ध सोलह साल चला?", "vo": "Which ancient war lasted sixteen long years?", "cx": 240, "t": 6.0},
+  {"en": "Where did the monks first gather?", "hi": "भिक्षु पहली बार कहाँ इकट्ठा हुए?", "vo": "And after the Buddha died, where did his monks first gather?", "cx": 480, "t": 161.0}
+ ],
+ "cta": {"en": "Answered in Episode 21", "hi": "जवाब एपिसोड 21 में", "vo": "Find out in Episode twenty-one. The rise of Magadha.", "cx": 240, "t": 21.6}
+}
