@@ -23,7 +23,8 @@
   "17": "DHGVuwNLWSI",
   "18": "Vwi9JisOEJk",
   "19": "e7Eh9cXsE5o",
-  "20": "SSEHlvpkMAw"
+  "20": "SSEHlvpkMAw",
+  "21": "tHpOzF_6Fqc"
  },
  "built_not_posted": [],
  "shorts_posted": {
@@ -50,7 +51,8 @@
   "ep18": "Yj7UGsZ7dW8",
   "ep19": "K-TjTU4foaw",
   "ep20": "bRCSC7UhiBg",
-  "fact3_ep19_darashikoh": "AWMF3WuVMPc"
+  "fact3_ep19_darashikoh": "AWMF3WuVMPc",
+  "ep21": "Byu9xQrt2aY"
  },
  "shorts_pending": [],
  "canva_thumbnail_designs": {
@@ -85,7 +87,8 @@
   "17": "Ugw0OviA0LtiC1NWGG54AaABAg",
   "18": "UgwksCy35XowoU-THaJ4AaABAg",
   "19": "UgwnETm9Qro7JPcYXXd4AaABAg",
-  "20": "Ugxoo_-bn4K7LVtQfzB4AaABAg"
+  "20": "Ugxoo_-bn4K7LVtQfzB4AaABAg",
+  "21": "Ugz79hZ1kn7TM1O61fZ4AaABAg"
  },
  "playlists": {
   "all_in_order": "PLY_QE-2Q_8yg",
@@ -104,9 +107,9 @@
  },
  "replied_comments": [],
  "last_run": {
-  "date": "2026-12-16",
+  "date": "2026-12-18",
   "slot": "09:30 IST",
-  "result": "Ep20 (The 16 Mahajanapadas, 6:31) built and posted: SSEHlvpkMAw public 09:31 IST; Short bRCSC7UhiBg public 09:03 IST; fact Short AWMF3WuVMPc (Dara Shikoh, Ep19) public 09:32 IST. Comments: no new viewer comments, 0 replies. Brand sting now sits in its own gap after the hook (PAD[0] = STL + .6), so it no longer covers line 2.",
+  "result": "Ep21 (The Rise of Magadha: Bimbisara and Ajatashatru, 6:45) built and posted: tHpOzF_6Fqc public 09:30 IST; Short Byu9xQrt2aY public 09:00 IST. Comments: no new viewer comments, 0 replies. Four script lines dropped after voicing to keep under 7:00.",
   "upload_route": "Zapier"
  },
  "in_progress": {},
@@ -125,7 +128,8 @@
   "17": "episode and question Short via vidIQ (Zapier upload_video throttled: Short 21:00 and 21:10, episode 21:30 and 21:40 IST); thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests",
   "18": "episode and question Short via Zapier upload_video (connection 02ae6a33), both first try; thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests",
   "19": "question Short via Zapier upload_video (21:01 IST, first try); episode via vidIQ (Zapier upload_video throttled twice, 21:30 and 21:40 IST); thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests",
-  "20": "episode, question Short and fact Short 3 all via Zapier upload_video (connection 02ae6a33), first try; thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests"
+  "20": "episode, question Short and fact Short 3 all via Zapier upload_video (connection 02ae6a33), first try; thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests",
+  "21": "question Short (09:00 IST) and episode (09:30 IST) via Zapier upload_video (connection 02ae6a33), first try; thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests"
  },
  "playlist_additions": {
   "7": [
@@ -183,6 +187,10 @@
   "20": [
    "all_in_order",
    "vedic"
+  ],
+  "21": [
+   "all_in_order",
+   "vedic"
   ]
  },
  "thumbnail_template": "DAHdPY7mKxA",
@@ -197,7 +205,8 @@
   "17": "urn:aaid:sc:AP:26ad9e56-a288-4cd2-b3bd-d230471adab0 p1 main \"10 KINGS / VS 1 KING\" (https://to.adobe.com/0H4I6Ez0), p2 alt \"THE RIVER / DECIDED IT\" (https://to.adobe.com/apiWUEfN). Art: AdobeStock 162592506 (free), ungraded with warm overlay 0.45 + top fade (Adobe image_apply_adjustments failed: session token expiring; an ffmpeg-graded copy uploaded via GitHub URL came through blank in Express, urn:aaid:sc:AP:3be78383-... not used).",
   "18": "urn:aaid:sc:AP:7680e42f-4731-4063-b61f-3efa14581c99 p1 main \"IRON AGE / KINGS\" (https://to.adobe.com/QXAS97R4), p2 alt \"TRIBES TO / KINGDOMS\" (https://to.adobe.com/hhS0pdYM). Art: AdobeStock 373227696 (hammer on glowing iron, free), ungraded, warm overlay 0.12. Stock presigned URL in the HTML imports fine (use it, not a GitHub URL).",
   "19": "urn:aaid:sc:AP:ff813177-0f32-45bd-b3a4-091289f82192 p1 main \"WHAT COMES / AFTER DEATH?\" (https://to.adobe.com/sqXfxa2l), p2 alt \"WHO / AM I?\" (https://to.adobe.com/yEQqMJUg). Art: AdobeStock 244000485 (sadhu in saffron by the Ganga, Varanasi, free), ungraded, scaled 2050px wide at top -520, warm overlay 0.42.",
-  "20": "urn:aaid:sc:AP:c7a91577-348e-48f8-8d3d-01c335899d73 p1 main \"16 STATES, / 1 WINNER\" (https://to.adobe.com/ILDRRxbA), p2 alt \"ONE MAP, / 16 RIVALS\" (https://to.adobe.com/nVr2s3oJ). Art: AdobeStock 483253599, ungraded, 1680px wide at left 215 top -285 (right-hand figure cropped out), warm overlay rgba(140,66,0,0.30)."
+  "20": "urn:aaid:sc:AP:c7a91577-348e-48f8-8d3d-01c335899d73 p1 main \"16 STATES, / 1 WINNER\" (https://to.adobe.com/ILDRRxbA), p2 alt \"ONE MAP, / 16 RIVALS\" (https://to.adobe.com/nVr2s3oJ). Art: AdobeStock 483253599, ungraded, 1680px wide at left 215 top -285 (right-hand figure cropped out), warm overlay rgba(140,66,0,0.30).",
+  "21": "urn:aaid:sc:AP:64cfa256-825b-4dc4-95e4-7dfeb8bbc4b2 p1 main \"FATHER VS / SON\" (https://to.adobe.com/FqMvB6tm), p2 alt \"HOW MAGADHA / WON\" (https://to.adobe.com/JNtZ4w4n). Art: AdobeStock 323352277 (Nalanda Mahavihara ruins, free), ungraded, 1300px wide at left 330 top -150, warm overlay rgba(140,66,0,0.38)."
  },
  "cover_art_source": "Adobe Stock (free, licensed) rendered via Adobe Express HTML import; Canva AI quota exhausted",
  "cover_tool": {
@@ -208,7 +217,8 @@
   "17": "Adobe (Stock + Express)",
   "18": "Adobe (Stock + Express)",
   "19": "Adobe (Stock + Express)",
-  "20": "Adobe (Stock + Express)"
+  "20": "Adobe (Stock + Express)",
+  "21": "Adobe (Stock + Express)"
  },
  "episode_lengths": {
   "13": "6:54",
@@ -218,7 +228,8 @@
   "17": "6:43",
   "18": "6:56",
   "19": "6:45",
-  "20": "6:31"
+  "20": "6:31",
+  "21": "6:45"
  },
  "cover_art_used": {
   "13": "Met 49.40.1 Indus seal impression (public domain)",
@@ -228,7 +239,8 @@
   "17": "AdobeStock 162592506 Krishna-Arjuna bronze chariot, Brahma Sarovar, Kurukshetra (free licence)",
   "18": "AdobeStock 373227696 blacksmith forging iron, sparks (free licence)",
   "19": "AdobeStock 244000485 sadhu by the Ganga at sunrise, Varanasi (free licence)",
-  "20": "AdobeStock 483253599 Sanchi Stupa 1 East Gateway, royal elephant (free licence)"
+  "20": "AdobeStock 483253599 Sanchi Stupa 1 East Gateway, royal elephant (free licence)",
+  "21": "AdobeStock 323352277 Nalanda Mahavihara ruins, Bihar (free licence)"
  },
  "specials": {
   "sp01": {
