@@ -1,0 +1,14 @@
+{
+ "ep": 22,
+ "key": "ep22",
+ "video": "/home/claude/ep22/video.mp4",
+ "title": "Gautama Buddha",
+ "title_hi": "गौतम बुद्ध",
+ "questions": [
+  {"en": "Why did a prince leave his palace at night?", "hi": "एक राजकुमार ने रात में महल क्यों छोड़ा?", "vo": "Why did a young prince walk out of his palace in the middle of the night?", "cx": 480, "t": 111.0},
+  {"en": "Is there a way out of suffering?", "hi": "क्या दुख से मुक्ति का रास्ता है?", "vo": "Is there really a way out of suffering?", "cx": 240, "t": 103.0},
+  {"en": "What happened under this tree?", "hi": "इस पेड़ के नीचे क्या हुआ?", "vo": "What happened under one tree, by a quiet river in Bihar?", "cx": 240, "t": 143.5},
+  {"en": "How do we know where he was born?", "hi": "हमें कैसे पता कि उनका जन्म कहाँ हुआ?", "vo": "And how do we know where he was born?", "cx": 240, "t": 288.5}
+ ],
+ "cta": {"en": "Answered in Episode 22", "hi": "जवाब एपिसोड 22 में", "vo": "Find out in Episode twenty-two. Gautama Buddha.", "cx": 240, "t": 22.0}
+}
