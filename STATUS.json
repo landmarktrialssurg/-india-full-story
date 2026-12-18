@@ -24,7 +24,8 @@
   "18": "Vwi9JisOEJk",
   "19": "e7Eh9cXsE5o",
   "20": "SSEHlvpkMAw",
-  "21": "tHpOzF_6Fqc"
+  "21": "tHpOzF_6Fqc",
+  "22": "Gsg0TULGfbo"
  },
  "built_not_posted": [],
  "shorts_posted": {
@@ -52,7 +53,8 @@
   "ep19": "K-TjTU4foaw",
   "ep20": "bRCSC7UhiBg",
   "fact3_ep19_darashikoh": "AWMF3WuVMPc",
-  "ep21": "Byu9xQrt2aY"
+  "ep21": "Byu9xQrt2aY",
+  "ep22": "QFCcnaRCDKQ"
  },
  "shorts_pending": [],
  "canva_thumbnail_designs": {
@@ -88,7 +90,8 @@
   "18": "UgwksCy35XowoU-THaJ4AaABAg",
   "19": "UgwnETm9Qro7JPcYXXd4AaABAg",
   "20": "Ugxoo_-bn4K7LVtQfzB4AaABAg",
-  "21": "Ugz79hZ1kn7TM1O61fZ4AaABAg"
+  "21": "Ugz79hZ1kn7TM1O61fZ4AaABAg",
+  "22": "UgwhvY9lR9F7s3G6bZx4AaABAg"
  },
  "playlists": {
   "all_in_order": "PLY_QE-2Q_8yg",
@@ -108,9 +111,9 @@
  "replied_comments": [],
  "last_run": {
   "date": "2026-12-18",
-  "slot": "09:30 IST",
-  "result": "Ep21 (The Rise of Magadha: Bimbisara and Ajatashatru, 6:45) built and posted: tHpOzF_6Fqc public 09:30 IST; Short Byu9xQrt2aY public 09:00 IST. Comments: no new viewer comments, 0 replies. Four script lines dropped after voicing to keep under 7:00.",
-  "upload_route": "Zapier"
+  "slot": "21:30 IST",
+  "result": "Ep22 (Gautama Buddha, 6:53) built and posted: Gsg0TULGfbo public ~21:41 IST via vidIQ after Zapier upload throttled twice; Short QFCcnaRCDKQ public 20:58 IST via Zapier. Comments: no new viewer comments, 0 replies.",
+  "upload_route": "vidIQ (episode), Zapier (Short)"
  },
  "in_progress": {},
  "upload_routes": {
@@ -129,7 +132,8 @@
   "18": "episode and question Short via Zapier upload_video (connection 02ae6a33), both first try; thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests",
   "19": "question Short via Zapier upload_video (21:01 IST, first try); episode via vidIQ (Zapier upload_video throttled twice, 21:30 and 21:40 IST); thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests",
   "20": "episode, question Short and fact Short 3 all via Zapier upload_video (connection 02ae6a33), first try; thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests",
-  "21": "question Short (09:00 IST) and episode (09:30 IST) via Zapier upload_video (connection 02ae6a33), first try; thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests"
+  "21": "question Short (09:00 IST) and episode (09:30 IST) via Zapier upload_video (connection 02ae6a33), first try; thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests",
+  "22": "question Short (20:58 IST) via Zapier upload_video (connection 02ae6a33), first try; episode: Zapier upload_video throttled at 21:30 and again at 21:41 IST, so published via vidIQ (upload 3d494787…, post ddd9e10d…) at 21:41 IST; thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests"
  },
  "playlist_additions": {
   "7": [
@@ -191,6 +195,10 @@
   "21": [
    "all_in_order",
    "vedic"
+  ],
+  "22": [
+   "all_in_order",
+   "vedic"
   ]
  },
  "thumbnail_template": "DAHdPY7mKxA",
@@ -206,7 +214,8 @@
   "18": "urn:aaid:sc:AP:7680e42f-4731-4063-b61f-3efa14581c99 p1 main \"IRON AGE / KINGS\" (https://to.adobe.com/QXAS97R4), p2 alt \"TRIBES TO / KINGDOMS\" (https://to.adobe.com/hhS0pdYM). Art: AdobeStock 373227696 (hammer on glowing iron, free), ungraded, warm overlay 0.12. Stock presigned URL in the HTML imports fine (use it, not a GitHub URL).",
   "19": "urn:aaid:sc:AP:ff813177-0f32-45bd-b3a4-091289f82192 p1 main \"WHAT COMES / AFTER DEATH?\" (https://to.adobe.com/sqXfxa2l), p2 alt \"WHO / AM I?\" (https://to.adobe.com/yEQqMJUg). Art: AdobeStock 244000485 (sadhu in saffron by the Ganga, Varanasi, free), ungraded, scaled 2050px wide at top -520, warm overlay 0.42.",
   "20": "urn:aaid:sc:AP:c7a91577-348e-48f8-8d3d-01c335899d73 p1 main \"16 STATES, / 1 WINNER\" (https://to.adobe.com/ILDRRxbA), p2 alt \"ONE MAP, / 16 RIVALS\" (https://to.adobe.com/nVr2s3oJ). Art: AdobeStock 483253599, ungraded, 1680px wide at left 215 top -285 (right-hand figure cropped out), warm overlay rgba(140,66,0,0.30).",
-  "21": "urn:aaid:sc:AP:64cfa256-825b-4dc4-95e4-7dfeb8bbc4b2 p1 main \"FATHER VS / SON\" (https://to.adobe.com/FqMvB6tm), p2 alt \"HOW MAGADHA / WON\" (https://to.adobe.com/JNtZ4w4n). Art: AdobeStock 323352277 (Nalanda Mahavihara ruins, free), ungraded, 1300px wide at left 330 top -150, warm overlay rgba(140,66,0,0.38)."
+  "21": "urn:aaid:sc:AP:64cfa256-825b-4dc4-95e4-7dfeb8bbc4b2 p1 main \"FATHER VS / SON\" (https://to.adobe.com/FqMvB6tm), p2 alt \"HOW MAGADHA / WON\" (https://to.adobe.com/JNtZ4w4n). Art: AdobeStock 323352277 (Nalanda Mahavihara ruins, free), ungraded, 1300px wide at left 330 top -150, warm overlay rgba(140,66,0,0.38).",
+  "22": "urn:aaid:sc:AP:264f2cb4-3ac2-47b1-a9c8-52650ee3ac97 p1 main \"HE LEFT / EVERYTHING\" (https://to.adobe.com/XenWgiEV), p2 alt \"WHO WAS / THE BUDDHA?\" (https://to.adobe.com/QrOJwyTx). Art: AdobeStock 581180001 (meditating Buddha statue, free), ungraded, 1150px wide at left 420 top -40, warm overlay rgba(140,66,0,0.34)."
  },
  "cover_art_source": "Adobe Stock (free, licensed) rendered via Adobe Express HTML import; Canva AI quota exhausted",
  "cover_tool": {
@@ -218,7 +227,8 @@
   "18": "Adobe (Stock + Express)",
   "19": "Adobe (Stock + Express)",
   "20": "Adobe (Stock + Express)",
-  "21": "Adobe (Stock + Express)"
+  "21": "Adobe (Stock + Express)",
+  "22": "Adobe (Stock + Express)"
  },
  "episode_lengths": {
   "13": "6:54",
@@ -229,7 +239,8 @@
   "18": "6:56",
   "19": "6:45",
   "20": "6:31",
-  "21": "6:45"
+  "21": "6:45",
+  "22": "6:53"
  },
  "cover_art_used": {
   "13": "Met 49.40.1 Indus seal impression (public domain)",
@@ -240,7 +251,8 @@
   "18": "AdobeStock 373227696 blacksmith forging iron, sparks (free licence)",
   "19": "AdobeStock 244000485 sadhu by the Ganga at sunrise, Varanasi (free licence)",
   "20": "AdobeStock 483253599 Sanchi Stupa 1 East Gateway, royal elephant (free licence)",
-  "21": "AdobeStock 323352277 Nalanda Mahavihara ruins, Bihar (free licence)"
+  "21": "AdobeStock 323352277 Nalanda Mahavihara ruins, Bihar (free licence)",
+  "22": "AdobeStock 581180001 meditating Buddha statue on dark background (free licence)"
  },
  "specials": {
   "sp01": {
