@@ -87,6 +87,16 @@ Episodes must be detailed enough to be genuinely useful for study, not just a te
 - Note: Adobe's connector here has no text-to-image; art comes from Adobe Stock (free assets only, unless Ujjwal says otherwise), edited with Adobe image tools if needed.
 - Always say in the run message which tool made the cover and why, if Canva was used.
 
+## Presenter character + livelier motion (from 19 Dec 2026, Ujjwal) — EVERY episode from Ep 24
+Ujjwal asked for more animation and a character who explains the video. Use the channel's own character "Itihas Dost" (इतिहास दोस्त): pipeline/presenter.mjs (original design: young storyteller-historian, round glasses, maroon kurta, gold scarf, pointer stick, scroll).
+How (reference implementation: pipeline/ep22c.mjs = Ep22 renderer with everything wired in; diff it against ep22.mjs):
+1. Mouth data: after the final EN and HI voice tracks exist (aligned to the video timeline, before the music bed if possible), run `python3 mouth_env.py $D2/mouth.json 30 <english voice/audio> <hindi voice/audio>`.
+2. In the episode renderer: import { makePresenter, kindOf, contentTransform, makeEdgeCover } from './presenter.mjs'; create EDGE and PRES after `bg`; in frame(): wrap drawMap + drawOverlay in contentTransform (scene shrinks to the left of the character) plus the slow camera drift (zoom ±1.8 %, drift ±14 px) and the faint light sweep; draw EDGE after the content; call PRES.draw(...) after the vignette and before the letterbox bars, hidden during the cold-open hook and the brand sting, with kind = kindOf(S[seg.i]) and prevKind = kindOf(S[seg.i-1]).
+3. The character points at maps, puts a hand up for quiz questions, thinks on big questions, waves on the title and end card, and lip-syncs to the narration. Keep overlay text inside the content area (the 84 % scale handles this; check the contact sheet that nothing sits under the character).
+4. More motion inside scenes: prefer animated reveals (draw-on lines, counters, icons popping in with a small overshoot) over static cards; every scene should have something moving.
+5. Contact-sheet check before the full render must include one map scene, one stages scene, one question, the quiz and the end card, looking for overlaps with the character.
+6. Covers may show the character too (bottom-right, small), but the cover rule (Ep 1 style, Hindi line, no repeated art) still applies.
+
 ## Cover (thumbnail) rule (from 9 Dec 2026, Ujjwal)
 Every cover must look like the covers of Episodes 1–4, with colour grading as close as possible to the Episode 1 cover (Canva DAHbo61inNM): near-black background, warm amber/gold light, high contrast, painted/photoreal art (never flat vector drawings).
 How to make it (no Canva AI design credits needed):
