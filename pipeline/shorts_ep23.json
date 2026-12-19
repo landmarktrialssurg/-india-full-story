@@ -1,0 +1,14 @@
+{
+ "ep": 23,
+ "key": "ep23",
+ "video": "/home/claude/ep23/video.mp4",
+ "title": "Mahavira and Jainism",
+ "title_hi": "महावीर और जैन धर्म",
+ "questions": [
+  {"en": "Why did a prince give away everything?", "hi": "एक राजकुमार ने सब कुछ क्यों त्याग दिया?", "vo": "Why did a young prince give away everything he owned, even his clothes?", "cx": 480, "t": 91.5},
+  {"en": "What is a tirthankara?", "hi": "तीर्थंकर किसे कहते हैं?", "vo": "What exactly is a tirthankara?", "cx": 240, "t": 128.0},
+  {"en": "Why avoid harming even insects?", "hi": "कीड़ों को भी चोट क्यों नहीं?", "vo": "Why would monks take such care not to harm even an insect?", "cx": 480, "t": 187.0},
+  {"en": "Why did an emperor follow a monk south?", "hi": "एक सम्राट एक मुनि के साथ दक्षिण क्यों गया?", "vo": "And why did an emperor follow a monk all the way to the south?", "cx": 240, "t": 282.5}
+ ],
+ "cta": {"en": "Answered in Episode 23", "hi": "जवाब एपिसोड 23 में", "vo": "Find out in Episode twenty-three. Mahavira and Jainism.", "cx": 240, "t": 22.0}
+}
