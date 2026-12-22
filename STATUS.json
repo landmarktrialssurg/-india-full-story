@@ -26,7 +26,8 @@
   "20": "SSEHlvpkMAw",
   "21": "tHpOzF_6Fqc",
   "22": "Gsg0TULGfbo",
-  "23": "AWraOoz0Zv0"
+  "23": "AWraOoz0Zv0",
+  "24": "S_4C-lxFUgI"
  },
  "built_not_posted": [],
  "shorts_posted": {
@@ -56,7 +57,8 @@
   "fact3_ep19_darashikoh": "AWMF3WuVMPc",
   "ep21": "Byu9xQrt2aY",
   "ep22": "QFCcnaRCDKQ",
-  "ep23": "62jCbMQOcFw"
+  "ep23": "62jCbMQOcFw",
+  "ep24": "kUuafUxcv5g"
  },
  "shorts_pending": [],
  "canva_thumbnail_designs": {
@@ -94,7 +96,8 @@
   "20": "Ugxoo_-bn4K7LVtQfzB4AaABAg",
   "21": "Ugz79hZ1kn7TM1O61fZ4AaABAg",
   "22": "UgwhvY9lR9F7s3G6bZx4AaABAg",
-  "23": "UgxzIXtZqQiTtfF4MoV4AaABAg"
+  "23": "UgxzIXtZqQiTtfF4MoV4AaABAg",
+  "24": "UgyY7UINMBia0ynjiFx4AaABAg"
  },
  "playlists": {
   "all_in_order": "PLY_QE-2Q_8yg",
@@ -113,10 +116,9 @@
  },
  "replied_comments": [],
  "last_run": {
-  "date": "2026-12-19",
-  "slot": "21:30 IST",
-  "result": "Ep23 (Mahavira and Jainism, 6:55) built and posted: AWraOoz0Zv0 public 21:30 IST via Zapier; Short 62jCbMQOcFw public 21:00 IST via Zapier. Web pages could not be opened this run (reader permission blocked); script from standard textbook account, see episodes/ep23/sources.md. Comments: no new viewer comments, 0 replies.",
-  "upload_route": "Zapier (episode and Short)"
+  "slot": "09:30 IST 22 Dec 2026",
+  "result": "Ep24 (The Shishunagas and the Nandas, 6:39) built and posted: S_4C-lxFUgI public 09:41 IST via vidIQ (Zapier throttled); Short kUuafUxcv5g public 09:10 IST via vidIQ. Web pages could not be opened this run (reader permission not answered); script from standard textbook account, see episodes/ep24/sources.md. Comments: no new viewer comments, 0 replies.",
+  "upload_route": "vidIQ (episode and Short); Zapier API for the rest"
  },
  "in_progress": {},
  "upload_routes": {
@@ -137,7 +139,8 @@
   "20": "episode, question Short and fact Short 3 all via Zapier upload_video (connection 02ae6a33), first try; thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests",
   "21": "question Short (09:00 IST) and episode (09:30 IST) via Zapier upload_video (connection 02ae6a33), first try; thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests",
   "22": "question Short (20:58 IST) via Zapier upload_video (connection 02ae6a33), first try; episode: Zapier upload_video throttled at 21:30 and again at 21:41 IST, so published via vidIQ (upload 3d494787…, post ddd9e10d…) at 21:41 IST; thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests",
-  "23": "episode and question Short via Zapier upload_video (connection 02ae6a33); thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link and playlists via Zapier API requests"
+  "23": "episode and question Short via Zapier upload_video (connection 02ae6a33); thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link and playlists via Zapier API requests",
+  "24": "Zapier upload_video returned 429/throttled for the Short (09:00 and 09:10 IST) and the episode (09:30 and 09:40 IST), so both published via vidIQ: Short post 7f64f08e (09:10 IST), episode post ad53c7e4 (09:41 IST). Thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link and playlists via Zapier API requests."
  },
  "playlist_additions": {
   "7": [
@@ -207,6 +210,10 @@
   "23": [
    "all_in_order",
    "vedic"
+  ],
+  "24": [
+   "PLY_QE-2Q_8yg",
+   "PLOsTTDj2b8HI"
   ]
  },
  "thumbnail_template": "DAHdPY7mKxA",
@@ -224,7 +231,8 @@
   "20": "urn:aaid:sc:AP:c7a91577-348e-48f8-8d3d-01c335899d73 p1 main \"16 STATES, / 1 WINNER\" (https://to.adobe.com/ILDRRxbA), p2 alt \"ONE MAP, / 16 RIVALS\" (https://to.adobe.com/nVr2s3oJ). Art: AdobeStock 483253599, ungraded, 1680px wide at left 215 top -285 (right-hand figure cropped out), warm overlay rgba(140,66,0,0.30).",
   "21": "urn:aaid:sc:AP:64cfa256-825b-4dc4-95e4-7dfeb8bbc4b2 p1 main \"FATHER VS / SON\" (https://to.adobe.com/FqMvB6tm), p2 alt \"HOW MAGADHA / WON\" (https://to.adobe.com/JNtZ4w4n). Art: AdobeStock 323352277 (Nalanda Mahavihara ruins, free), ungraded, 1300px wide at left 330 top -150, warm overlay rgba(140,66,0,0.38).",
   "22": "urn:aaid:sc:AP:264f2cb4-3ac2-47b1-a9c8-52650ee3ac97 p1 main \"HE LEFT / EVERYTHING\" (https://to.adobe.com/XenWgiEV), p2 alt \"WHO WAS / THE BUDDHA?\" (https://to.adobe.com/QrOJwyTx). Art: AdobeStock 581180001 (meditating Buddha statue, free), ungraded, 1150px wide at left 420 top -40, warm overlay rgba(140,66,0,0.34).",
-  "23": "urn:aaid:sc:AP:c881cbef-26e7-400c-a46a-c050246418a6 p1 main \"THE GREAT / HERO\" (https://to.adobe.com/e9GuMYCg), p2 alt \"WHO WAS / MAHAVIRA?\" (https://to.adobe.com/KLhknJWz). Art: AdobeStock 829438437 (Badami Jain cave carvings, free), 1350px wide at left 150 top -20, warm overlay rgba(110,50,0,0.22). (AdobeStock 402580162 Ranakpur also licensed free but not used: tourist in frame.)"
+  "23": "urn:aaid:sc:AP:c881cbef-26e7-400c-a46a-c050246418a6 p1 main \"THE GREAT / HERO\" (https://to.adobe.com/e9GuMYCg), p2 alt \"WHO WAS / MAHAVIRA?\" (https://to.adobe.com/KLhknJWz). Art: AdobeStock 829438437 (Badami Jain cave carvings, free), 1350px wide at left 150 top -20, warm overlay rgba(110,50,0,0.22). (AdobeStock 402580162 Ranakpur also licensed free but not used: tourist in frame.)",
+  "24": "urn:aaid:sc:AP:b9d365e4-d684-423f-bf36-2c01f6be1c7e p1 main \"THE BARBER / KING?\" (https://to.adobe.com/jjVkzAVM), p2 alt \"TOO BIG FOR / ALEXANDER?\" (https://to.adobe.com/Hbcx8UbJ). Art: AdobeStock 139081963 (treasure chest, coins and lantern on dark cloth, free), 1130px wide at left 300 top -20, warm overlay rgba(110,50,0,0.18)."
  },
  "cover_art_source": "Adobe Stock (free, licensed) rendered via Adobe Express HTML import; Canva AI quota exhausted",
  "cover_tool": {
@@ -238,7 +246,8 @@
   "20": "Adobe (Stock + Express)",
   "21": "Adobe (Stock + Express)",
   "22": "Adobe (Stock + Express)",
-  "23": "Adobe (Stock + Express)"
+  "23": "Adobe (Stock + Express)",
+  "24": "Adobe (Stock + Express)"
  },
  "episode_lengths": {
   "13": "6:54",
@@ -251,7 +260,8 @@
   "20": "6:31",
   "21": "6:45",
   "22": "6:53",
-  "23": "6:55"
+  "23": "6:55",
+  "24": "6:39"
  },
  "cover_art_used": {
   "13": "Met 49.40.1 Indus seal impression (public domain)",
@@ -264,7 +274,8 @@
   "20": "AdobeStock 483253599 Sanchi Stupa 1 East Gateway, royal elephant (free licence)",
   "21": "AdobeStock 323352277 Nalanda Mahavihara ruins, Bihar (free licence)",
   "22": "AdobeStock 581180001 meditating Buddha statue on dark background (free licence)",
-  "23": "AdobeStock 829438437 Jain tirthankara carvings, Badami Caves, Karnataka (free licence)"
+  "23": "AdobeStock 829438437 Jain tirthankara carvings, Badami Caves, Karnataka (free licence)",
+  "24": "AdobeStock 139081963 treasure chest with coins and lantern, dark background (free licence)"
  },
  "specials": {
   "sp01": {
