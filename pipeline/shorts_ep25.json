@@ -1,0 +1,14 @@
+{
+ "ep": 25,
+ "key": "ep25",
+ "video": "/home/claude/ep25/video.mp4",
+ "title": "The Persian Conquest of the Northwest",
+ "title_hi": "उत्तर-पश्चिम पर फ़ारसी विजय",
+ "questions": [
+  {"en": "Who ruled India before Alexander came?", "hi": "सिकंदर से पहले भारत में किसका राज था?", "vo": "Which emperor ruled part of India, two hundred years before Alexander?", "cx": 240, "t": 4.5},
+  {"en": "What did India send to Persia?", "hi": "भारत ने फ़ारस को क्या भेजा?", "vo": "What did India send every year to the kings of Persia?", "cx": 480, "t": 216.0},
+  {"en": "Where does the name India come from?", "hi": "इंडिया नाम कहाँ से आया?", "vo": "Where does the name India really come from?", "cx": 240, "t": 35.0},
+  {"en": "Did Indian soldiers fight in Greece?", "hi": "क्या भारतीय सैनिक यूनान में लड़े?", "vo": "And did Indian soldiers really march all the way to Greece?", "cx": 240, "t": 254.0}
+ ],
+ "cta": {"en": "Answered in Episode 25", "hi": "जवाब एपिसोड 25 में", "vo": "Find out in Episode twenty-five. The Persian conquest of the northwest.", "cx": 240, "t": 23.5}
+}
