@@ -1,0 +1,14 @@
+{
+ "ep": 24,
+ "key": "ep24",
+ "video": "/home/claude/ep24/video.mp4",
+ "title": "The Shishunagas and the Nandas",
+ "title_hi": "शिशुनाग और नंद",
+ "questions": [
+  {"en": "How did a minister become king?", "hi": "एक मंत्री राजा कैसे बना?", "vo": "How did a minister end up on the throne of Magadha?", "cx": 480, "t": 46.0},
+  {"en": "Was a barber's son really king?", "hi": "क्या सच में नाई का बेटा राजा बना?", "vo": "Was a barber's son really king of India's richest kingdom?", "cx": 480, "t": 144.5},
+  {"en": "Why did Alexander's army turn back?", "hi": "सिकंदर की सेना क्यों लौट गई?", "vo": "Why did Alexander's soldiers refuse to march any further?", "cx": 240, "t": 256.0},
+  {"en": "Where was the Nanda treasure hidden?", "hi": "नंदों का ख़ज़ाना कहाँ छिपा था?", "vo": "And where was the legendary Nanda treasure said to be hidden?", "cx": 480, "t": 269.5}
+ ],
+ "cta": {"en": "Answered in Episode 24", "hi": "जवाब एपिसोड 24 में", "vo": "Find out in Episode twenty-four. The Shishunagas and the Nandas.", "cx": 240, "t": 24.0}
+}
