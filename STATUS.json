@@ -292,5 +292,20 @@
    "quiz_comment": "Ugygb-X83yU6iAD1Hgh4AaABAg",
    "localizations": "en, hi, ta, te, bn, mr"
   }
+ },
+ "trial_shorts": {
+  "started": "2026-12-22",
+  "slot": "13:00 IST",
+  "formats": [
+   "map",
+   "myth",
+   "object",
+   "rapid",
+   "hindi",
+   "era",
+   "story"
+  ],
+  "next_index": 0,
+  "log": []
  }
 }
