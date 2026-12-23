@@ -29,7 +29,8 @@
   "23": "AWraOoz0Zv0",
   "24": "S_4C-lxFUgI",
   "25": "hn4Ga53LBJg",
-  "26": "MTcGKpRM1hE"
+  "26": "MTcGKpRM1hE",
+  "27": "aofsGkUWGdQ"
  },
  "built_not_posted": [],
  "shorts_posted": {
@@ -62,7 +63,8 @@
   "ep23": "62jCbMQOcFw",
   "ep24": "kUuafUxcv5g",
   "ep25": "MAFqRhlw_PA",
-  "ep26": "bt5-sD1P3f0"
+  "ep26": "bt5-sD1P3f0",
+  "ep27": "KfH3KB1nquA"
  },
  "shorts_pending": [
   "fact4_ep25_persepolis (shorts/Short_fact4_ep25_persepolis.mp4): Zapier throttled 23 Dec, not posted"
@@ -105,7 +107,8 @@
   "23": "UgxzIXtZqQiTtfF4MoV4AaABAg",
   "24": "UgyY7UINMBia0ynjiFx4AaABAg",
   "25": "UgzdCqPpO8a8JNHCmAp4AaABAg",
-  "26": "UgzsVUIbdYxCBQGM0Xl4AaABAg"
+  "26": "UgzsVUIbdYxCBQGM0Xl4AaABAg",
+  "27": "Ugy0YLxUZzuZeCJTqoh4AaABAg"
  },
  "playlists": {
   "all_in_order": "PLY_QE-2Q_8yg",
@@ -124,8 +127,8 @@
  },
  "replied_comments": [],
  "last_run": {
-  "slot": "09:30 IST 23 Dec 2026",
-  "result": "Ep26 (Alexander vs Porus, 6:31) MTcGKpRM1hE public 13:33 IST via vidIQ (late: Zapier throttled all morning, vidIQ daily limit until 13:30 IST). Short bt5-sD1P3f0 public 09:14 IST via vidIQ. Cover Adobe (AdobeStock 255547406), localizations en/hi/ta/te/bn/mr, quiz comment, playlists done. Fact Short 4 not posted (Zapier throttled). vidIQ: 2 uploads left until 13:30 IST 24 Dec. Comments: none new, 0 replies.",
+  "slot": "21:30 IST 23 Dec 2026",
+  "result": "Ep27 (Vedic to Magadha recap + GK special, 6:52) aofsGkUWGdQ public ~21:42 IST via vidIQ (Zapier throttled 4 times). Short KfH3KB1nquA public 21:11 IST via vidIQ. Cover Adobe (AdobeStock 880850122), localizations en/hi/ta/te/bn/mr, quiz comment, playlists, Short link done. vidIQ: 0 uploads left until 13:30 IST 24 Dec. Comments: no new viewer comments, 0 replies. Web fetch unavailable in this run: recap built from Eps 16-26 sources.md; outlier research skipped.",
   "upload_route": "vidIQ (episode and Short); Zapier API for the rest"
  },
  "in_progress": {},
@@ -150,7 +153,8 @@
   "23": "episode and question Short via Zapier upload_video (connection 02ae6a33); thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link and playlists via Zapier API requests",
   "24": "Zapier upload_video returned 429/throttled for the Short (09:00 and 09:10 IST) and the episode (09:30 and 09:40 IST), so both published via vidIQ: Short post 7f64f08e (09:10 IST), episode post ad53c7e4 (09:41 IST). Thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link and playlists via Zapier API requests.",
   "25": "Zapier upload_video throttled for the Short (20:59 and 21:09 IST) and the episode (21:30 and 21:40 IST), so both published via vidIQ: Short post a3a98204 (21:10 IST), episode post 277e3cbd (21:41 IST). Thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link and playlists via Zapier API requests.",
-  "26": "question Short via vidIQ 09:14 IST (Zapier 429 at 09:03 and 09:13); episode via vidIQ 13:33 IST, late (Zapier 429 at 09:30, 09:40, 09:50, throttled 13:32; vidIQ daily limit of 3 reached until 13:30 IST); thumbnail, localizations (hi, ta, te, bn, mr), quiz comment, Short link and playlists via Zapier API requests"
+  "26": "question Short via vidIQ 09:14 IST (Zapier 429 at 09:03 and 09:13); episode via vidIQ 13:33 IST, late (Zapier 429 at 09:30, 09:40, 09:50, throttled 13:32; vidIQ daily limit of 3 reached until 13:30 IST); thumbnail, localizations (hi, ta, te, bn, mr), quiz comment, Short link and playlists via Zapier API requests",
+  "27": "episode and question Short via vidIQ (Zapier upload_video throttled 21:00, 21:11, 21:30, 21:40 IST); thumbnail, localizations (en/hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests"
  },
  "playlist_additions": {
   "7": [
@@ -232,6 +236,10 @@
   "26": [
    "PLY_QE-2Q_8yg",
    "PLOsTTDj2b8HI"
+  ],
+  "27": [
+   "PLY_QE-2Q_8yg",
+   "PLOsTTDj2b8HI"
   ]
  },
  "thumbnail_template": "DAHdPY7mKxA",
@@ -252,7 +260,8 @@
   "23": "urn:aaid:sc:AP:c881cbef-26e7-400c-a46a-c050246418a6 p1 main \"THE GREAT / HERO\" (https://to.adobe.com/e9GuMYCg), p2 alt \"WHO WAS / MAHAVIRA?\" (https://to.adobe.com/KLhknJWz). Art: AdobeStock 829438437 (Badami Jain cave carvings, free), 1350px wide at left 150 top -20, warm overlay rgba(110,50,0,0.22). (AdobeStock 402580162 Ranakpur also licensed free but not used: tourist in frame.)",
   "24": "urn:aaid:sc:AP:b9d365e4-d684-423f-bf36-2c01f6be1c7e p1 main \"THE BARBER / KING?\" (https://to.adobe.com/jjVkzAVM), p2 alt \"TOO BIG FOR / ALEXANDER?\" (https://to.adobe.com/Hbcx8UbJ). Art: AdobeStock 139081963 (treasure chest, coins and lantern on dark cloth, free), 1130px wide at left 300 top -20, warm overlay rgba(110,50,0,0.18).",
   "25": "urn:aaid:sc:AP:0b1f80f7-37ca-4c6d-a169-596247a820b1 p1 main \"INDIA PAID / IN GOLD\" (Hindi: जब भारत ने फ़ारस को सोना दिया), p2 alt \"PERSIA RULED / INDIA?\" (Hindi: भारत में फ़ारस का राज?). JPGs committed as covers/ep25_cover.jpg and covers/ep25_cover_alt.jpg (download_design gave S3 links, no to.adobe.com short link this time). Art: AdobeStock 355736329 (Gate of All Nations, Persepolis, silhouetted at sunset, free), 1260px wide at left 240 top -120, warm overlay rgba(120,55,0,0.26).",
-  "26": "urn:aaid:sc:AP:d851a872-38d3-4b13-8617-c3be69daacf7 p1 main \"PORUS VS / ALEXANDER\" (Hindi: पोरस बनाम सिकंदर), p2 alt \"TREAT ME / LIKE A KING\" (Hindi: झेलम का महायुद्ध). JPGs committed as covers/ep26_cover.jpg and covers/ep26_cover_alt.jpg (download_design gave S3 links). Art: AdobeStock 255547406 (mahout on elephant silhouetted at sunset, free), 1200px wide at left 330 top -110, warm overlay rgba(30,10,0,0.30)."
+  "26": "urn:aaid:sc:AP:d851a872-38d3-4b13-8617-c3be69daacf7 p1 main \"PORUS VS / ALEXANDER\" (Hindi: पोरस बनाम सिकंदर), p2 alt \"TREAT ME / LIKE A KING\" (Hindi: झेलम का महायुद्ध). JPGs committed as covers/ep26_cover.jpg and covers/ep26_cover_alt.jpg (download_design gave S3 links). Art: AdobeStock 255547406 (mahout on elephant silhouetted at sunset, free), 1200px wide at left 330 top -110, warm overlay rgba(30,10,0,0.30).",
+  "27": "urn:aaid:sc:AP:e38f98fb-8238-4c62-a473-69d7ec0489f6 p1 main \"VEDAS TO / MAGADHA\" (Hindi: वेदों से मगध तक), p2 alt \"16 STATES, / ONE WINNER\" (Hindi: 16 महाजनपद, एक विजेता). JPGs committed as covers/ep27_cover.jpg and covers/ep27_cover_alt.jpg (download_design gave S3 links; thumbnail set from the raw GitHub copy of the Adobe export). Art: AdobeStock 880850122, 1350px wide at left 300 top -110, warm overlay rgba(40,16,0,0.18)."
  },
  "cover_art_source": "Adobe Stock (free, licensed) rendered via Adobe Express HTML import; Canva AI quota exhausted",
  "cover_tool": {
@@ -269,7 +278,8 @@
   "23": "Adobe (Stock + Express)",
   "24": "Adobe (Stock + Express)",
   "25": "Adobe (Stock + Express)",
-  "26": "Adobe (Stock + Express)"
+  "26": "Adobe (Stock + Express)",
+  "27": "Adobe (Stock + Express)"
  },
  "episode_lengths": {
   "13": "6:54",
@@ -285,7 +295,8 @@
   "23": "6:55",
   "24": "6:39",
   "25": "6:52",
-  "26": "6:31"
+  "26": "6:31",
+  "27": "6:52"
  },
  "cover_art_used": {
   "13": "Met 49.40.1 Indus seal impression (public domain)",
@@ -301,7 +312,8 @@
   "23": "AdobeStock 829438437 Jain tirthankara carvings, Badami Caves, Karnataka (free licence)",
   "24": "AdobeStock 139081963 treasure chest with coins and lantern, dark background (free licence)",
   "25": "AdobeStock 355736329 Persepolis Gate of All Nations silhouette at sunset (free licence)",
-  "26": "AdobeStock 255547406 elephant and mahout silhouette at sunset (free licence)"
+  "26": "AdobeStock 255547406 elephant and mahout silhouette at sunset (free licence)",
+  "27": "AdobeStock 880850122 Ganga aarti lamp flame at night, Varanasi (free licence)"
  },
  "specials": {
   "sp01": {
