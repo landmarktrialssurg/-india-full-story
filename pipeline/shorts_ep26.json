@@ -1,0 +1,14 @@
+{
+ "ep": 26,
+ "key": "ep26",
+ "video": "/home/claude/ep26/video.mp4",
+ "title": "Alexander vs Porus",
+ "title_hi": "सिकंदर बनाम पोरस",
+ "questions": [
+  {"en": "How do you cross a river guarded by elephants?", "hi": "हाथियों से घिरी नदी कैसे पार करें?", "vo": "How do you cross a flooded river, guarded by war elephants?", "cx": 240, "t": 110.0},
+  {"en": "What did the defeated king ask for?", "hi": "हारे हुए राजा ने क्या माँगा?", "vo": "What did the defeated king ask for, when he stood before Alexander?", "cx": 240, "t": 224.5},
+  {"en": "Why did Alexander's army refuse to go on?", "hi": "सिकंदर की सेना ने आगे जाने से इनकार क्यों किया?", "vo": "Why did Alexander's own army refuse to march any further?", "cx": 240, "t": 179.5},
+  {"en": "How do we know about this battle at all?", "hi": "हमें इस युद्ध के बारे में पता कैसे है?", "vo": "And how do we know about this battle at all?", "cx": 240, "t": 5.0}
+ ],
+ "cta": {"en": "Answered in Episode 26", "hi": "जवाब एपिसोड 26 में", "vo": "Find out in Episode twenty-six. Alexander versus Porus.", "cx": 240, "t": 27.6}
+}
