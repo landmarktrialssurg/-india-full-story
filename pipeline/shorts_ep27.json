@@ -1,0 +1,44 @@
+{
+ "ep": 27,
+ "key": "ep27",
+ "video": "/home/claude/ep27/video.mp4",
+ "title": "Vedic to Magadha",
+ "title_hi": "वैदिक युग से मगध तक",
+ "questions": [
+  {
+   "en": "Why was a war once called a search for cows?",
+   "hi": "युद्ध को कभी 'गायों की खोज' क्यों कहा गया?",
+   "vo": "Why was a war once called a search for cows?",
+   "cx": 240,
+   "t": 73.5
+  },
+  {
+   "en": "Where did the Battle of Ten Kings take place?",
+   "hi": "दस राजाओं का युद्ध कहाँ हुआ था?",
+   "vo": "Where did the Battle of Ten Kings take place?",
+   "cx": 240,
+   "t": 121.7
+  },
+  {
+   "en": "Which ancient states had no king at all?",
+   "hi": "किन प्राचीन राज्यों में कोई राजा ही नहीं था?",
+   "vo": "Which ancient Indian states had no king at all?",
+   "cx": 240,
+   "t": 38.2
+  },
+  {
+   "en": "How did one kingdom in Bihar beat all the rest?",
+   "hi": "बिहार का एक राज्य बाक़ी सब से आगे कैसे निकला?",
+   "vo": "And how did one kingdom in Bihar get ahead of all the rest?",
+   "cx": 240,
+   "t": 7.3
+  }
+ ],
+ "cta": {
+  "en": "Answered in Episode 27",
+  "hi": "जवाब एपिसोड 27 में",
+  "vo": "Find out in Episode twenty-seven. From the Vedas to Magadha.",
+  "cx": 240,
+  "t": 30.1
+ }
+}
