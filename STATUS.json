@@ -64,7 +64,9 @@
   "ep25": "MAFqRhlw_PA",
   "ep26": "bt5-sD1P3f0"
  },
- "shorts_pending": [],
+ "shorts_pending": [
+  "fact4_ep25_persepolis (shorts/Short_fact4_ep25_persepolis.mp4): Zapier throttled 23 Dec, not posted"
+ ],
  "canva_thumbnail_designs": {
   "1": "DAHbo61inNM",
   "2": "DAHb0nfXxpk",
@@ -102,7 +104,8 @@
   "22": "UgwhvY9lR9F7s3G6bZx4AaABAg",
   "23": "UgxzIXtZqQiTtfF4MoV4AaABAg",
   "24": "UgyY7UINMBia0ynjiFx4AaABAg",
-  "25": "UgzdCqPpO8a8JNHCmAp4AaABAg"
+  "25": "UgzdCqPpO8a8JNHCmAp4AaABAg",
+  "26": "UgzsVUIbdYxCBQGM0Xl4AaABAg"
  },
  "playlists": {
   "all_in_order": "PLY_QE-2Q_8yg",
@@ -122,8 +125,8 @@
  "replied_comments": [],
  "last_run": {
   "slot": "09:30 IST 23 Dec 2026",
-  "result": "Ep26 (Alexander vs Porus, 6:31) built; question Short bt5-sD1P3f0 public 09:14 IST via vidIQ (Zapier 429). Episode NOT posted at slot: Zapier upload_video 429 at 09:03, 09:13, 09:30, 09:40; vidIQ daily limit (3) used. vidIQ draft 81af485e-4a5c-4dd2-859e-01eab22aff19 saved; follow-up wake set for 13:32 IST to publish. Fact Short 4 (Ep25 Persepolis delegation) built, not posted. Comments: no new viewer comments, 0 replies.",
-  "upload_route": "Short via vidIQ; episode pending"
+  "result": "Ep26 (Alexander vs Porus, 6:31) MTcGKpRM1hE public 13:33 IST via vidIQ (late: Zapier throttled all morning, vidIQ daily limit until 13:30 IST). Short bt5-sD1P3f0 public 09:14 IST via vidIQ. Cover Adobe (AdobeStock 255547406), localizations en/hi/ta/te/bn/mr, quiz comment, playlists done. Fact Short 4 not posted (Zapier throttled). vidIQ: 2 uploads left until 13:30 IST 24 Dec. Comments: none new, 0 replies.",
+  "upload_route": "vidIQ (episode and Short); Zapier API for the rest"
  },
  "in_progress": {},
  "upload_routes": {
@@ -146,7 +149,8 @@
   "22": "question Short (20:58 IST) via Zapier upload_video (connection 02ae6a33), first try; episode: Zapier upload_video throttled at 21:30 and again at 21:41 IST, so published via vidIQ (upload 3d494787…, post ddd9e10d…) at 21:41 IST; thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests",
   "23": "episode and question Short via Zapier upload_video (connection 02ae6a33); thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link and playlists via Zapier API requests",
   "24": "Zapier upload_video returned 429/throttled for the Short (09:00 and 09:10 IST) and the episode (09:30 and 09:40 IST), so both published via vidIQ: Short post 7f64f08e (09:10 IST), episode post ad53c7e4 (09:41 IST). Thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link and playlists via Zapier API requests.",
-  "25": "Zapier upload_video throttled for the Short (20:59 and 21:09 IST) and the episode (21:30 and 21:40 IST), so both published via vidIQ: Short post a3a98204 (21:10 IST), episode post 277e3cbd (21:41 IST). Thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link and playlists via Zapier API requests."
+  "25": "Zapier upload_video throttled for the Short (20:59 and 21:09 IST) and the episode (21:30 and 21:40 IST), so both published via vidIQ: Short post a3a98204 (21:10 IST), episode post 277e3cbd (21:41 IST). Thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link and playlists via Zapier API requests.",
+  "26": "question Short via vidIQ 09:14 IST (Zapier 429 at 09:03 and 09:13); episode via vidIQ 13:33 IST, late (Zapier 429 at 09:30, 09:40, 09:50, throttled 13:32; vidIQ daily limit of 3 reached until 13:30 IST); thumbnail, localizations (hi, ta, te, bn, mr), quiz comment, Short link and playlists via Zapier API requests"
  },
  "playlist_additions": {
   "7": [
@@ -222,6 +226,10 @@
    "PLOsTTDj2b8HI"
   ],
   "25": [
+   "PLY_QE-2Q_8yg",
+   "PLOsTTDj2b8HI"
+  ],
+  "26": [
    "PLY_QE-2Q_8yg",
    "PLOsTTDj2b8HI"
   ]
