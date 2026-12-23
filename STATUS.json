@@ -30,7 +30,9 @@
   "24": "S_4C-lxFUgI",
   "25": "hn4Ga53LBJg"
  },
- "built_not_posted": [],
+ "built_not_posted": [
+  "26"
+ ],
  "shorts_posted": {
   "series": "4ihpePKfhUs",
   "ep1": "kK5Y0L2xWIg",
@@ -60,7 +62,8 @@
   "ep22": "QFCcnaRCDKQ",
   "ep23": "62jCbMQOcFw",
   "ep24": "kUuafUxcv5g",
-  "ep25": "MAFqRhlw_PA"
+  "ep25": "MAFqRhlw_PA",
+  "ep26": "bt5-sD1P3f0"
  },
  "shorts_pending": [],
  "canva_thumbnail_designs": {
@@ -119,9 +122,9 @@
  },
  "replied_comments": [],
  "last_run": {
-  "slot": "21:30 IST 22 Dec 2026",
-  "result": "Ep25 (The Persian Conquest of the Northwest, 6:52) built and posted: hn4Ga53LBJg public 21:41 IST via vidIQ (Zapier throttled); Short MAFqRhlw_PA public 21:10 IST via vidIQ. Sources read: Wikipedia (Achaemenid conquest of the Indus Valley; Hindush), Encyclopaedia Iranica, EBSCO; see episodes/ep25/sources.md. Comments: no new viewer comments, 0 replies.",
-  "upload_route": "vidIQ (episode and Short); Zapier API for the rest"
+  "slot": "09:30 IST 23 Dec 2026",
+  "result": "Ep26 (Alexander vs Porus, 6:31) built; question Short bt5-sD1P3f0 public 09:14 IST via vidIQ (Zapier 429). Episode NOT posted at slot: Zapier upload_video 429 at 09:03, 09:13, 09:30, 09:40; vidIQ daily limit (3) used. vidIQ draft 81af485e-4a5c-4dd2-859e-01eab22aff19 saved; follow-up wake set for 13:32 IST to publish. Fact Short 4 (Ep25 Persepolis delegation) built, not posted. Comments: no new viewer comments, 0 replies.",
+  "upload_route": "Short via vidIQ; episode pending"
  },
  "in_progress": {},
  "upload_routes": {
@@ -241,7 +244,8 @@
   "22": "urn:aaid:sc:AP:264f2cb4-3ac2-47b1-a9c8-52650ee3ac97 p1 main \"HE LEFT / EVERYTHING\" (https://to.adobe.com/XenWgiEV), p2 alt \"WHO WAS / THE BUDDHA?\" (https://to.adobe.com/QrOJwyTx). Art: AdobeStock 581180001 (meditating Buddha statue, free), ungraded, 1150px wide at left 420 top -40, warm overlay rgba(140,66,0,0.34).",
   "23": "urn:aaid:sc:AP:c881cbef-26e7-400c-a46a-c050246418a6 p1 main \"THE GREAT / HERO\" (https://to.adobe.com/e9GuMYCg), p2 alt \"WHO WAS / MAHAVIRA?\" (https://to.adobe.com/KLhknJWz). Art: AdobeStock 829438437 (Badami Jain cave carvings, free), 1350px wide at left 150 top -20, warm overlay rgba(110,50,0,0.22). (AdobeStock 402580162 Ranakpur also licensed free but not used: tourist in frame.)",
   "24": "urn:aaid:sc:AP:b9d365e4-d684-423f-bf36-2c01f6be1c7e p1 main \"THE BARBER / KING?\" (https://to.adobe.com/jjVkzAVM), p2 alt \"TOO BIG FOR / ALEXANDER?\" (https://to.adobe.com/Hbcx8UbJ). Art: AdobeStock 139081963 (treasure chest, coins and lantern on dark cloth, free), 1130px wide at left 300 top -20, warm overlay rgba(110,50,0,0.18).",
-  "25": "urn:aaid:sc:AP:0b1f80f7-37ca-4c6d-a169-596247a820b1 p1 main \"INDIA PAID / IN GOLD\" (Hindi: जब भारत ने फ़ारस को सोना दिया), p2 alt \"PERSIA RULED / INDIA?\" (Hindi: भारत में फ़ारस का राज?). JPGs committed as covers/ep25_cover.jpg and covers/ep25_cover_alt.jpg (download_design gave S3 links, no to.adobe.com short link this time). Art: AdobeStock 355736329 (Gate of All Nations, Persepolis, silhouetted at sunset, free), 1260px wide at left 240 top -120, warm overlay rgba(120,55,0,0.26)."
+  "25": "urn:aaid:sc:AP:0b1f80f7-37ca-4c6d-a169-596247a820b1 p1 main \"INDIA PAID / IN GOLD\" (Hindi: जब भारत ने फ़ारस को सोना दिया), p2 alt \"PERSIA RULED / INDIA?\" (Hindi: भारत में फ़ारस का राज?). JPGs committed as covers/ep25_cover.jpg and covers/ep25_cover_alt.jpg (download_design gave S3 links, no to.adobe.com short link this time). Art: AdobeStock 355736329 (Gate of All Nations, Persepolis, silhouetted at sunset, free), 1260px wide at left 240 top -120, warm overlay rgba(120,55,0,0.26).",
+  "26": "urn:aaid:sc:AP:d851a872-38d3-4b13-8617-c3be69daacf7 p1 main \"PORUS VS / ALEXANDER\" (Hindi: पोरस बनाम सिकंदर), p2 alt \"TREAT ME / LIKE A KING\" (Hindi: झेलम का महायुद्ध). JPGs committed as covers/ep26_cover.jpg and covers/ep26_cover_alt.jpg (download_design gave S3 links). Art: AdobeStock 255547406 (mahout on elephant silhouetted at sunset, free), 1200px wide at left 330 top -110, warm overlay rgba(30,10,0,0.30)."
  },
  "cover_art_source": "Adobe Stock (free, licensed) rendered via Adobe Express HTML import; Canva AI quota exhausted",
  "cover_tool": {
@@ -257,7 +261,8 @@
   "22": "Adobe (Stock + Express)",
   "23": "Adobe (Stock + Express)",
   "24": "Adobe (Stock + Express)",
-  "25": "Adobe (Stock + Express)"
+  "25": "Adobe (Stock + Express)",
+  "26": "Adobe (Stock + Express)"
  },
  "episode_lengths": {
   "13": "6:54",
@@ -272,7 +277,8 @@
   "22": "6:53",
   "23": "6:55",
   "24": "6:39",
-  "25": "6:52"
+  "25": "6:52",
+  "26": "6:31"
  },
  "cover_art_used": {
   "13": "Met 49.40.1 Indus seal impression (public domain)",
@@ -287,7 +293,8 @@
   "22": "AdobeStock 581180001 meditating Buddha statue on dark background (free licence)",
   "23": "AdobeStock 829438437 Jain tirthankara carvings, Badami Caves, Karnataka (free licence)",
   "24": "AdobeStock 139081963 treasure chest with coins and lantern, dark background (free licence)",
-  "25": "AdobeStock 355736329 Persepolis Gate of All Nations silhouette at sunset (free licence)"
+  "25": "AdobeStock 355736329 Persepolis Gate of All Nations silhouette at sunset (free licence)",
+  "26": "AdobeStock 255547406 elephant and mahout silhouette at sunset (free licence)"
  },
  "specials": {
   "sp01": {
@@ -319,5 +326,6 @@
   ],
   "next_index": 0,
   "log": []
- }
+ },
+ "vidiq_quota_note": "vidIQ free plan: 3 YouTube uploads per day, resets 08:00 UTC (13:30 IST); the 21:30 run of one day and the 09:30 run of the next share one window."
 }
