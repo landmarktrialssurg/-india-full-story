@@ -32,7 +32,22 @@
   "26": "MTcGKpRM1hE",
   "27": "aofsGkUWGdQ"
  },
- "built_not_posted": [],
+ "built_not_posted": [
+  {
+   "ep": 28,
+   "title": "Chandragupta Maurya and Chanakya",
+   "video": "episodes/ep28/ep28.mp4",
+   "short": "shorts/Short_ep28_questions.mp4",
+   "reason": "24 Dec 09:00-09:42 IST: Zapier upload_video throttled (429 / throttled without retry) on 6 tries; vidIQ free plan 3/day used until 13:30 IST",
+   "vidiq_drafts": {
+    "short_postId": "d563d2a4-fd17-4d2e-b4e0-32e9dafe8dde",
+    "short_revision": "4b998e9c",
+    "episode_postId": "55bfd500-53e9-4a00-bb25-6523018e62d5",
+    "episode_revision": "51282588"
+   },
+   "after_upload_todo": "cover (raw GitHub covers/ep28_cover.jpg), localizations from localize/ep28.json (en,hi,ta,te,bn,mr), quiz comment (Ep28_YouTube_text.txt), add Short link to episode description + episode link to Short, playlists all_in_order + mauryas_guptas"
+  }
+ ],
  "shorts_posted": {
   "series": "4ihpePKfhUs",
   "ep1": "kK5Y0L2xWIg",
@@ -115,7 +130,9 @@
   "stone_age": "PLElYDiVyyvK4",
   "indus_valley": "PLFlbodZrLE1I",
   "vedic": "PLOsTTDj2b8HI",
-  "vedic_note": "PLOsTTDj2b8HI = \"Vedic Age & Mahajanapadas | वैदिक युग | UPSC Ancient History\" (created 13 Dec 2026, Eps 16-23)"
+  "vedic_note": "PLOsTTDj2b8HI = \"Vedic Age & Mahajanapadas | वैदिक युग | UPSC Ancient History\" (created 13 Dec 2026, Eps 16-23)",
+  "mauryas_guptas": "PLQvZRoGBGAx0",
+  "mauryas_guptas_note": "PLQvZRoGBGAx0 = \"Mauryas to Guptas | मौर्य से गुप्त तक | UPSC Ancient History\" (created 24 Dec 2026, from Ep28)"
  },
  "canva_thumbnail_alt_designs": {
   "5": "DAHdGhqpiYU",
@@ -127,9 +144,9 @@
  },
  "replied_comments": [],
  "last_run": {
-  "slot": "21:30 IST 23 Dec 2026",
-  "result": "Ep27 (Vedic to Magadha recap + GK special, 6:52) aofsGkUWGdQ public ~21:42 IST via vidIQ (Zapier throttled 4 times). Short KfH3KB1nquA public 21:11 IST via vidIQ. Cover Adobe (AdobeStock 880850122), localizations en/hi/ta/te/bn/mr, quiz comment, playlists, Short link done. vidIQ: 0 uploads left until 13:30 IST 24 Dec. Comments: no new viewer comments, 0 replies. Web fetch unavailable in this run: recap built from Eps 16-26 sources.md; outlier research skipped.",
-  "upload_route": "vidIQ (episode and Short); Zapier API for the rest"
+  "slot": "09:30 IST 24 Dec 2026",
+  "result": "Ep28 built (6:47), Short built, Adobe covers, new era playlist PLQvZRoGBGAx0. NOT posted: Zapier upload_video throttled 6 times (09:00-09:42 IST); vidIQ daily limit used until 13:30 IST. vidIQ drafts saved. Comments: no new viewer comments, 0 replies. Wikipedia fetch unavailable; sources WHE, IGNOU Unit 9, UCLA MANAS. Outlier research skipped for time.",
+  "upload_route": "none (both routes refused)"
  },
  "in_progress": {},
  "upload_routes": {
@@ -261,7 +278,8 @@
   "24": "urn:aaid:sc:AP:b9d365e4-d684-423f-bf36-2c01f6be1c7e p1 main \"THE BARBER / KING?\" (https://to.adobe.com/jjVkzAVM), p2 alt \"TOO BIG FOR / ALEXANDER?\" (https://to.adobe.com/Hbcx8UbJ). Art: AdobeStock 139081963 (treasure chest, coins and lantern on dark cloth, free), 1130px wide at left 300 top -20, warm overlay rgba(110,50,0,0.18).",
   "25": "urn:aaid:sc:AP:0b1f80f7-37ca-4c6d-a169-596247a820b1 p1 main \"INDIA PAID / IN GOLD\" (Hindi: जब भारत ने फ़ारस को सोना दिया), p2 alt \"PERSIA RULED / INDIA?\" (Hindi: भारत में फ़ारस का राज?). JPGs committed as covers/ep25_cover.jpg and covers/ep25_cover_alt.jpg (download_design gave S3 links, no to.adobe.com short link this time). Art: AdobeStock 355736329 (Gate of All Nations, Persepolis, silhouetted at sunset, free), 1260px wide at left 240 top -120, warm overlay rgba(120,55,0,0.26).",
   "26": "urn:aaid:sc:AP:d851a872-38d3-4b13-8617-c3be69daacf7 p1 main \"PORUS VS / ALEXANDER\" (Hindi: पोरस बनाम सिकंदर), p2 alt \"TREAT ME / LIKE A KING\" (Hindi: झेलम का महायुद्ध). JPGs committed as covers/ep26_cover.jpg and covers/ep26_cover_alt.jpg (download_design gave S3 links). Art: AdobeStock 255547406 (mahout on elephant silhouetted at sunset, free), 1200px wide at left 330 top -110, warm overlay rgba(30,10,0,0.30).",
-  "27": "urn:aaid:sc:AP:e38f98fb-8238-4c62-a473-69d7ec0489f6 p1 main \"VEDAS TO / MAGADHA\" (Hindi: वेदों से मगध तक), p2 alt \"16 STATES, / ONE WINNER\" (Hindi: 16 महाजनपद, एक विजेता). JPGs committed as covers/ep27_cover.jpg and covers/ep27_cover_alt.jpg (download_design gave S3 links; thumbnail set from the raw GitHub copy of the Adobe export). Art: AdobeStock 880850122, 1350px wide at left 300 top -110, warm overlay rgba(40,16,0,0.18)."
+  "27": "urn:aaid:sc:AP:e38f98fb-8238-4c62-a473-69d7ec0489f6 p1 main \"VEDAS TO / MAGADHA\" (Hindi: वेदों से मगध तक), p2 alt \"16 STATES, / ONE WINNER\" (Hindi: 16 महाजनपद, एक विजेता). JPGs committed as covers/ep27_cover.jpg and covers/ep27_cover_alt.jpg (download_design gave S3 links; thumbnail set from the raw GitHub copy of the Adobe export). Art: AdobeStock 880850122, 1350px wide at left 300 top -110, warm overlay rgba(40,16,0,0.18).",
+  "28": "urn:aaid:sc:AP:b9de5cef-a630-4b0b-8c67-0538b5fc28da p1 main \"CHANAKYA'S / MASTER MOVE\" (Hindi: चाणक्य की चाल), p2 alt \"THE KING / MAKER\" (Hindi: नंदों का अंत). JPGs covers/ep28_cover.jpg, covers/ep28_cover_alt.jpg. Art: AdobeStock 396072931 (golden chess king, free) at left 650 top 100 width 1622, seam gradient; CSS transform (mirror) is dropped by the Express importer and raw.githubusercontent images do not import."
  },
  "cover_art_source": "Adobe Stock (free, licensed) rendered via Adobe Express HTML import; Canva AI quota exhausted",
  "cover_tool": {
@@ -279,7 +297,8 @@
   "24": "Adobe (Stock + Express)",
   "25": "Adobe (Stock + Express)",
   "26": "Adobe (Stock + Express)",
-  "27": "Adobe (Stock + Express)"
+  "27": "Adobe (Stock + Express)",
+  "28": "Adobe (Stock + Express)"
  },
  "episode_lengths": {
   "13": "6:54",
@@ -296,7 +315,8 @@
   "24": "6:39",
   "25": "6:52",
   "26": "6:31",
-  "27": "6:52"
+  "27": "6:52",
+  "28": "6:47"
  },
  "cover_art_used": {
   "13": "Met 49.40.1 Indus seal impression (public domain)",
@@ -313,7 +333,8 @@
   "24": "AdobeStock 139081963 treasure chest with coins and lantern, dark background (free licence)",
   "25": "AdobeStock 355736329 Persepolis Gate of All Nations silhouette at sunset (free licence)",
   "26": "AdobeStock 255547406 elephant and mahout silhouette at sunset (free licence)",
-  "27": "AdobeStock 880850122 Ganga aarti lamp flame at night, Varanasi (free licence)"
+  "27": "AdobeStock 880850122 Ganga aarti lamp flame at night, Varanasi (free licence)",
+  "28": "AdobeStock 396072931 golden chess king with fallen silver king, dark background (free licence)"
  },
  "specials": {
   "sp01": {
