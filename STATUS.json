@@ -30,24 +30,10 @@
   "24": "S_4C-lxFUgI",
   "25": "hn4Ga53LBJg",
   "26": "MTcGKpRM1hE",
-  "27": "aofsGkUWGdQ"
+  "27": "aofsGkUWGdQ",
+  "28": "uc397PJatqI"
  },
- "built_not_posted": [
-  {
-   "ep": 28,
-   "title": "Chandragupta Maurya and Chanakya",
-   "video": "episodes/ep28/ep28.mp4",
-   "short": "shorts/Short_ep28_questions.mp4",
-   "reason": "24 Dec 09:00-09:42 IST: Zapier upload_video throttled (429 / throttled without retry) on 6 tries; vidIQ free plan 3/day used until 13:30 IST",
-   "vidiq_drafts": {
-    "short_postId": "d563d2a4-fd17-4d2e-b4e0-32e9dafe8dde",
-    "short_revision": "4b998e9c",
-    "episode_postId": "55bfd500-53e9-4a00-bb25-6523018e62d5",
-    "episode_revision": "51282588"
-   },
-   "after_upload_todo": "cover (raw GitHub covers/ep28_cover.jpg), localizations from localize/ep28.json (en,hi,ta,te,bn,mr), quiz comment (Ep28_YouTube_text.txt), add Short link to episode description + episode link to Short, playlists all_in_order + mauryas_guptas"
-  }
- ],
+ "built_not_posted": [],
  "shorts_posted": {
   "series": "4ihpePKfhUs",
   "ep1": "kK5Y0L2xWIg",
@@ -79,7 +65,8 @@
   "ep24": "kUuafUxcv5g",
   "ep25": "MAFqRhlw_PA",
   "ep26": "bt5-sD1P3f0",
-  "ep27": "KfH3KB1nquA"
+  "ep27": "KfH3KB1nquA",
+  "ep28": "nI2Up8sTTkk"
  },
  "shorts_pending": [
   "fact4_ep25_persepolis (shorts/Short_fact4_ep25_persepolis.mp4): Zapier throttled 23 Dec, not posted"
@@ -123,7 +110,8 @@
   "24": "UgyY7UINMBia0ynjiFx4AaABAg",
   "25": "UgzdCqPpO8a8JNHCmAp4AaABAg",
   "26": "UgzsVUIbdYxCBQGM0Xl4AaABAg",
-  "27": "Ugy0YLxUZzuZeCJTqoh4AaABAg"
+  "27": "Ugy0YLxUZzuZeCJTqoh4AaABAg",
+  "28": "UgwxBOHBlBLbSmZy-u94AaABAg"
  },
  "playlists": {
   "all_in_order": "PLY_QE-2Q_8yg",
@@ -144,9 +132,9 @@
  },
  "replied_comments": [],
  "last_run": {
-  "slot": "09:30 IST 24 Dec 2026",
-  "result": "Ep28 built (6:47), Short built, Adobe covers, new era playlist PLQvZRoGBGAx0. NOT posted: Zapier upload_video throttled 6 times (09:00-09:42 IST); vidIQ daily limit used until 13:30 IST. vidIQ drafts saved. Comments: no new viewer comments, 0 replies. Wikipedia fetch unavailable; sources WHE, IGNOU Unit 9, UCLA MANAS. Outlier research skipped for time.",
-  "upload_route": "none (both routes refused)"
+  "slot": "21:30 IST 24 Dec 2026",
+  "result": "Ep28 posted (uc397PJatqI, 6:47) with question Short nI2Up8sTTkk; no build needed (built in the 09:30 run). Cover = Adobe export from 09:30 run. Comments: no new viewer comments, 0 replies.",
+  "upload_route": "vidIQ (Zapier throttled 4 times)"
  },
  "in_progress": {},
  "upload_routes": {
@@ -171,7 +159,8 @@
   "24": "Zapier upload_video returned 429/throttled for the Short (09:00 and 09:10 IST) and the episode (09:30 and 09:40 IST), so both published via vidIQ: Short post 7f64f08e (09:10 IST), episode post ad53c7e4 (09:41 IST). Thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link and playlists via Zapier API requests.",
   "25": "Zapier upload_video throttled for the Short (20:59 and 21:09 IST) and the episode (21:30 and 21:40 IST), so both published via vidIQ: Short post a3a98204 (21:10 IST), episode post 277e3cbd (21:41 IST). Thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link and playlists via Zapier API requests.",
   "26": "question Short via vidIQ 09:14 IST (Zapier 429 at 09:03 and 09:13); episode via vidIQ 13:33 IST, late (Zapier 429 at 09:30, 09:40, 09:50, throttled 13:32; vidIQ daily limit of 3 reached until 13:30 IST); thumbnail, localizations (hi, ta, te, bn, mr), quiz comment, Short link and playlists via Zapier API requests",
-  "27": "episode and question Short via vidIQ (Zapier upload_video throttled 21:00, 21:11, 21:30, 21:40 IST); thumbnail, localizations (en/hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests"
+  "27": "episode and question Short via vidIQ (Zapier upload_video throttled 21:00, 21:11, 21:30, 21:40 IST); thumbnail, localizations (en/hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests",
+  "28": "question Short (21:09 IST) and episode (21:41 IST) via vidIQ saved drafts (Zapier upload_video throttled: Short 21:00 and 21:10, episode 21:30 and 21:40 IST); thumbnail (raw GitHub covers/ep28_cover.jpg, Adobe export), localizations (en/hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests"
  },
  "playlist_additions": {
   "7": [
@@ -257,6 +246,10 @@
   "27": [
    "PLY_QE-2Q_8yg",
    "PLOsTTDj2b8HI"
+  ],
+  "28": [
+   "PLY_QE-2Q_8yg",
+   "PLQvZRoGBGAx0"
   ]
  },
  "thumbnail_template": "DAHdPY7mKxA",
@@ -367,5 +360,5 @@
   "next_index": 0,
   "log": []
  },
- "vidiq_quota_note": "vidIQ free plan: 3 YouTube uploads per day, resets 08:00 UTC (13:30 IST); the 21:30 run of one day and the 09:30 run of the next share one window."
+ "vidiq_quota_note": "vidIQ free plan: 3 YouTube uploads per day, resets 08:00 UTC (13:30 IST); the 21:30 run of one day and the 09:30 run of the next share one window. 24 Dec 21:30 run used 2, so 1 left until 25 Dec 13:30 IST."
 }
