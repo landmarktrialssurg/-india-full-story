@@ -1,0 +1,44 @@
+{
+ "ep": 28,
+ "key": "ep28",
+ "video": "/home/claude/ep28/video.mp4",
+ "title": "Chandragupta and Chanakya",
+ "title_hi": "चंद्रगुप्त और चाणक्य",
+ "questions": [
+  {
+   "en": "Why did a teacher vow to destroy a king?",
+   "hi": "एक शिक्षक ने राजा को मिटाने की क़सम क्यों खाई?",
+   "vo": "Why did a teacher vow to destroy the richest king in India?",
+   "cx": 240,
+   "t": 71.5
+  },
+  {
+   "en": "What did a Greek general give up for peace?",
+   "hi": "एक यूनानी सेनापति ने शांति के लिए क्या छोड़ा?",
+   "vo": "What did one of Alexander's generals give up, to make peace?",
+   "cx": 480,
+   "t": 170.5
+  },
+  {
+   "en": "How was a book of statecraft lost for centuries?",
+   "hi": "राजनीति की एक किताब सदियों तक कैसे खोई रही?",
+   "vo": "How was India's great book of statecraft lost for centuries?",
+   "cx": 480,
+   "t": 236.0
+  },
+  {
+   "en": "Why would an emperor give up his throne?",
+   "hi": "एक सम्राट अपना सिंहासन क्यों छोड़ देगा?",
+   "vo": "And why would an emperor simply give up his throne?",
+   "cx": 240,
+   "t": 274.0
+  }
+ ],
+ "cta": {
+  "en": "Answered in Episode 28",
+  "hi": "जवाब एपिसोड 28 में",
+  "vo": "Find out in Episode twenty-eight. Chandragupta and Chanakya.",
+  "cx": 240,
+  "t": 28.6
+ }
+}

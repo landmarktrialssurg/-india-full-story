@@ -77,7 +77,7 @@ L = [
  ic('manuscript','Megasthenes','मेगस्थनीज़','Ambassador at Pataliputra')),
 ("His empire stretched from the northwest frontier to Bengal, and west to Saurashtra in Gujarat. How far south it went is debated.",
  "उसका साम्राज्य उत्तर-पश्चिमी सीमांत से बंगाल तक, और पश्चिम में गुजरात के सौराष्ट्र तक फैला था। दक्षिण में यह कितनी दूर तक गया, इस पर बहस है।",
- mp('78.5,25.5',1.7,['taxila','pataliputra','junagadh'],'THE MAURYA EMPIRE UNDER CHANDRAGUPTA','चंद्रगुप्त का मौर्य साम्राज्य')),
+ mp('79.0,23.0',1.45,['taxila','pataliputra','junagadh'],'EMPIRE OF CHANDRAGUPTA','चंद्रगुप्त का मौर्य साम्राज्य')),
 ("How do we know about Saurashtra? From a rock inscription at Junagadh, carved about four hundred and fifty years later by the Shaka ruler Rudradaman.",
  "सौराष्ट्र के बारे में हम कैसे जानते हैं? जूनागढ़ के एक शिलालेख से, जो लगभग साढ़े चार सौ साल बाद शक शासक रुद्रदामन ने खुदवाया।",
  mp('70.47,21.52',6.0,['junagadh'],'JUNAGADH · GUJARAT','जूनागढ़ · गुजरात')),
@@ -151,6 +151,7 @@ L = [
  "अगली बार: सेल्यूकस, मेगस्थनीज़ और इंडिका। सब्सक्राइब करें, ताकि आप इसे न चूकें।",
  "{map:.1, cam:OV, ov:{t:'end'}}"),
 ]
+DROPL={10,15,18,22,33,36}; L=[x for i,x in enumerate(L) if i not in DROPL]
 json.dump([x[0] for x in L], open(D+'script.json','w'), ensure_ascii=False, indent=0)
 json.dump([x[1] for x in L], open(D+'script_hi.json','w'), ensure_ascii=False, indent=0)
 REP={'Chanakya':'Chaa-nakya','Kautilya':'Cow-tilya','Vishnugupta':'Vishnu-gupta','Chandragupta':'Chundra-gupta','Maurya':'Mow-rya','Mauryas':'Mow-ryas','Dhana Nanda':'Dhuna Nunda','Nandas':'Nundas','Nanda':'Nunda','Pataliputra':'Paa-tali-putra','Takshashila':'Tuksha-shila','Taxila':'Tax-ila','Curtius':'Kur-shus','Moriya':'Mo-riya','Pipphalivana':'Pip-pali-vana','Mura':'Moo-ra','Sandrokottos':'Sandro-kottos','Parvataka':'Parva-taka','Mudrarakshasa':'Mudra-raakshasa','Vishakhadatta':'Vishaakha-dutta','Seleucus':'Sel-oo-kus','Nicator':'Nye-kay-tor','Megasthenes':'Meg-as-theneez','Pliny':'Plinny','Saurashtra':'Sow-raashtra','Junagadh':'Joona-gudh','Rudradaman':'Rudra-daaman','Pushyagupta':'Pushya-gupta','Sudarshana':'Su-darshana','Arthashastra':'Artha-shaastra','tirthas':'teerthas','adhyakshas':'udh-yukshas','Shamasastry':'Shaama-shaastri','Bhadrabahu':'Bhudra-baahu','Shravanabelagola':'Shravana-belagola','sallekhana':'sul-lekhana','Bindusara':'Bindu-saara','Amitrochates':'Ami-tro-kateez','Arachosia':'Ara-ko-sia','Gedrosia':'Ge-dro-sia','Kshatriya':'Kshut-riya','Ashoka':'Ashoka','Plutarch':'Ploo-tark','Balochistan':'Ba-lo-chistan','Kandahar':'Kanda-haar','Magadha':'Mugga-dha','Beas':'Bee-aas'}
