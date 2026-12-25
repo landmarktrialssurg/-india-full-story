@@ -31,11 +31,10 @@
   "25": "hn4Ga53LBJg",
   "26": "MTcGKpRM1hE",
   "27": "aofsGkUWGdQ",
-  "28": "uc397PJatqI"
+  "28": "uc397PJatqI",
+  "29": "KjtpPBqod8g"
  },
- "built_not_posted": [
-  "29"
- ],
+ "built_not_posted": [],
  "shorts_posted": {
   "series": "4ihpePKfhUs",
   "ep1": "kK5Y0L2xWIg",
@@ -114,7 +113,8 @@
   "25": "UgzdCqPpO8a8JNHCmAp4AaABAg",
   "26": "UgzsVUIbdYxCBQGM0Xl4AaABAg",
   "27": "Ugy0YLxUZzuZeCJTqoh4AaABAg",
-  "28": "UgwxBOHBlBLbSmZy-u94AaABAg"
+  "28": "UgwxBOHBlBLbSmZy-u94AaABAg",
+  "29": "Ugwn5UoVGUEi4zqHS3x4AaABAg"
  },
  "playlists": {
   "all_in_order": "PLY_QE-2Q_8yg",
@@ -136,8 +136,8 @@
  "replied_comments": [],
  "last_run": {
   "slot": "09:30 IST 25 Dec 2026",
-  "result": "Ep29 built (6:34), Short ODKCMDIYlHg posted; episode waiting (Zapier throttled, vidIQ limit) for 13:30 IST",
-  "upload_route": "vidIQ"
+  "result": "Ep29 posted late (KjtpPBqod8g, 13:34 IST, 6:34) with question Short ODKCMDIYlHg (09:12 IST). Cover = Adobe (Stock 314116312 + Express). Comments: no new viewer comments, 0 replies.",
+  "upload_route": "vidIQ (Zapier throttled 4 times)"
  },
  "in_progress": {},
  "upload_routes": {
@@ -164,7 +164,7 @@
   "26": "question Short via vidIQ 09:14 IST (Zapier 429 at 09:03 and 09:13); episode via vidIQ 13:33 IST, late (Zapier 429 at 09:30, 09:40, 09:50, throttled 13:32; vidIQ daily limit of 3 reached until 13:30 IST); thumbnail, localizations (hi, ta, te, bn, mr), quiz comment, Short link and playlists via Zapier API requests",
   "27": "episode and question Short via vidIQ (Zapier upload_video throttled 21:00, 21:11, 21:30, 21:40 IST); thumbnail, localizations (en/hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests",
   "28": "question Short (21:09 IST) and episode (21:41 IST) via vidIQ saved drafts (Zapier upload_video throttled: Short 21:00 and 21:10, episode 21:30 and 21:40 IST); thumbnail (raw GitHub covers/ep28_cover.jpg, Adobe export), localizations (en/hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests",
-  "29": "question Short via vidIQ 09:12 IST (Zapier 429 at 09:00 and 09:10 IST; used the last vidIQ upload of the day). Episode: Zapier 429 at 09:30 and 09:40 IST; vidIQ daily limit reached, draft 3cca873f-0aa5-481a-9b62-194d12886fac (publicationId 5050a221-f73c-48c1-9d53-bf1e905fa072) kept for publishing after 13:30 IST."
+  "29": "question Short via vidIQ 09:12 IST (Zapier 429 at 09:00 and 09:10 IST; last vidIQ upload of the day). Episode: Zapier 429 at 09:30 and 09:40 IST, vidIQ daily limit, so published from vidIQ draft 3cca873f at 13:34 IST after the reset (late). Thumbnail (raw GitHub covers/ep29_cover.jpg, Adobe export), localizations (en/hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests."
  },
  "playlist_additions": {
   "7": [
@@ -254,6 +254,10 @@
   "28": [
    "PLY_QE-2Q_8yg",
    "PLQvZRoGBGAx0"
+  ],
+  "29": [
+   "PLY_QE-2Q_8yg (all in order, position 28)",
+   "PLQvZRoGBGAx0 (Mauryas to Guptas)"
   ]
  },
  "thumbnail_template": "DAHdPY7mKxA",
@@ -368,5 +372,5 @@
   "next_index": 0,
   "log": []
  },
- "vidiq_quota_note": "vidIQ free plan: 3 YouTube uploads per day, resets 08:00 UTC (13:30 IST). 25 Dec 09:30 run used the last one (Ep29 Short); Ep29 episode waits for the 13:30 IST reset."
+ "vidiq_quota_note": "vidIQ free plan: 3 YouTube uploads per day, resets 08:00 UTC (13:30 IST). 25 Dec window (from 13:30 IST): 1 used by the Ep29 episode at 13:34 IST, 2 left until 26 Dec 13:30 IST."
 }
