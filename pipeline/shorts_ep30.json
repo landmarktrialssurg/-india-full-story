@@ -1,0 +1,14 @@
+{
+ "ep": 30,
+ "key": "ep30",
+ "video": "/home/claude/ep30/video.mp4",
+ "title": "Bindusara",
+ "title_hi": "बिन्दुसार",
+ "questions": [
+  {"en": "What three things did an Indian king ask a Greek king for?", "hi": "एक भारतीय राजा ने यूनानी राजा से कौन-सी तीन चीज़ें माँगीं?", "vo": "What three things did an Indian king ask a Greek king to send him?", "cx": 240, "t": 127.7, "credit": "Male head, possibly a Yaksha, India, 300s BCE · Cleveland Museum of Art · CC0"},
+  {"en": "Was a king really named after a drop of poison?", "hi": "क्या एक राजा का नाम ज़हर की एक बूँद पर पड़ा?", "vo": "Was a Mauryan king really named after a drop of poison?", "cx": 240, "t": 84.2},
+  {"en": "What did the Greeks call the son of Chandragupta?", "hi": "यूनानी चंद्रगुप्त के बेटे को क्या कहते थे?", "vo": "What did the Greeks call the son of Chandragupta Maurya?", "cx": 240, "t": 294.8, "credit": "Head, Maurya period, Sarnath · Public domain · Wikimedia Commons"},
+  {"en": "Which prince was sent to crush a revolt at Taxila?", "hi": "तक्षशिला का विद्रोह कुचलने कौन-सा राजकुमार भेजा गया?", "vo": "And which young prince was sent to crush a revolt at Taxila?", "cx": 240, "t": 185.7}
+ ],
+ "cta": {"en": "Answered in Episode 30", "hi": "जवाब एपिसोड 30 में", "vo": "Find out in Episode thirty. Bindusara, the second Mauryan emperor.", "cx": 240, "t": 26.0}
+}

@@ -26,6 +26,7 @@ spec.questions.forEach((q, i) => {
   x.font = '46px Tiro'; const LH = wrap(x, q.hi, 940); LH.forEach((s, k) => hi(x, s, y0 + L.length * 92 + 20 + k * 62, 46, GOLD));
   x.font = '24px InterB'; x.letterSpacing = '6px'; x.fillStyle = 'rgba(243,230,204,0.75)'; x.fillText(spec.footer ?? `ANSWERED IN EPISODE ${spec.ep}`, W / 2, 1560); x.letterSpacing = '0px';
   x.font = '30px NotoDev'; x.fillStyle = 'rgba(227,180,95,0.85)'; x.fillText(spec.footer_hi ?? `जवाब एपिसोड ${spec.ep} में`, W / 2, 1610);
+  if (q.credit) { x.save(); x.fillStyle = 'rgba(0,0,0,0.55)'; x.fillRect(CX + 14, CY + CH - 46, CW - 28, 32); x.font = '17px InterM'; x.fillStyle = 'rgba(243,230,204,0.9)'; x.fillText(q.credit, W / 2, CY + CH - 30); x.restore(); }
   fs.writeFileSync(`${out}/q${i}.png`, c.toBuffer('image/png'));
 });
 { const c = createCanvas(W, H), x = c.getContext('2d'); base(x);
