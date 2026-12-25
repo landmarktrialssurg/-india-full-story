@@ -32,7 +32,8 @@
   "26": "MTcGKpRM1hE",
   "27": "aofsGkUWGdQ",
   "28": "uc397PJatqI",
-  "29": "KjtpPBqod8g"
+  "29": "KjtpPBqod8g",
+  "30": "8ce7FvW4KM8"
  },
  "built_not_posted": [],
  "shorts_posted": {
@@ -68,7 +69,8 @@
   "ep26": "bt5-sD1P3f0",
   "ep27": "KfH3KB1nquA",
   "ep28": "nI2Up8sTTkk",
-  "29": "ODKCMDIYlHg"
+  "29": "ODKCMDIYlHg",
+  "30": "QNfAqXDG6Ao"
  },
  "shorts_pending": [
   "fact4_ep25_persepolis (shorts/Short_fact4_ep25_persepolis.mp4): Zapier throttled 23 Dec, not posted"
@@ -114,7 +116,8 @@
   "26": "UgzsVUIbdYxCBQGM0Xl4AaABAg",
   "27": "Ugy0YLxUZzuZeCJTqoh4AaABAg",
   "28": "UgwxBOHBlBLbSmZy-u94AaABAg",
-  "29": "Ugwn5UoVGUEi4zqHS3x4AaABAg"
+  "29": "Ugwn5UoVGUEi4zqHS3x4AaABAg",
+  "30": "UgzN9YcaORq1Lne3aVJ4AaABAg"
  },
  "playlists": {
   "all_in_order": "PLY_QE-2Q_8yg",
@@ -135,9 +138,9 @@
  },
  "replied_comments": [],
  "last_run": {
-  "slot": "09:30 IST 25 Dec 2026",
-  "result": "Ep29 posted late (KjtpPBqod8g, 13:34 IST, 6:34) with question Short ODKCMDIYlHg (09:12 IST). Cover = Adobe (Stock 314116312 + Express). Comments: no new viewer comments, 0 replies.",
-  "upload_route": "vidIQ (Zapier throttled 4 times)"
+  "slot": "21:30 IST 25 Dec 2026",
+  "result": "Ep30 Bindusara posted (8ce7FvW4KM8, 21:41 IST, 6:39) with question Short QNfAqXDG6Ao (21:00 IST). Cover = Adobe Express (CC0 art). Comments: no new viewer comments, 0 replies.",
+  "upload_route": "Short Zapier; episode vidIQ (Zapier throttled twice)"
  },
  "in_progress": {},
  "upload_routes": {
@@ -164,7 +167,8 @@
   "26": "question Short via vidIQ 09:14 IST (Zapier 429 at 09:03 and 09:13); episode via vidIQ 13:33 IST, late (Zapier 429 at 09:30, 09:40, 09:50, throttled 13:32; vidIQ daily limit of 3 reached until 13:30 IST); thumbnail, localizations (hi, ta, te, bn, mr), quiz comment, Short link and playlists via Zapier API requests",
   "27": "episode and question Short via vidIQ (Zapier upload_video throttled 21:00, 21:11, 21:30, 21:40 IST); thumbnail, localizations (en/hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests",
   "28": "question Short (21:09 IST) and episode (21:41 IST) via vidIQ saved drafts (Zapier upload_video throttled: Short 21:00 and 21:10, episode 21:30 and 21:40 IST); thumbnail (raw GitHub covers/ep28_cover.jpg, Adobe export), localizations (en/hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests",
-  "29": "question Short via vidIQ 09:12 IST (Zapier 429 at 09:00 and 09:10 IST; last vidIQ upload of the day). Episode: Zapier 429 at 09:30 and 09:40 IST, vidIQ daily limit, so published from vidIQ draft 3cca873f at 13:34 IST after the reset (late). Thumbnail (raw GitHub covers/ep29_cover.jpg, Adobe export), localizations (en/hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests."
+  "29": "question Short via vidIQ 09:12 IST (Zapier 429 at 09:00 and 09:10 IST; last vidIQ upload of the day). Episode: Zapier 429 at 09:30 and 09:40 IST, vidIQ daily limit, so published from vidIQ draft 3cca873f at 13:34 IST after the reset (late). Thumbnail (raw GitHub covers/ep29_cover.jpg, Adobe export), localizations (en/hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests.",
+  "30": "question Short via Zapier 21:00 IST (QNfAqXDG6Ao). Episode: Zapier upload_video throttled at 21:30 and 21:40 IST, published via vidIQ (draft 296d9bd9) at 21:41 IST. Thumbnail (raw GitHub covers/ep30_cover.jpg), localizations (en/hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests."
  },
  "playlist_additions": {
   "7": [
@@ -258,6 +262,10 @@
   "29": [
    "PLY_QE-2Q_8yg (all in order, position 28)",
    "PLQvZRoGBGAx0 (Mauryas to Guptas)"
+  ],
+  "30": [
+   "PLY_QE-2Q_8yg (all in order, position 29)",
+   "PLQvZRoGBGAx0 (Mauryas to Guptas, position 2)"
   ]
  },
  "thumbnail_template": "DAHdPY7mKxA",
@@ -281,7 +289,8 @@
   "26": "urn:aaid:sc:AP:d851a872-38d3-4b13-8617-c3be69daacf7 p1 main \"PORUS VS / ALEXANDER\" (Hindi: पोरस बनाम सिकंदर), p2 alt \"TREAT ME / LIKE A KING\" (Hindi: झेलम का महायुद्ध). JPGs committed as covers/ep26_cover.jpg and covers/ep26_cover_alt.jpg (download_design gave S3 links). Art: AdobeStock 255547406 (mahout on elephant silhouetted at sunset, free), 1200px wide at left 330 top -110, warm overlay rgba(30,10,0,0.30).",
   "27": "urn:aaid:sc:AP:e38f98fb-8238-4c62-a473-69d7ec0489f6 p1 main \"VEDAS TO / MAGADHA\" (Hindi: वेदों से मगध तक), p2 alt \"16 STATES, / ONE WINNER\" (Hindi: 16 महाजनपद, एक विजेता). JPGs committed as covers/ep27_cover.jpg and covers/ep27_cover_alt.jpg (download_design gave S3 links; thumbnail set from the raw GitHub copy of the Adobe export). Art: AdobeStock 880850122, 1350px wide at left 300 top -110, warm overlay rgba(40,16,0,0.18).",
   "28": "urn:aaid:sc:AP:b9de5cef-a630-4b0b-8c67-0538b5fc28da p1 main \"CHANAKYA'S / MASTER MOVE\" (Hindi: चाणक्य की चाल), p2 alt \"THE KING / MAKER\" (Hindi: नंदों का अंत). JPGs covers/ep28_cover.jpg, covers/ep28_cover_alt.jpg. Art: AdobeStock 396072931 (golden chess king, free) at left 650 top 100 width 1622, seam gradient; CSS transform (mirror) is dropped by the Express importer and raw.githubusercontent images do not import.",
-  "29": "urn:aaid:sc:AP:cad473bc-b456-444d-bd98-3b0a0e6ec0af p1 main \"500 ELEPHANTS / FOR A FRONTIER\" (Hindi: 500 हाथी, एक संधि), p2 alt \"A GREEK IN / PATALIPUTRA\" (Hindi: मेगस्थनीज़ की इंडिका). JPGs covers/ep29_cover.jpg, covers/ep29_cover_alt.jpg. Art: AdobeStock 314116312 (Spartan/Greek bronze helmet on grunge background, free) at left 560 top -70 width 1400 with seam gradient, warm overlay rgba(90,42,4,0.30). A data-processed copy uploaded to CC (at.adobe.com link) did NOT import; the Stock S3 URL did."
+  "29": "urn:aaid:sc:AP:cad473bc-b456-444d-bd98-3b0a0e6ec0af p1 main \"500 ELEPHANTS / FOR A FRONTIER\" (Hindi: 500 हाथी, एक संधि), p2 alt \"A GREEK IN / PATALIPUTRA\" (Hindi: मेगस्थनीज़ की इंडिका). JPGs covers/ep29_cover.jpg, covers/ep29_cover_alt.jpg. Art: AdobeStock 314116312 (Spartan/Greek bronze helmet on grunge background, free) at left 560 top -70 width 1400 with seam gradient, warm overlay rgba(90,42,4,0.30). A data-processed copy uploaded to CC (at.adobe.com link) did NOT import; the Stock S3 URL did.",
+  "30": "urn:aaid:sc:AP:137ac185-a552-4a5a-a7d9-0db4ba864eea p1 main \"FORGOTTEN / EMPEROR\" (Hindi: भूला हुआ मौर्य सम्राट), p2 alt \"SLAYER OF / ENEMIES\" (Hindi: अमित्रघात बिन्दुसार). JPGs covers/ep30_cover.jpg, covers/ep30_cover_alt.jpg. Express link: https://new.express.adobe.com/id/urn:aaid:sc:AP:137ac185-a552-4a5a-a7d9-0db4ba864eea . HTML hosted via Adobe CC upload (asset_initialize/finalize -> at.adobe.com URL) because base64 HTML could not be passed inline."
  },
  "cover_art_source": "Adobe Stock (free, licensed) rendered via Adobe Express HTML import; Canva AI quota exhausted",
  "cover_tool": {
@@ -301,7 +310,8 @@
   "26": "Adobe (Stock + Express)",
   "27": "Adobe (Stock + Express)",
   "28": "Adobe (Stock + Express)",
-  "29": "Adobe (Stock + Express)"
+  "29": "Adobe (Stock + Express)",
+  "30": "Adobe (Express HTML import; art = CC0 Cleveland Museum of Art head, background darkened locally; Adobe Stock 764122188 licensed free but not used: European crown, wrong culture)"
  },
  "episode_lengths": {
   "13": "6:54",
@@ -320,7 +330,8 @@
   "26": "6:31",
   "27": "6:52",
   "28": "6:47",
-  "29": "6:34"
+  "29": "6:34",
+  "30": "6:39"
  },
  "cover_art_used": {
   "13": "Met 49.40.1 Indus seal impression (public domain)",
@@ -339,7 +350,8 @@
   "26": "AdobeStock 255547406 elephant and mahout silhouette at sunset (free licence)",
   "27": "AdobeStock 880850122 Ganga aarti lamp flame at night, Varanasi (free licence)",
   "28": "AdobeStock 396072931 golden chess king with fallen silver king, dark background (free licence)",
-  "29": "AdobeStock 314116312 Greek (Spartan) bronze helmet, grunge background (free licence)"
+  "29": "AdobeStock 314116312 Greek (Spartan) bronze helmet, grunge background (free licence)",
+  "30": "Cleveland Museum of Art 1986.72, Male head possibly a Yaksha, 300s BCE (CC0), on near-black background"
  },
  "specials": {
   "sp01": {
@@ -372,5 +384,11 @@
   "next_index": 0,
   "log": []
  },
- "vidiq_quota_note": "vidIQ free plan: 3 YouTube uploads per day, resets 08:00 UTC (13:30 IST). 25 Dec window (from 13:30 IST): 1 used by the Ep29 episode at 13:34 IST, 2 left until 26 Dec 13:30 IST."
+ "vidiq_quota_note": "vidIQ free plan: 3 YouTube uploads/day, resets 08:00 UTC (13:30 IST). 25 Dec window: Ep29 episode 13:34 IST and Ep30 episode 21:41 IST used; 1 left until 26 Dec 13:30 IST.",
+ "pd_images": {
+  "30": {
+   "episode": "9 image scenes (7 distinct images: Athenaeus page x3 incl. 2 highlighted, Kumrahar ASI 1912-13, Bulandi Bagh ASI 1926-27, Sarnath head (Commons), Yaksha head + punch-marked coin (Cleveland CC0)); 4 planned Commons images (satraps map, Masarh lion, Joppen map, Sanchi pillar 1913) fell back to animated scenes after Wikimedia 429s",
+   "short": "2 (Yaksha head CC0, Sarnath head PD) + 2 episode clips"
+  }
+ }
 }
