@@ -33,7 +33,9 @@
   "27": "aofsGkUWGdQ",
   "28": "uc397PJatqI"
  },
- "built_not_posted": [],
+ "built_not_posted": [
+  "29"
+ ],
  "shorts_posted": {
   "series": "4ihpePKfhUs",
   "ep1": "kK5Y0L2xWIg",
@@ -66,7 +68,8 @@
   "ep25": "MAFqRhlw_PA",
   "ep26": "bt5-sD1P3f0",
   "ep27": "KfH3KB1nquA",
-  "ep28": "nI2Up8sTTkk"
+  "ep28": "nI2Up8sTTkk",
+  "29": "ODKCMDIYlHg"
  },
  "shorts_pending": [
   "fact4_ep25_persepolis (shorts/Short_fact4_ep25_persepolis.mp4): Zapier throttled 23 Dec, not posted"
@@ -132,9 +135,9 @@
  },
  "replied_comments": [],
  "last_run": {
-  "slot": "21:30 IST 24 Dec 2026",
-  "result": "Ep28 posted (uc397PJatqI, 6:47) with question Short nI2Up8sTTkk; no build needed (built in the 09:30 run). Cover = Adobe export from 09:30 run. Comments: no new viewer comments, 0 replies.",
-  "upload_route": "vidIQ (Zapier throttled 4 times)"
+  "slot": "09:30 IST 25 Dec 2026",
+  "result": "Ep29 built (6:34), Short ODKCMDIYlHg posted; episode waiting (Zapier throttled, vidIQ limit) for 13:30 IST",
+  "upload_route": "vidIQ"
  },
  "in_progress": {},
  "upload_routes": {
@@ -160,7 +163,8 @@
   "25": "Zapier upload_video throttled for the Short (20:59 and 21:09 IST) and the episode (21:30 and 21:40 IST), so both published via vidIQ: Short post a3a98204 (21:10 IST), episode post 277e3cbd (21:41 IST). Thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link and playlists via Zapier API requests.",
   "26": "question Short via vidIQ 09:14 IST (Zapier 429 at 09:03 and 09:13); episode via vidIQ 13:33 IST, late (Zapier 429 at 09:30, 09:40, 09:50, throttled 13:32; vidIQ daily limit of 3 reached until 13:30 IST); thumbnail, localizations (hi, ta, te, bn, mr), quiz comment, Short link and playlists via Zapier API requests",
   "27": "episode and question Short via vidIQ (Zapier upload_video throttled 21:00, 21:11, 21:30, 21:40 IST); thumbnail, localizations (en/hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests",
-  "28": "question Short (21:09 IST) and episode (21:41 IST) via vidIQ saved drafts (Zapier upload_video throttled: Short 21:00 and 21:10, episode 21:30 and 21:40 IST); thumbnail (raw GitHub covers/ep28_cover.jpg, Adobe export), localizations (en/hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests"
+  "28": "question Short (21:09 IST) and episode (21:41 IST) via vidIQ saved drafts (Zapier upload_video throttled: Short 21:00 and 21:10, episode 21:30 and 21:40 IST); thumbnail (raw GitHub covers/ep28_cover.jpg, Adobe export), localizations (en/hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests",
+  "29": "question Short via vidIQ 09:12 IST (Zapier 429 at 09:00 and 09:10 IST; used the last vidIQ upload of the day). Episode: Zapier 429 at 09:30 and 09:40 IST; vidIQ daily limit reached, draft 3cca873f-0aa5-481a-9b62-194d12886fac (publicationId 5050a221-f73c-48c1-9d53-bf1e905fa072) kept for publishing after 13:30 IST."
  },
  "playlist_additions": {
   "7": [
@@ -272,7 +276,8 @@
   "25": "urn:aaid:sc:AP:0b1f80f7-37ca-4c6d-a169-596247a820b1 p1 main \"INDIA PAID / IN GOLD\" (Hindi: जब भारत ने फ़ारस को सोना दिया), p2 alt \"PERSIA RULED / INDIA?\" (Hindi: भारत में फ़ारस का राज?). JPGs committed as covers/ep25_cover.jpg and covers/ep25_cover_alt.jpg (download_design gave S3 links, no to.adobe.com short link this time). Art: AdobeStock 355736329 (Gate of All Nations, Persepolis, silhouetted at sunset, free), 1260px wide at left 240 top -120, warm overlay rgba(120,55,0,0.26).",
   "26": "urn:aaid:sc:AP:d851a872-38d3-4b13-8617-c3be69daacf7 p1 main \"PORUS VS / ALEXANDER\" (Hindi: पोरस बनाम सिकंदर), p2 alt \"TREAT ME / LIKE A KING\" (Hindi: झेलम का महायुद्ध). JPGs committed as covers/ep26_cover.jpg and covers/ep26_cover_alt.jpg (download_design gave S3 links). Art: AdobeStock 255547406 (mahout on elephant silhouetted at sunset, free), 1200px wide at left 330 top -110, warm overlay rgba(30,10,0,0.30).",
   "27": "urn:aaid:sc:AP:e38f98fb-8238-4c62-a473-69d7ec0489f6 p1 main \"VEDAS TO / MAGADHA\" (Hindi: वेदों से मगध तक), p2 alt \"16 STATES, / ONE WINNER\" (Hindi: 16 महाजनपद, एक विजेता). JPGs committed as covers/ep27_cover.jpg and covers/ep27_cover_alt.jpg (download_design gave S3 links; thumbnail set from the raw GitHub copy of the Adobe export). Art: AdobeStock 880850122, 1350px wide at left 300 top -110, warm overlay rgba(40,16,0,0.18).",
-  "28": "urn:aaid:sc:AP:b9de5cef-a630-4b0b-8c67-0538b5fc28da p1 main \"CHANAKYA'S / MASTER MOVE\" (Hindi: चाणक्य की चाल), p2 alt \"THE KING / MAKER\" (Hindi: नंदों का अंत). JPGs covers/ep28_cover.jpg, covers/ep28_cover_alt.jpg. Art: AdobeStock 396072931 (golden chess king, free) at left 650 top 100 width 1622, seam gradient; CSS transform (mirror) is dropped by the Express importer and raw.githubusercontent images do not import."
+  "28": "urn:aaid:sc:AP:b9de5cef-a630-4b0b-8c67-0538b5fc28da p1 main \"CHANAKYA'S / MASTER MOVE\" (Hindi: चाणक्य की चाल), p2 alt \"THE KING / MAKER\" (Hindi: नंदों का अंत). JPGs covers/ep28_cover.jpg, covers/ep28_cover_alt.jpg. Art: AdobeStock 396072931 (golden chess king, free) at left 650 top 100 width 1622, seam gradient; CSS transform (mirror) is dropped by the Express importer and raw.githubusercontent images do not import.",
+  "29": "urn:aaid:sc:AP:cad473bc-b456-444d-bd98-3b0a0e6ec0af p1 main \"500 ELEPHANTS / FOR A FRONTIER\" (Hindi: 500 हाथी, एक संधि), p2 alt \"A GREEK IN / PATALIPUTRA\" (Hindi: मेगस्थनीज़ की इंडिका). JPGs covers/ep29_cover.jpg, covers/ep29_cover_alt.jpg. Art: AdobeStock 314116312 (Spartan/Greek bronze helmet on grunge background, free) at left 560 top -70 width 1400 with seam gradient, warm overlay rgba(90,42,4,0.30). A data-processed copy uploaded to CC (at.adobe.com link) did NOT import; the Stock S3 URL did."
  },
  "cover_art_source": "Adobe Stock (free, licensed) rendered via Adobe Express HTML import; Canva AI quota exhausted",
  "cover_tool": {
@@ -291,7 +296,8 @@
   "25": "Adobe (Stock + Express)",
   "26": "Adobe (Stock + Express)",
   "27": "Adobe (Stock + Express)",
-  "28": "Adobe (Stock + Express)"
+  "28": "Adobe (Stock + Express)",
+  "29": "Adobe (Stock + Express)"
  },
  "episode_lengths": {
   "13": "6:54",
@@ -309,7 +315,8 @@
   "25": "6:52",
   "26": "6:31",
   "27": "6:52",
-  "28": "6:47"
+  "28": "6:47",
+  "29": "6:34"
  },
  "cover_art_used": {
   "13": "Met 49.40.1 Indus seal impression (public domain)",
@@ -327,7 +334,8 @@
   "25": "AdobeStock 355736329 Persepolis Gate of All Nations silhouette at sunset (free licence)",
   "26": "AdobeStock 255547406 elephant and mahout silhouette at sunset (free licence)",
   "27": "AdobeStock 880850122 Ganga aarti lamp flame at night, Varanasi (free licence)",
-  "28": "AdobeStock 396072931 golden chess king with fallen silver king, dark background (free licence)"
+  "28": "AdobeStock 396072931 golden chess king with fallen silver king, dark background (free licence)",
+  "29": "AdobeStock 314116312 Greek (Spartan) bronze helmet, grunge background (free licence)"
  },
  "specials": {
   "sp01": {
@@ -360,5 +368,5 @@
   "next_index": 0,
   "log": []
  },
- "vidiq_quota_note": "vidIQ free plan: 3 YouTube uploads per day, resets 08:00 UTC (13:30 IST); the 21:30 run of one day and the 09:30 run of the next share one window. 24 Dec 21:30 run used 2, so 1 left until 25 Dec 13:30 IST."
+ "vidiq_quota_note": "vidIQ free plan: 3 YouTube uploads per day, resets 08:00 UTC (13:30 IST). 25 Dec 09:30 run used the last one (Ep29 Short); Ep29 episode waits for the 13:30 IST reset."
 }
