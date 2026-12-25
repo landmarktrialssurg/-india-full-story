@@ -1,0 +1,44 @@
+{
+ "ep": 29,
+ "key": "ep29",
+ "video": "/home/claude/ep29/video.mp4",
+ "title": "Seleucus, Megasthenes and the Indica",
+ "title_hi": "सेल्यूकस, मेगस्थनीज़ और इंडिका",
+ "questions": [
+  {
+   "en": "What did a Greek general get for giving up land?",
+   "hi": "ज़मीन छोड़कर एक यूनानी सेनापति को क्या मिला?",
+   "vo": "What did one of Alexander's generals get, for giving up a huge piece of land?",
+   "cx": 240,
+   "t": 4.0
+  },
+  {
+   "en": "Which Greek lived at Chandragupta's court?",
+   "hi": "चंद्रगुप्त के दरबार में कौन-सा यूनानी रहा?",
+   "vo": "Which Greek came to live at the court of Chandragupta Maurya?",
+   "cx": 240,
+   "t": 214.5
+  },
+  {
+   "en": "Why is the most famous book on Mauryan India lost?",
+   "hi": "मौर्य भारत पर सबसे मशहूर किताब खो क्यों गई?",
+   "vo": "Why is the most famous eyewitness book on Mauryan India lost?",
+   "cx": 480,
+   "t": 186.0
+  },
+  {
+   "en": "Did ants really dig for gold in India?",
+   "hi": "क्या भारत में चींटियाँ सच में सोना खोदती थीं?",
+   "vo": "And did ants really dig for gold in India?",
+   "cx": 240,
+   "t": 280.5
+  }
+ ],
+ "cta": {
+  "en": "Answered in Episode 29",
+  "hi": "जवाब एपिसोड 29 में",
+  "vo": "Find out in Episode twenty-nine. Seleucus, Megasthenes and the Indica.",
+  "cx": 240,
+  "t": 113.0
+ }
+}
