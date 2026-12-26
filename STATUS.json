@@ -33,11 +33,10 @@
   "27": "aofsGkUWGdQ",
   "28": "uc397PJatqI",
   "29": "KjtpPBqod8g",
-  "30": "8ce7FvW4KM8"
+  "30": "8ce7FvW4KM8",
+  "31": "dCaT7yhMKAk"
  },
- "built_not_posted": {
-  "31": "Ep31 built (episodes/ep31/ep31.mp4, 6:23). Zapier upload_video 429 at 09:30 and 09:40 IST; vidIQ daily limit used (3/3). vidIQ draft aa8ef5f0-c481-4d6f-a54e-289ab90fd0dc (publication 4d0d6da0) ready to publish after 13:30 IST (08:00 UTC). Fact Short 5 (shorts/Short_fact5_ep31_elephant.mp4) waiting too."
- },
+ "built_not_posted": {},
  "shorts_posted": {
   "series": "4ihpePKfhUs",
   "ep1": "kK5Y0L2xWIg",
@@ -73,7 +72,8 @@
   "ep28": "nI2Up8sTTkk",
   "29": "ODKCMDIYlHg",
   "30": "QNfAqXDG6Ao",
-  "31": "UGDWqPl1MN8"
+  "31": "UGDWqPl1MN8",
+  "fact5_ep31_elephant": "hVRKTIRonx0"
  },
  "shorts_pending": [
   "fact4_ep25_persepolis (shorts/Short_fact4_ep25_persepolis.mp4): Zapier throttled 23 Dec, not posted"
@@ -120,7 +120,8 @@
   "27": "Ugy0YLxUZzuZeCJTqoh4AaABAg",
   "28": "UgwxBOHBlBLbSmZy-u94AaABAg",
   "29": "Ugwn5UoVGUEi4zqHS3x4AaABAg",
-  "30": "UgzN9YcaORq1Lne3aVJ4AaABAg"
+  "30": "UgzN9YcaORq1Lne3aVJ4AaABAg",
+  "31": "Ugzqu8oINGrma7R0pWh4AaABAg"
  },
  "playlists": {
   "all_in_order": "PLY_QE-2Q_8yg",
@@ -142,8 +143,8 @@
  "replied_comments": [],
  "last_run": {
   "slot": "09:30 IST 26 Dec 2026",
-  "result": "Ep31 built and committed; question Short UGDWqPl1MN8 public 09:11 IST; episode NOT yet posted (Zapier throttled, vidIQ limit) - waiting for 13:30 IST.",
-  "upload_route": "Short vidIQ"
+  "result": "Ep31 Kalinga War posted late (dCaT7yhMKAk, 13:34 IST, 6:23) with question Short UGDWqPl1MN8 (09:11 IST) and fact Short hVRKTIRonx0 (13:42 IST). Cover = Adobe Express. Comments: no new viewer comments, 0 replies.",
+  "upload_route": "Short vidIQ; episode vidIQ after reset; fact Short Zapier"
  },
  "in_progress": {},
  "upload_routes": {
@@ -172,7 +173,7 @@
   "28": "question Short (21:09 IST) and episode (21:41 IST) via vidIQ saved drafts (Zapier upload_video throttled: Short 21:00 and 21:10, episode 21:30 and 21:40 IST); thumbnail (raw GitHub covers/ep28_cover.jpg, Adobe export), localizations (en/hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests",
   "29": "question Short via vidIQ 09:12 IST (Zapier 429 at 09:00 and 09:10 IST; last vidIQ upload of the day). Episode: Zapier 429 at 09:30 and 09:40 IST, vidIQ daily limit, so published from vidIQ draft 3cca873f at 13:34 IST after the reset (late). Thumbnail (raw GitHub covers/ep29_cover.jpg, Adobe export), localizations (en/hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests.",
   "30": "question Short via Zapier 21:00 IST (QNfAqXDG6Ao). Episode: Zapier upload_video throttled at 21:30 and 21:40 IST, published via vidIQ (draft 296d9bd9) at 21:41 IST. Thumbnail (raw GitHub covers/ep30_cover.jpg), localizations (en/hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests.",
-  "31": "question Short via vidIQ 09:11 IST (Zapier 429 at 09:00 and 09:10 IST) — last vidIQ upload of the day. Episode: Zapier 429 at 09:30 and 09:40 IST; vidIQ limit reached; draft aa8ef5f0 waiting for 13:30 IST."
+  "31": "question Short via vidIQ 09:11 IST (Zapier 429 at 09:00 and 09:10 IST; last vidIQ upload of the day). Episode: Zapier 429 at 09:30 and 09:40 IST, vidIQ daily limit, so published from vidIQ draft aa8ef5f0 at 13:34 IST after the reset (late; first vidIQ attempt hit a YouTube rateLimitExceeded and vidIQ retried). Thumbnail (raw GitHub covers/ep31_cover.jpg, Adobe export), localizations (en/hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests. Fact Short 5 via Zapier upload_video 13:42 IST."
  },
  "playlist_additions": {
   "7": [
@@ -270,6 +271,10 @@
   "30": [
    "PLY_QE-2Q_8yg (all in order, position 29)",
    "PLQvZRoGBGAx0 (Mauryas to Guptas, position 2)"
+  ],
+  "31": [
+   "PLY_QE-2Q_8yg (all in order, pos 30)",
+   "PLQvZRoGBGAx0 (Mauryas to Guptas, pos 3)"
   ]
  },
  "thumbnail_template": "DAHdPY7mKxA",
@@ -392,7 +397,7 @@
   "next_index": 0,
   "log": []
  },
- "vidiq_quota_note": "vidIQ free plan: 3 YouTube uploads/day, resets 08:00 UTC (13:30 IST). 26 Dec: used up by the Ep31 question Short at 09:11 IST; Ep31 episode draft aa8ef5f0 waits for the reset.",
+ "vidiq_quota_note": "vidIQ free plan: 3 YouTube uploads/day, resets 08:00 UTC (13:30 IST). 26 Dec window (from 13:30 IST): Ep31 episode used 1; 2 left until 27 Dec 13:30 IST.",
  "pd_images": {
   "30": {
    "episode": "9 image scenes (7 distinct images: Athenaeus page x3 incl. 2 highlighted, Kumrahar ASI 1912-13, Bulandi Bagh ASI 1926-27, Sarnath head (Commons), Yaksha head + punch-marked coin (Cleveland CC0)); 4 planned Commons images (satraps map, Masarh lion, Joppen map, Sanchi pillar 1913) fell back to animated scenes after Wikimedia 429s",
