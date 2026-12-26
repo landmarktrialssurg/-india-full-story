@@ -34,7 +34,8 @@
   "28": "uc397PJatqI",
   "29": "KjtpPBqod8g",
   "30": "8ce7FvW4KM8",
-  "31": "dCaT7yhMKAk"
+  "31": "dCaT7yhMKAk",
+  "32": "bNjEZcRWwDk"
  },
  "built_not_posted": {},
  "shorts_posted": {
@@ -73,7 +74,8 @@
   "29": "ODKCMDIYlHg",
   "30": "QNfAqXDG6Ao",
   "31": "UGDWqPl1MN8",
-  "fact5_ep31_elephant": "hVRKTIRonx0"
+  "fact5_ep31_elephant": "hVRKTIRonx0",
+  "32": "YHmPqv_7XEU"
  },
  "shorts_pending": [
   "fact4_ep25_persepolis (shorts/Short_fact4_ep25_persepolis.mp4): Zapier throttled 23 Dec, not posted"
@@ -121,7 +123,8 @@
   "28": "UgwxBOHBlBLbSmZy-u94AaABAg",
   "29": "Ugwn5UoVGUEi4zqHS3x4AaABAg",
   "30": "UgzN9YcaORq1Lne3aVJ4AaABAg",
-  "31": "Ugzqu8oINGrma7R0pWh4AaABAg"
+  "31": "Ugzqu8oINGrma7R0pWh4AaABAg",
+  "32": "UgxsFVIK8G-LwUG-sI54AaABAg"
  },
  "playlists": {
   "all_in_order": "PLY_QE-2Q_8yg",
@@ -142,9 +145,9 @@
  },
  "replied_comments": [],
  "last_run": {
-  "slot": "09:30 IST 26 Dec 2026",
-  "result": "Ep31 Kalinga War posted late (dCaT7yhMKAk, 13:34 IST, 6:23) with question Short UGDWqPl1MN8 (09:11 IST) and fact Short hVRKTIRonx0 (13:42 IST). Cover = Adobe Express. Comments: no new viewer comments, 0 replies.",
-  "upload_route": "Short vidIQ; episode vidIQ after reset; fact Short Zapier"
+  "slot": "21:30 IST 26 Dec 2026",
+  "result": "Ep32 Ashoka's Dhamma posted (bNjEZcRWwDk, 21:41 IST, 6:59) with question Short YHmPqv_7XEU (21:09 IST). Cover = Adobe Express (PD Lion Capital art). Comments: no new viewer comments, 0 replies.",
+  "upload_route": "Short vidIQ; episode vidIQ (Zapier throttled)"
  },
  "in_progress": {},
  "upload_routes": {
@@ -173,7 +176,8 @@
   "28": "question Short (21:09 IST) and episode (21:41 IST) via vidIQ saved drafts (Zapier upload_video throttled: Short 21:00 and 21:10, episode 21:30 and 21:40 IST); thumbnail (raw GitHub covers/ep28_cover.jpg, Adobe export), localizations (en/hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests",
   "29": "question Short via vidIQ 09:12 IST (Zapier 429 at 09:00 and 09:10 IST; last vidIQ upload of the day). Episode: Zapier 429 at 09:30 and 09:40 IST, vidIQ daily limit, so published from vidIQ draft 3cca873f at 13:34 IST after the reset (late). Thumbnail (raw GitHub covers/ep29_cover.jpg, Adobe export), localizations (en/hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests.",
   "30": "question Short via Zapier 21:00 IST (QNfAqXDG6Ao). Episode: Zapier upload_video throttled at 21:30 and 21:40 IST, published via vidIQ (draft 296d9bd9) at 21:41 IST. Thumbnail (raw GitHub covers/ep30_cover.jpg), localizations (en/hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests.",
-  "31": "question Short via vidIQ 09:11 IST (Zapier 429 at 09:00 and 09:10 IST; last vidIQ upload of the day). Episode: Zapier 429 at 09:30 and 09:40 IST, vidIQ daily limit, so published from vidIQ draft aa8ef5f0 at 13:34 IST after the reset (late; first vidIQ attempt hit a YouTube rateLimitExceeded and vidIQ retried). Thumbnail (raw GitHub covers/ep31_cover.jpg, Adobe export), localizations (en/hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests. Fact Short 5 via Zapier upload_video 13:42 IST."
+  "31": "question Short via vidIQ 09:11 IST (Zapier 429 at 09:00 and 09:10 IST; last vidIQ upload of the day). Episode: Zapier 429 at 09:30 and 09:40 IST, vidIQ daily limit, so published from vidIQ draft aa8ef5f0 at 13:34 IST after the reset (late; first vidIQ attempt hit a YouTube rateLimitExceeded and vidIQ retried). Thumbnail (raw GitHub covers/ep31_cover.jpg, Adobe export), localizations (en/hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests. Fact Short 5 via Zapier upload_video 13:42 IST.",
+  "32": "question Short via vidIQ 21:09 IST (Zapier throttled 20:56, then a 500 'outcome unknown' at 21:06; channel checked, no duplicate) — post cefb7526. Episode: Zapier throttled at 21:30 and 21:40 IST, published via vidIQ (post 708817fb) at 21:41 IST; last vidIQ upload until 27 Dec 13:30 IST. Thumbnail (raw GitHub covers/ep32_cover.jpg, Adobe export), snippet + localizations (hi/ta/te/bn/mr; en = default snippet), quiz comment, Short link and playlists via Zapier API requests."
  },
  "playlist_additions": {
   "7": [
@@ -275,6 +279,10 @@
   "31": [
    "PLY_QE-2Q_8yg (all in order, pos 30)",
    "PLQvZRoGBGAx0 (Mauryas to Guptas, pos 3)"
+  ],
+  "32": [
+   "PLY_QE-2Q_8yg (all in order, pos 31)",
+   "PLQvZRoGBGAx0 (Mauryas to Guptas, pos 4)"
   ]
  },
  "thumbnail_template": "DAHdPY7mKxA",
@@ -300,7 +308,8 @@
   "28": "urn:aaid:sc:AP:b9de5cef-a630-4b0b-8c67-0538b5fc28da p1 main \"CHANAKYA'S / MASTER MOVE\" (Hindi: चाणक्य की चाल), p2 alt \"THE KING / MAKER\" (Hindi: नंदों का अंत). JPGs covers/ep28_cover.jpg, covers/ep28_cover_alt.jpg. Art: AdobeStock 396072931 (golden chess king, free) at left 650 top 100 width 1622, seam gradient; CSS transform (mirror) is dropped by the Express importer and raw.githubusercontent images do not import.",
   "29": "urn:aaid:sc:AP:cad473bc-b456-444d-bd98-3b0a0e6ec0af p1 main \"500 ELEPHANTS / FOR A FRONTIER\" (Hindi: 500 हाथी, एक संधि), p2 alt \"A GREEK IN / PATALIPUTRA\" (Hindi: मेगस्थनीज़ की इंडिका). JPGs covers/ep29_cover.jpg, covers/ep29_cover_alt.jpg. Art: AdobeStock 314116312 (Spartan/Greek bronze helmet on grunge background, free) at left 560 top -70 width 1400 with seam gradient, warm overlay rgba(90,42,4,0.30). A data-processed copy uploaded to CC (at.adobe.com link) did NOT import; the Stock S3 URL did.",
   "30": "urn:aaid:sc:AP:137ac185-a552-4a5a-a7d9-0db4ba864eea p1 main \"FORGOTTEN / EMPEROR\" (Hindi: भूला हुआ मौर्य सम्राट), p2 alt \"SLAYER OF / ENEMIES\" (Hindi: अमित्रघात बिन्दुसार). JPGs covers/ep30_cover.jpg, covers/ep30_cover_alt.jpg. Express link: https://new.express.adobe.com/id/urn:aaid:sc:AP:137ac185-a552-4a5a-a7d9-0db4ba864eea . HTML hosted via Adobe CC upload (asset_initialize/finalize -> at.adobe.com URL) because base64 HTML could not be passed inline.",
-  "31": "urn:aaid:sc:AP:8db48177-1f9c-4346-a026-140a70a05cd8 p1 main \"THE WAR HE / REGRETTED\" (Hindi: कलिंग का पछतावा), p2 alt \"100,000 / DEAD\" (Hindi: एक लाख मौतें, एक पछतावा). JPGs covers/ep31_cover.jpg, covers/ep31_cover_alt.jpg. Express link: https://new.express.adobe.com/id/urn:aaid:sc:AP:8db48177-1f9c-4346-a026-140a70a05cd8 . Art: AdobeStock 1899888938 (Ashokan pillar replica at Dhauli, free), sky darkened and amber-graded locally, embedded as base64; HTML hosted via Adobe CC upload."
+  "31": "urn:aaid:sc:AP:8db48177-1f9c-4346-a026-140a70a05cd8 p1 main \"THE WAR HE / REGRETTED\" (Hindi: कलिंग का पछतावा), p2 alt \"100,000 / DEAD\" (Hindi: एक लाख मौतें, एक पछतावा). JPGs covers/ep31_cover.jpg, covers/ep31_cover_alt.jpg. Express link: https://new.express.adobe.com/id/urn:aaid:sc:AP:8db48177-1f9c-4346-a026-140a70a05cd8 . Art: AdobeStock 1899888938 (Ashokan pillar replica at Dhauli, free), sky darkened and amber-graded locally, embedded as base64; HTML hosted via Adobe CC upload.",
+  "32": "urn:aaid:sc:AP:059ec46a-56c6-4c1c-be99-4a24acb95fc5 p1 main \"WHAT WAS / DHAMMA?\" (Hindi: अशोक का धम्म क्या था?), p2 alt \"HIS RULES / IN STONE\" (Hindi: पत्थर पर लिखे शिलालेख). JPGs covers/ep32_cover.jpg, covers/ep32_cover_alt.jpg. Express link: https://new.express.adobe.com/id/urn:aaid:sc:AP:059ec46a-56c6-4c1c-be99-4a24acb95fc5 . Art: public-domain Sarnath Lion Capital photo (Sarnath Museum catalogue, Wikimedia Commons), masked and amber-graded locally (covers/art_ep32_lioncap_graded.jpg); no Adobe Stock photo licensed (free Stock results were a lion-pillar replica too close to Ep31's cover, or wrong period). HTML hosted via Adobe CC upload."
  },
  "cover_art_source": "Adobe Stock (free, licensed) rendered via Adobe Express HTML import; Canva AI quota exhausted",
  "cover_tool": {
@@ -322,7 +331,8 @@
   "28": "Adobe (Stock + Express)",
   "29": "Adobe (Stock + Express)",
   "30": "Adobe (Express HTML import; art = CC0 Cleveland Museum of Art head, background darkened locally; Adobe Stock 764122188 licensed free but not used: European crown, wrong culture)",
-  "31": "Adobe (Stock + Express)"
+  "31": "Adobe (Stock + Express)",
+  "32": "Adobe (Express HTML import; art = public-domain Lion Capital photo graded locally)"
  },
  "episode_lengths": {
   "13": "6:54",
@@ -343,7 +353,8 @@
   "28": "6:47",
   "29": "6:34",
   "30": "6:39",
-  "31": "6:23"
+  "31": "6:23",
+  "32": "6:59"
  },
  "cover_art_used": {
   "13": "Met 49.40.1 Indus seal impression (public domain)",
@@ -364,7 +375,8 @@
   "28": "AdobeStock 396072931 golden chess king with fallen silver king, dark background (free licence)",
   "29": "AdobeStock 314116312 Greek (Spartan) bronze helmet, grunge background (free licence)",
   "30": "Cleveland Museum of Art 1986.72, Male head possibly a Yaksha, 300s BCE (CC0), on near-black background",
-  "31": "AdobeStock 1899888938 Ashokan pillar with lion capital at Dhauli, Odisha (free licence), graded to near-black amber"
+  "31": "AdobeStock 1899888938 Ashokan pillar with lion capital at Dhauli, Odisha (free licence), graded to near-black amber",
+  "32": "Sarnath Lion Capital, Catalogue of the Museum of Archaeology at Sarnath (public domain, Wikimedia Commons), amber-graded on near-black"
  },
  "specials": {
   "sp01": {
@@ -397,7 +409,7 @@
   "next_index": 0,
   "log": []
  },
- "vidiq_quota_note": "vidIQ free plan: 3 YouTube uploads/day, resets 08:00 UTC (13:30 IST). 26 Dec window (from 13:30 IST): Ep31 episode used 1; 2 left until 27 Dec 13:30 IST.",
+ "vidiq_quota_note": "vidIQ free plan: 3 YouTube uploads/day, resets 08:00 UTC (13:30 IST). 26 Dec window: Ep31 episode, Ep32 Short and Ep32 episode used all 3; next vidIQ upload after 27 Dec 13:30 IST.",
  "pd_images": {
   "30": {
    "episode": "9 image scenes (7 distinct images: Athenaeus page x3 incl. 2 highlighted, Kumrahar ASI 1912-13, Bulandi Bagh ASI 1926-27, Sarnath head (Commons), Yaksha head + punch-marked coin (Cleveland CC0)); 4 planned Commons images (satraps map, Masarh lion, Joppen map, Sanchi pillar 1913) fell back to animated scenes after Wikimedia 429s",
@@ -407,6 +419,10 @@
    "episode": "10 image scenes (9 distinct PD images, all Wikimedia Commons: Dhauli rock+elephant photo x2, Kumrahar ASI 1912-13, Girnar and Kalsi plates, Kandahar inscription, Jaugada rock photo, Dhauli Kalinga Edict plate (Cunningham 1877), Prinsep Brahmi table 1838, Sanchi drawing); empire map fell back to animated map",
    "short": "2 PD images (Dhauli Kalinga Edict plate, Jaugada rock) + 1 episode map clip",
    "fact_short": "Dhauli rock and elephant photo (2 beats)"
+  },
+  "32": {
+   "episode": "13 image scenes (12 distinct PD images, all Wikimedia Commons: Delhi-Topra Dhamma lipi x2 incl. highlight, Shahbazgarhi Kharosthi, Kandahar, Girnar 'Amtiyako' (highlight), Kalsi Greek kings, Lumbini 1896, Rummindei, Prinsep table, Devanampiya Piyadasi, Cunningham Sanchi lion pillar, Sarnath 1907, Lion Capital); Dhamek 1814 watercolour not downloaded (Wikimedia 429)",
+   "short": "4 PD images (Devanampiya Piyadasi, Kalsi Greek kings, Lumbini 1896, Delhi-Topra) via episode clips"
   }
  }
 }
