@@ -47,7 +47,7 @@ L = [
  st('AFTER ASHOKA','अशोक के बाद',[["Dasharatha","दशरथ","EAST"],["Samprati","संप्रति","WEST"],["Split","विभाजन","TWO HALVES"]])),
 ("Distant provinces began to break away: Kashmir, Kalinga, Vidarbha and the northwest.",
  "दूर के प्रांत अलग होने लगे: कश्मीर, कलिंग, विदर्भ और उत्तर-पश्चिम।",
- mp('79.0,25.0',1.2,['kashmir','dhauli','vidarbha','taxila','pataliputra'],'PROVINCES BREAK AWAY','प्रांत अलग हुए')),
+ mp('79.0,25.0',1.2,['kashmir','dhauli','vidarbha','pataliputra'],'PROVINCES BREAK AWAY','प्रांत अलग हुए')),
 ("Why did the empire fall? Historians give several reasons, and still weigh them differently.",
  "साम्राज्य क्यों गिरा? इतिहासकार कई कारण बताते हैं, और आज भी उन्हें अलग-अलग महत्व देते हैं।",
  big('Six reasons,','many debates','छह कारण, कई बहसें')),
@@ -172,7 +172,7 @@ L = [
  "अगली बार: हिंद-यूनानी और उनका सबसे प्रसिद्ध राजा, मिनांडर। सब्सक्राइब करें, ताकि आप इसे मिस न करें।",
  "{map:.1, cam:OV, ov:{t:'end'}}"),
 ]
-DROPL=set()
+DROPL={15,21}
 L=[x for i,x in enumerate(L) if i not in DROPL]
 json.dump([x[0] for x in L], open(D+'script.json','w'), ensure_ascii=False, indent=0)
 json.dump([x[1] for x in L], open(D+'script_hi.json','w'), ensure_ascii=False, indent=0)
