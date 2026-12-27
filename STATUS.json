@@ -37,7 +37,19 @@
   "31": "dCaT7yhMKAk",
   "32": "bNjEZcRWwDk"
  },
- "built_not_posted": {},
+ "built_not_posted": {
+  "33": {
+   "episode": "episodes/ep33/ep33.mp4",
+   "short": "shorts/Short_ep33_questions.mp4",
+   "length": "6:53",
+   "vidiq_drafts": {
+    "short_post": "7eafda80-4da9-487d-b457-1388cd9e7b5f",
+    "episode_post": "57e56de4-f979-4901-a7e3-d507cdb91af3 (description still has the SHORT_URL placeholder: update with the Short link before publishing)"
+   },
+   "reason": "Zapier upload_video 429 Too Many Requests at 09:00, 09:11 and 09:30 IST 27 Dec; vidIQ daily limit (3/day) used until 13:30 IST 27 Dec",
+   "post_order": "Short first, then episode; then thumbnail covers/ep33_cover.jpg, localizations localize/ep33.json, quiz comment, playlists all_in_order + mauryas_guptas"
+  }
+ },
  "shorts_posted": {
   "series": "4ihpePKfhUs",
   "ep1": "kK5Y0L2xWIg",
@@ -145,9 +157,9 @@
  },
  "replied_comments": [],
  "last_run": {
-  "slot": "21:30 IST 26 Dec 2026",
-  "result": "Ep32 Ashoka's Dhamma posted (bNjEZcRWwDk, 21:41 IST, 6:59) with question Short YHmPqv_7XEU (21:09 IST). Cover = Adobe Express (PD Lion Capital art). Comments: no new viewer comments, 0 replies.",
-  "upload_route": "Short vidIQ; episode vidIQ (Zapier throttled)"
+  "slot": "09:30 IST 27 Dec 2026",
+  "result": "Ep33 Fall of the Mauryas and the Shungas built (6:53, 11 PD image scenes), question Short built, Adobe covers made. NOT POSTED: Zapier upload 429 (09:00, 09:11, 09:30 IST), vidIQ daily limit used until 13:30 IST. Drafts saved in vidIQ. Comments: no new viewer comments, 0 replies.",
+  "upload_route": "none (both throttled)"
  },
  "in_progress": {},
  "upload_routes": {
@@ -309,7 +321,8 @@
   "29": "urn:aaid:sc:AP:cad473bc-b456-444d-bd98-3b0a0e6ec0af p1 main \"500 ELEPHANTS / FOR A FRONTIER\" (Hindi: 500 हाथी, एक संधि), p2 alt \"A GREEK IN / PATALIPUTRA\" (Hindi: मेगस्थनीज़ की इंडिका). JPGs covers/ep29_cover.jpg, covers/ep29_cover_alt.jpg. Art: AdobeStock 314116312 (Spartan/Greek bronze helmet on grunge background, free) at left 560 top -70 width 1400 with seam gradient, warm overlay rgba(90,42,4,0.30). A data-processed copy uploaded to CC (at.adobe.com link) did NOT import; the Stock S3 URL did.",
   "30": "urn:aaid:sc:AP:137ac185-a552-4a5a-a7d9-0db4ba864eea p1 main \"FORGOTTEN / EMPEROR\" (Hindi: भूला हुआ मौर्य सम्राट), p2 alt \"SLAYER OF / ENEMIES\" (Hindi: अमित्रघात बिन्दुसार). JPGs covers/ep30_cover.jpg, covers/ep30_cover_alt.jpg. Express link: https://new.express.adobe.com/id/urn:aaid:sc:AP:137ac185-a552-4a5a-a7d9-0db4ba864eea . HTML hosted via Adobe CC upload (asset_initialize/finalize -> at.adobe.com URL) because base64 HTML could not be passed inline.",
   "31": "urn:aaid:sc:AP:8db48177-1f9c-4346-a026-140a70a05cd8 p1 main \"THE WAR HE / REGRETTED\" (Hindi: कलिंग का पछतावा), p2 alt \"100,000 / DEAD\" (Hindi: एक लाख मौतें, एक पछतावा). JPGs covers/ep31_cover.jpg, covers/ep31_cover_alt.jpg. Express link: https://new.express.adobe.com/id/urn:aaid:sc:AP:8db48177-1f9c-4346-a026-140a70a05cd8 . Art: AdobeStock 1899888938 (Ashokan pillar replica at Dhauli, free), sky darkened and amber-graded locally, embedded as base64; HTML hosted via Adobe CC upload.",
-  "32": "urn:aaid:sc:AP:059ec46a-56c6-4c1c-be99-4a24acb95fc5 p1 main \"WHAT WAS / DHAMMA?\" (Hindi: अशोक का धम्म क्या था?), p2 alt \"HIS RULES / IN STONE\" (Hindi: पत्थर पर लिखे शिलालेख). JPGs covers/ep32_cover.jpg, covers/ep32_cover_alt.jpg. Express link: https://new.express.adobe.com/id/urn:aaid:sc:AP:059ec46a-56c6-4c1c-be99-4a24acb95fc5 . Art: public-domain Sarnath Lion Capital photo (Sarnath Museum catalogue, Wikimedia Commons), masked and amber-graded locally (covers/art_ep32_lioncap_graded.jpg); no Adobe Stock photo licensed (free Stock results were a lion-pillar replica too close to Ep31's cover, or wrong period). HTML hosted via Adobe CC upload."
+  "32": "urn:aaid:sc:AP:059ec46a-56c6-4c1c-be99-4a24acb95fc5 p1 main \"WHAT WAS / DHAMMA?\" (Hindi: अशोक का धम्म क्या था?), p2 alt \"HIS RULES / IN STONE\" (Hindi: पत्थर पर लिखे शिलालेख). JPGs covers/ep32_cover.jpg, covers/ep32_cover_alt.jpg. Express link: https://new.express.adobe.com/id/urn:aaid:sc:AP:059ec46a-56c6-4c1c-be99-4a24acb95fc5 . Art: public-domain Sarnath Lion Capital photo (Sarnath Museum catalogue, Wikimedia Commons), masked and amber-graded locally (covers/art_ep32_lioncap_graded.jpg); no Adobe Stock photo licensed (free Stock results were a lion-pillar replica too close to Ep31's cover, or wrong period). HTML hosted via Adobe CC upload.",
+  "33": "urn:aaid:sc:AP:da23fa51-ce1c-4420-ad26-99940097b914 p1 main \"WHO ENDED / THE MAURYAS?\" (Hindi: मौर्य साम्राज्य का अंत), p2 alt \"MURDER AT / THE PARADE\" (Hindi: परेड में राजा की हत्या). JPGs covers/ep33_cover.jpg, covers/ep33_cover_alt.jpg. Express link: https://new.express.adobe.com/id/urn:aaid:sc:AP:da23fa51-ce1c-4420-ad26-99940097b914 . Art: AdobeStock 364035296 (Great Sanchi Stupa, free licence), sky darkened and amber-graded locally (covers/art_ep33_sanchi_graded.jpg), embedded as base64; HTML hosted via Adobe CC upload."
  },
  "cover_art_source": "Adobe Stock (free, licensed) rendered via Adobe Express HTML import; Canva AI quota exhausted",
  "cover_tool": {
@@ -354,7 +367,8 @@
   "29": "6:34",
   "30": "6:39",
   "31": "6:23",
-  "32": "6:59"
+  "32": "6:59",
+  "33": "6:53"
  },
  "cover_art_used": {
   "13": "Met 49.40.1 Indus seal impression (public domain)",
@@ -376,7 +390,8 @@
   "29": "AdobeStock 314116312 Greek (Spartan) bronze helmet, grunge background (free licence)",
   "30": "Cleveland Museum of Art 1986.72, Male head possibly a Yaksha, 300s BCE (CC0), on near-black background",
   "31": "AdobeStock 1899888938 Ashokan pillar with lion capital at Dhauli, Odisha (free licence), graded to near-black amber",
-  "32": "Sarnath Lion Capital, Catalogue of the Museum of Archaeology at Sarnath (public domain, Wikimedia Commons), amber-graded on near-black"
+  "32": "Sarnath Lion Capital, Catalogue of the Museum of Archaeology at Sarnath (public domain, Wikimedia Commons), amber-graded on near-black",
+  "33": "AdobeStock 364035296 The Great Sanchi Stupa with its gateway (free licence), sky darkened, amber-graded"
  },
  "specials": {
   "sp01": {
@@ -423,6 +438,11 @@
   "32": {
    "episode": "13 image scenes (12 distinct PD images, all Wikimedia Commons: Delhi-Topra Dhamma lipi x2 incl. highlight, Shahbazgarhi Kharosthi, Kandahar, Girnar 'Amtiyako' (highlight), Kalsi Greek kings, Lumbini 1896, Rummindei, Prinsep table, Devanampiya Piyadasi, Cunningham Sanchi lion pillar, Sarnath 1907, Lion Capital); Dhamek 1814 watercolour not downloaded (Wikimedia 429)",
    "short": "4 PD images (Devanampiya Piyadasi, Kalsi Greek kings, Lumbini 1896, Delhi-Topra) via episode clips"
+  },
+  "33": {
+   "episode": 11,
+   "short": 3,
+   "sources": "Wikimedia Commons (incl. Freer Gallery CC0 photo)"
   }
  }
 }
