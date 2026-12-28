@@ -53,7 +53,7 @@ L = [
  st('EUTHYDEMUS','यूथिडेमस',[["c. 230 BCE","230 ई.पू.","TAKES THE THRONE"],["3-year siege","3 साल की घेराबंदी","BACTRA"],["Recognised","मान्यता","BY ANTIOCHUS III"]])),
 ("His son Demetrius the First is generally seen as the king who began the Greek push into India, crossing the Hindu Kush around 180 BCE.",
  "उसके पुत्र डेमेट्रियस प्रथम को आम तौर पर वह राजा माना जाता है जिसने भारत की ओर यूनानी बढ़त शुरू की, लगभग 180 ईसा पूर्व हिंदूकुश पार करके।",
- im('demobol','Demetrius I: the elephant-scalp king','डेमेट्रियस प्रथम: हाथी-मुकुट वाला राजा')),
+ im('demobol','Demetrius I crosses the Hindu Kush','डेमेट्रियस प्रथम हिंदूकुश के पार')),
 ("His coins show him wearing the scalp of an elephant, a symbol of victory in India.",
  "उसके सिक्कों में वह हाथी की खाल का मुकुट पहने दिखता है, जो भारत में जीत का प्रतीक था।",
  mp('69.5,34.0',2.4,['bactra','kabul','taxila'],'ACROSS THE HINDU KUSH','हिंदूकुश के पार')),
@@ -187,7 +187,7 @@ L = [
  "अगली बार: शक और कुषाण, और महान राजा कनिष्क। सब्सक्राइब करें, ताकि आप इसे मिस न करें।",
  "{map:.1, cam:OV, ov:{t:'end'}}"),
 ]
-DROPL=set()
+DROPL={9,11,16,32,35,36,40,41}
 L=[x for i,x in enumerate(L) if i not in DROPL]
 json.dump([x[0] for x in L], open(D+'script.json','w'), ensure_ascii=False, indent=0)
 json.dump([x[1] for x in L], open(D+'script_hi.json','w'), ensure_ascii=False, indent=0)
