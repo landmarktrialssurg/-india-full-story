@@ -37,7 +37,8 @@
   "31": "dCaT7yhMKAk",
   "32": "bNjEZcRWwDk",
   "33": "BplV3DJiR7g",
-  "34": "FTaCiIBZMGM"
+  "34": "FTaCiIBZMGM",
+  "35": "AQ33TlEw3-c"
  },
  "built_not_posted": {},
  "shorts_posted": {
@@ -79,7 +80,8 @@
   "fact5_ep31_elephant": "hVRKTIRonx0",
   "32": "YHmPqv_7XEU",
   "33": "Elh7_UfLcQs",
-  "34": "MAT08GKQ99g"
+  "34": "MAT08GKQ99g",
+  "35": "5sLZC4VFIaQ"
  },
  "shorts_pending": [
   "fact4_ep25_persepolis (shorts/Short_fact4_ep25_persepolis.mp4): Zapier throttled 23 Dec, not posted"
@@ -130,7 +132,8 @@
   "31": "Ugzqu8oINGrma7R0pWh4AaABAg",
   "32": "UgxsFVIK8G-LwUG-sI54AaABAg",
   "33": "Ugz-ktqEnHNhmbq5SBh4AaABAg",
-  "34": "UgxYTnfJa5tAjP820bx4AaABAg"
+  "34": "UgxYTnfJa5tAjP820bx4AaABAg",
+  "35": "UgymGr1geXxzamCAbuJ4AaABAg"
  },
  "playlists": {
   "all_in_order": "PLY_QE-2Q_8yg",
@@ -151,8 +154,8 @@
  },
  "replied_comments": [],
  "last_run": {
-  "slot": "09:30 IST 28 Dec 2026",
-  "result": "Ep34 posted late: episode FTaCiIBZMGM (6:48) at ~13:40 IST and question Short MAT08GKQ99g at 09:11 IST, both via vidIQ (Zapier throttled 4x). Thumbnail, localizations, quiz comment, Short link, playlists done via Zapier API. Comments: no new viewer comments, 0 replies.",
+  "slot": "21:30 IST 28 Dec 2026",
+  "result": "Ep35 posted: episode AQ33TlEw3-c (6:50) live ~21:36 IST and question Short 5sLZC4VFIaQ at 21:07 IST, both via vidIQ (Zapier throttled 3x). Thumbnail, localizations, quiz comment, Short link, playlists via Zapier API. Comments: no new viewer comments, 0 replies.",
   "upload_route": "vidIQ (uploads); Zapier API (metadata)"
  },
  "in_progress": {},
@@ -185,7 +188,8 @@
   "31": "question Short via vidIQ 09:11 IST (Zapier 429 at 09:00 and 09:10 IST; last vidIQ upload of the day). Episode: Zapier 429 at 09:30 and 09:40 IST, vidIQ daily limit, so published from vidIQ draft aa8ef5f0 at 13:34 IST after the reset (late; first vidIQ attempt hit a YouTube rateLimitExceeded and vidIQ retried). Thumbnail (raw GitHub covers/ep31_cover.jpg, Adobe export), localizations (en/hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests. Fact Short 5 via Zapier upload_video 13:42 IST.",
   "32": "question Short via vidIQ 21:09 IST (Zapier throttled 20:56, then a 500 'outcome unknown' at 21:06; channel checked, no duplicate) — post cefb7526. Episode: Zapier throttled at 21:30 and 21:40 IST, published via vidIQ (post 708817fb) at 21:41 IST; last vidIQ upload until 27 Dec 13:30 IST. Thumbnail (raw GitHub covers/ep32_cover.jpg, Adobe export), snippet + localizations (hi/ta/te/bn/mr; en = default snippet), quiz comment, Short link and playlists via Zapier API requests.",
   "33": "Short via vidIQ (post 7eafda80, 21:08 IST) and episode via vidIQ (post 57e56de4, live 21:37 IST): Zapier upload_video throttled at 20:57, 21:07 (Short) and 21:30 IST (episode); after the morning's three Zapier 429s, switched to vidIQ without the second 10-min wait to keep the slot. Thumbnail (raw GitHub covers/ep33_cover.jpg, Adobe export), snippet + localizations (hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests.",
-  "34": "question Short via vidIQ 09:11 IST (post 00deeb20; Zapier 429 at 09:00 and 09:10 IST). Episode: Zapier 429 at 09:30 and 09:40 IST; vidIQ daily limit, so published from vidIQ draft ed960f15 after the reset, live ~13:40 IST (vidIQ retried after a YouTube rateLimitExceeded). Thumbnail (raw GitHub covers/ep34_cover.jpg, Adobe export), snippet + localizations (hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests."
+  "34": "question Short via vidIQ 09:11 IST (post 00deeb20; Zapier 429 at 09:00 and 09:10 IST). Episode: Zapier 429 at 09:30 and 09:40 IST; vidIQ daily limit, so published from vidIQ draft ed960f15 after the reset, live ~13:40 IST (vidIQ retried after a YouTube rateLimitExceeded). Thumbnail (raw GitHub covers/ep34_cover.jpg, Adobe export), snippet + localizations (hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests.",
+  "35": "question Short via vidIQ 21:07 IST (post eb35f266; Zapier 429 at 20:56 and throttled 21:06). Episode: Zapier throttled at 21:30 IST; to keep the slot switched to vidIQ without the second 10-min wait (as Ep33), post 191a10c8, live 21:36 IST. vidIQ daily uploads now 3/3 used until 29 Dec 13:30 IST. Thumbnail (raw GitHub covers/ep35_cover.jpg, Adobe export), snippet + localizations (hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests."
  },
  "playlist_additions": {
   "7": [
@@ -299,6 +303,10 @@
   "34": [
    "PLY_QE-2Q_8yg (all in order, pos 33)",
    "PLQvZRoGBGAx0 (Mauryas to Guptas, pos 6)"
+  ],
+  "35": [
+   "PLY_QE-2Q_8yg (all in order)",
+   "PLQvZRoGBGAx0 (Mauryas to Guptas)"
   ]
  },
  "thumbnail_template": "DAHdPY7mKxA",
@@ -327,7 +335,8 @@
   "31": "urn:aaid:sc:AP:8db48177-1f9c-4346-a026-140a70a05cd8 p1 main \"THE WAR HE / REGRETTED\" (Hindi: कलिंग का पछतावा), p2 alt \"100,000 / DEAD\" (Hindi: एक लाख मौतें, एक पछतावा). JPGs covers/ep31_cover.jpg, covers/ep31_cover_alt.jpg. Express link: https://new.express.adobe.com/id/urn:aaid:sc:AP:8db48177-1f9c-4346-a026-140a70a05cd8 . Art: AdobeStock 1899888938 (Ashokan pillar replica at Dhauli, free), sky darkened and amber-graded locally, embedded as base64; HTML hosted via Adobe CC upload.",
   "32": "urn:aaid:sc:AP:059ec46a-56c6-4c1c-be99-4a24acb95fc5 p1 main \"WHAT WAS / DHAMMA?\" (Hindi: अशोक का धम्म क्या था?), p2 alt \"HIS RULES / IN STONE\" (Hindi: पत्थर पर लिखे शिलालेख). JPGs covers/ep32_cover.jpg, covers/ep32_cover_alt.jpg. Express link: https://new.express.adobe.com/id/urn:aaid:sc:AP:059ec46a-56c6-4c1c-be99-4a24acb95fc5 . Art: public-domain Sarnath Lion Capital photo (Sarnath Museum catalogue, Wikimedia Commons), masked and amber-graded locally (covers/art_ep32_lioncap_graded.jpg); no Adobe Stock photo licensed (free Stock results were a lion-pillar replica too close to Ep31's cover, or wrong period). HTML hosted via Adobe CC upload.",
   "33": "urn:aaid:sc:AP:da23fa51-ce1c-4420-ad26-99940097b914 p1 main \"WHO ENDED / THE MAURYAS?\" (Hindi: मौर्य साम्राज्य का अंत), p2 alt \"MURDER AT / THE PARADE\" (Hindi: परेड में राजा की हत्या). JPGs covers/ep33_cover.jpg, covers/ep33_cover_alt.jpg. Express link: https://new.express.adobe.com/id/urn:aaid:sc:AP:da23fa51-ce1c-4420-ad26-99940097b914 . Art: AdobeStock 364035296 (Great Sanchi Stupa, free licence), sky darkened and amber-graded locally (covers/art_ep33_sanchi_graded.jpg), embedded as base64; HTML hosted via Adobe CC upload.",
-  "34": "urn:aaid:sc:AP:fcc5aaea-7fce-46e4-af08-3f7b68eff211 p1 main \"GREEK KING, / BUDDHIST?\" (Hindi: यूनानी राजा मिनांडर (मिलिंद)), p2 alt \"INDIA’S / GREEK KINGS\" (Hindi: हिंद-यूनानी और मिनांडर). JPGs covers/ep34_cover.jpg, covers/ep34_cover_alt.jpg. Express link: https://new.express.adobe.com/id/urn:aaid:sc:AP:fcc5aaea-7fce-46e4-af08-3f7b68eff211 . Art: public-domain British Museum Menander I coin photo (Wikimedia Commons, MenandrosCoin.jpg), masked and amber-graded locally (covers/art_ep34_menander_coin.jpg), embedded as base64; HTML hosted via Adobe CC upload (urn:aaid:sc:AP:13cd2fcf-cc69-4651-b507-d35f63151d57). No Adobe Stock licence used."
+  "34": "urn:aaid:sc:AP:fcc5aaea-7fce-46e4-af08-3f7b68eff211 p1 main \"GREEK KING, / BUDDHIST?\" (Hindi: यूनानी राजा मिनांडर (मिलिंद)), p2 alt \"INDIA’S / GREEK KINGS\" (Hindi: हिंद-यूनानी और मिनांडर). JPGs covers/ep34_cover.jpg, covers/ep34_cover_alt.jpg. Express link: https://new.express.adobe.com/id/urn:aaid:sc:AP:fcc5aaea-7fce-46e4-af08-3f7b68eff211 . Art: public-domain British Museum Menander I coin photo (Wikimedia Commons, MenandrosCoin.jpg), masked and amber-graded locally (covers/art_ep34_menander_coin.jpg), embedded as base64; HTML hosted via Adobe CC upload (urn:aaid:sc:AP:13cd2fcf-cc69-4651-b507-d35f63151d57). No Adobe Stock licence used.",
+  "35": "urn:aaid:sc:AP:6a176e53-e8a0-429c-9dc3-8d21fe376848 p1 main \"KANISHKA / THE GREAT\" (Hindi: कनिष्क महान: शक और कुषाण), p2 alt \"NOMADS / TO KINGS\" (Hindi: चीन की सीमा से गंगा तक). JPGs covers/ep35_cover.jpg, covers/ep35_cover_alt.jpg. Express link: https://new.express.adobe.com/id/urn:aaid:sc:AP:6a176e53-e8a0-429c-9dc3-8d21fe376848 . HTML hosted via Adobe CC upload (urn:aaid:sc:AP:83416a3a-7e49-476d-826c-c6efae45a29c). No Adobe Stock licence used."
  },
  "cover_art_source": "Adobe Stock (free, licensed) rendered via Adobe Express HTML import; Canva AI quota exhausted",
  "cover_tool": {
@@ -352,7 +361,8 @@
   "31": "Adobe (Stock + Express)",
   "32": "Adobe (Express HTML import; art = public-domain Lion Capital photo graded locally)",
   "33": "Adobe (Stock 364035296 + Express HTML import)",
-  "34": "Adobe (Express HTML import; art = public-domain Menander coin photo graded locally)"
+  "34": "Adobe (Express HTML import; art = public-domain Menander coin photo graded locally)",
+  "35": "Adobe (Express HTML import; art = public-domain Gandhara Buddha, Tokyo National Museum, graded locally)"
  },
  "episode_lengths": {
   "13": "6:54",
@@ -376,7 +386,8 @@
   "31": "6:23",
   "32": "6:59",
   "33": "6:54",
-  "34": "6:48"
+  "34": "6:48",
+  "35": "6:50"
  },
  "cover_art_used": {
   "13": "Met 49.40.1 Indus seal impression (public domain)",
@@ -400,7 +411,8 @@
   "31": "AdobeStock 1899888938 Ashokan pillar with lion capital at Dhauli, Odisha (free licence), graded to near-black amber",
   "32": "Sarnath Lion Capital, Catalogue of the Museum of Archaeology at Sarnath (public domain, Wikimedia Commons), amber-graded on near-black",
   "33": "AdobeStock 364035296 The Great Sanchi Stupa with its gateway (free licence), sky darkened, amber-graded",
-  "34": "Menander I silver coin, British Museum photo (public domain, Wikimedia Commons), amber-graded on near-black"
+  "34": "Menander I silver coin, British Museum photo (public domain, Wikimedia Commons), amber-graded on near-black",
+  "35": "Gandhara Buddha, Tokyo National Museum (public domain, Wikimedia Commons), amber-graded on near-black"
  },
  "specials": {
   "sp01": {
@@ -433,7 +445,7 @@
   "next_index": 0,
   "log": []
  },
- "vidiq_quota_note": "vidIQ free plan: 3 YouTube uploads/day, resets 08:00 UTC (13:30 IST). 28 Dec window (from 13:30 IST): Ep34 episode used 1 of 3; 2 left until 29 Dec 13:30 IST.",
+ "vidiq_quota_note": "vidIQ free plan: 3 YouTube uploads/day, resets 08:00 UTC (13:30 IST). 28 Dec window (from 13:30 IST): Ep34 episode, Ep35 Short and Ep35 episode used 3 of 3; next upload possible 29 Dec 13:30 IST — the 29 Dec 09:30 run must rely on Zapier.",
  "pd_images": {
   "30": {
    "episode": "9 image scenes (7 distinct images: Athenaeus page x3 incl. 2 highlighted, Kumrahar ASI 1912-13, Bulandi Bagh ASI 1926-27, Sarnath head (Commons), Yaksha head + punch-marked coin (Cleveland CC0)); 4 planned Commons images (satraps map, Masarh lion, Joppen map, Sanchi pillar 1913) fell back to animated scenes after Wikimedia 429s",
@@ -456,6 +468,10 @@
   "34": {
    "episode": "14 image scenes (14 distinct PD/CC0 images, all Wikimedia Commons)",
    "short": "4 PD images via episode clips (Milinda illustration, Ptolemy map, Shinkot casket, Menander tetradrachm)"
+  },
+  "35": {
+   "episode": "14 image scenes (14 distinct PD/CC0 images: 12 Wikimedia Commons, 2 Cleveland Museum of Art CC0)",
+   "short": "4 PD images via episode clips (Noin-Ula textile, Chashtana coin, Surkh Kotal inscription, Gandhara Buddha)"
   }
  }
 }
