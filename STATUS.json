@@ -40,7 +40,17 @@
   "34": "FTaCiIBZMGM",
   "35": "AQ33TlEw3-c"
  },
- "built_not_posted": {},
+ "built_not_posted": {
+  "36": {
+   "episode": "episodes/ep36/ep36.mp4",
+   "short": "shorts/Short_ep36_questions.mp4",
+   "vidiq_drafts": {
+    "short": "472544ac-23c6-4d4c-a238-46eeb8f0f9e6 rev 8b0ee073",
+    "episode": "374fb8e2-7409-42cd-8b03-9450a431ca6c rev a869bb1f"
+   },
+   "note": "Zapier upload_video 429 at 09:00, 09:10, 09:30 and 09:40 IST; vidIQ daily limit used (resets 13:30 IST). Follow-up in this session at 13:33 IST (trig_01KtJuQ3SbmgLAEQ39SbEp96) publishes Short then episode."
+  }
+ },
  "shorts_posted": {
   "series": "4ihpePKfhUs",
   "ep1": "kK5Y0L2xWIg",
@@ -154,9 +164,9 @@
  },
  "replied_comments": [],
  "last_run": {
-  "slot": "21:30 IST 28 Dec 2026",
-  "result": "Ep35 posted: episode AQ33TlEw3-c (6:50) live ~21:36 IST and question Short 5sLZC4VFIaQ at 21:07 IST, both via vidIQ (Zapier throttled 3x). Thumbnail, localizations, quiz comment, Short link, playlists via Zapier API. Comments: no new viewer comments, 0 replies.",
-  "upload_route": "vidIQ (uploads); Zapier API (metadata)"
+  "slot": "09:30 IST 29 Dec 2026",
+  "result": "Ep36 built (6:48) with Short; NOT yet posted: Zapier throttled (429 x4), vidIQ daily limit until 13:30 IST. vidIQ drafts ready; follow-up at 13:33 IST publishes them. Comments: no new viewer comments, 0 replies.",
+  "upload_route": "pending (vidIQ drafts)"
  },
  "in_progress": {},
  "upload_routes": {
@@ -336,7 +346,8 @@
   "32": "urn:aaid:sc:AP:059ec46a-56c6-4c1c-be99-4a24acb95fc5 p1 main \"WHAT WAS / DHAMMA?\" (Hindi: अशोक का धम्म क्या था?), p2 alt \"HIS RULES / IN STONE\" (Hindi: पत्थर पर लिखे शिलालेख). JPGs covers/ep32_cover.jpg, covers/ep32_cover_alt.jpg. Express link: https://new.express.adobe.com/id/urn:aaid:sc:AP:059ec46a-56c6-4c1c-be99-4a24acb95fc5 . Art: public-domain Sarnath Lion Capital photo (Sarnath Museum catalogue, Wikimedia Commons), masked and amber-graded locally (covers/art_ep32_lioncap_graded.jpg); no Adobe Stock photo licensed (free Stock results were a lion-pillar replica too close to Ep31's cover, or wrong period). HTML hosted via Adobe CC upload.",
   "33": "urn:aaid:sc:AP:da23fa51-ce1c-4420-ad26-99940097b914 p1 main \"WHO ENDED / THE MAURYAS?\" (Hindi: मौर्य साम्राज्य का अंत), p2 alt \"MURDER AT / THE PARADE\" (Hindi: परेड में राजा की हत्या). JPGs covers/ep33_cover.jpg, covers/ep33_cover_alt.jpg. Express link: https://new.express.adobe.com/id/urn:aaid:sc:AP:da23fa51-ce1c-4420-ad26-99940097b914 . Art: AdobeStock 364035296 (Great Sanchi Stupa, free licence), sky darkened and amber-graded locally (covers/art_ep33_sanchi_graded.jpg), embedded as base64; HTML hosted via Adobe CC upload.",
   "34": "urn:aaid:sc:AP:fcc5aaea-7fce-46e4-af08-3f7b68eff211 p1 main \"GREEK KING, / BUDDHIST?\" (Hindi: यूनानी राजा मिनांडर (मिलिंद)), p2 alt \"INDIA’S / GREEK KINGS\" (Hindi: हिंद-यूनानी और मिनांडर). JPGs covers/ep34_cover.jpg, covers/ep34_cover_alt.jpg. Express link: https://new.express.adobe.com/id/urn:aaid:sc:AP:fcc5aaea-7fce-46e4-af08-3f7b68eff211 . Art: public-domain British Museum Menander I coin photo (Wikimedia Commons, MenandrosCoin.jpg), masked and amber-graded locally (covers/art_ep34_menander_coin.jpg), embedded as base64; HTML hosted via Adobe CC upload (urn:aaid:sc:AP:13cd2fcf-cc69-4651-b507-d35f63151d57). No Adobe Stock licence used.",
-  "35": "urn:aaid:sc:AP:6a176e53-e8a0-429c-9dc3-8d21fe376848 p1 main \"KANISHKA / THE GREAT\" (Hindi: कनिष्क महान: शक और कुषाण), p2 alt \"NOMADS / TO KINGS\" (Hindi: चीन की सीमा से गंगा तक). JPGs covers/ep35_cover.jpg, covers/ep35_cover_alt.jpg. Express link: https://new.express.adobe.com/id/urn:aaid:sc:AP:6a176e53-e8a0-429c-9dc3-8d21fe376848 . HTML hosted via Adobe CC upload (urn:aaid:sc:AP:83416a3a-7e49-476d-826c-c6efae45a29c). No Adobe Stock licence used."
+  "35": "urn:aaid:sc:AP:6a176e53-e8a0-429c-9dc3-8d21fe376848 p1 main \"KANISHKA / THE GREAT\" (Hindi: कनिष्क महान: शक और कुषाण), p2 alt \"NOMADS / TO KINGS\" (Hindi: चीन की सीमा से गंगा तक). JPGs covers/ep35_cover.jpg, covers/ep35_cover_alt.jpg. Express link: https://new.express.adobe.com/id/urn:aaid:sc:AP:6a176e53-e8a0-429c-9dc3-8d21fe376848 . HTML hosted via Adobe CC upload (urn:aaid:sc:AP:83416a3a-7e49-476d-826c-c6efae45a29c). No Adobe Stock licence used.",
+  "36": "urn:aaid:sc:AP:7a496fb5-9c67-4e84-b273-cfa33764ad56 p1 main \"LORDS OF / THE DECCAN\" (Hindi: सातवाहन: दक्कन के राजा), p2 alt \"SON OF / GAUTAMI\" (Hindi: गौतमीपुत्र सातकर्णी: सातवाहन). JPGs covers/ep36_cover.jpg, covers/ep36_cover_alt.jpg. Express link: https://new.express.adobe.com/id/urn:aaid:sc:AP:7a496fb5-9c67-4e84-b273-cfa33764ad56 . HTML hosted via Adobe CC upload (urn:aaid:sc:AP:5b8656e8-a1e0-4440-a3a5-30f61f38fbd7). No Adobe Stock licence used."
  },
  "cover_art_source": "Adobe Stock (free, licensed) rendered via Adobe Express HTML import; Canva AI quota exhausted",
  "cover_tool": {
@@ -362,7 +373,8 @@
   "32": "Adobe (Express HTML import; art = public-domain Lion Capital photo graded locally)",
   "33": "Adobe (Stock 364035296 + Express HTML import)",
   "34": "Adobe (Express HTML import; art = public-domain Menander coin photo graded locally)",
-  "35": "Adobe (Express HTML import; art = public-domain Gandhara Buddha, Tokyo National Museum, graded locally)"
+  "35": "Adobe (Express HTML import; art = public-domain Gandhara Buddha, Tokyo National Museum, graded locally)",
+  "36": "Adobe (Express HTML import; art = public-domain Karle chaitya lithograph, graded locally)"
  },
  "episode_lengths": {
   "13": "6:54",
@@ -387,7 +399,8 @@
   "32": "6:59",
   "33": "6:54",
   "34": "6:48",
-  "35": "6:50"
+  "35": "6:50",
+  "36": "6:48"
  },
  "cover_art_used": {
   "13": "Met 49.40.1 Indus seal impression (public domain)",
@@ -412,7 +425,8 @@
   "32": "Sarnath Lion Capital, Catalogue of the Museum of Archaeology at Sarnath (public domain, Wikimedia Commons), amber-graded on near-black",
   "33": "AdobeStock 364035296 The Great Sanchi Stupa with its gateway (free licence), sky darkened, amber-graded",
   "34": "Menander I silver coin, British Museum photo (public domain, Wikimedia Commons), amber-graded on near-black",
-  "35": "Gandhara Buddha, Tokyo National Museum (public domain, Wikimedia Commons), amber-graded on near-black"
+  "35": "Gandhara Buddha, Tokyo National Museum (public domain, Wikimedia Commons), amber-graded on near-black",
+  "36": "Entrance of the Great Chaitya Cave at Karli, 19th-c. lithograph (public domain, Wikimedia Commons), amber-graded on near-black"
  },
  "specials": {
   "sp01": {
@@ -445,7 +459,7 @@
   "next_index": 0,
   "log": []
  },
- "vidiq_quota_note": "vidIQ free plan: 3 YouTube uploads/day, resets 08:00 UTC (13:30 IST). 28 Dec window (from 13:30 IST): Ep34 episode, Ep35 Short and Ep35 episode used 3 of 3; next upload possible 29 Dec 13:30 IST — the 29 Dec 09:30 run must rely on Zapier.",
+ "vidiq_quota_note": "vidIQ free plan: 3 YouTube uploads/day, resets 08:00 UTC (13:30 IST). 29 Dec: Ep36 Short + episode drafts wait for the 13:30 IST reset (2 of 3); 1 left for the 21:30 slot unless Zapier recovers.",
  "pd_images": {
   "30": {
    "episode": "9 image scenes (7 distinct images: Athenaeus page x3 incl. 2 highlighted, Kumrahar ASI 1912-13, Bulandi Bagh ASI 1926-27, Sarnath head (Commons), Yaksha head + punch-marked coin (Cleveland CC0)); 4 planned Commons images (satraps map, Masarh lion, Joppen map, Sanchi pillar 1913) fell back to animated scenes after Wikimedia 429s",
@@ -472,6 +486,10 @@
   "35": {
    "episode": "14 image scenes (14 distinct PD/CC0 images: 12 Wikimedia Commons, 2 Cleveland Museum of Art CC0)",
    "short": "4 PD images via episode clips (Noin-Ula textile, Chashtana coin, Surkh Kotal inscription, Gandhara Buddha)"
+  },
+  "36": {
+   "episode": "12 image scenes (12 distinct PD/CC0 images: 11 Wikimedia Commons, 1 Cleveland Museum of Art CC0)",
+   "short": "4 PD images via episode clips (Naneghat inscription, Nashik Cave 3 doorway, Gautamiputra coins, Pulumavi coin)"
   }
  }
 }
