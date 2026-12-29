@@ -41,7 +41,12 @@
   "35": "AQ33TlEw3-c",
   "36": "RvNx0mFS_Uc"
  },
- "built_not_posted": {},
+ "built_not_posted": {
+  "37": {
+   "episode": "episodes/ep37/ep37.mp4 (6:54) — Zapier upload_video throttled at 21:30 and 21:40 IST 29 Dec; vidIQ daily limit used (by the Ep37 question Short). vidIQ drafts ready: episode post ed6999e7-c3ae-4076-9704-871611389827, reel post 7430543f-4b13-4227-8330-78594c0ba499 (vidIQ resets 13:30 IST 30 Dec). Publish episode + reel together, then thumbnail covers/ep37_cover.jpg, full description (episodes/ep37/desc_en_upload.txt + reel link), localizations, quiz comment, playlists (all_in_order + Sangam/South era playlist: new era, create it).",
+   "reel": "shorts/Reel_ep37_mini_episode.mp4 (2:05), title 'The Sangam Age in 2 Minutes: Cheras, Cholas & Pandyas #Shorts'"
+  }
+ },
  "shorts_posted": {
   "series": "4ihpePKfhUs",
   "ep1": "kK5Y0L2xWIg",
@@ -83,7 +88,8 @@
   "33": "Elh7_UfLcQs",
   "34": "MAT08GKQ99g",
   "35": "5sLZC4VFIaQ",
-  "36": "bA_6DAdkzV8"
+  "36": "bA_6DAdkzV8",
+  "37": "MnyVkzU4iyE (question Short, via vidIQ 21:08 IST 29 Dec; last question-style Short — from Ep37 on, 2-min mini-episode reels per Ujjwal 29 Dec)"
  },
  "shorts_pending": [
   "fact4_ep25_persepolis (shorts/Short_fact4_ep25_persepolis.mp4): Zapier throttled 23 Dec, not posted"
@@ -157,9 +163,9 @@
  },
  "replied_comments": [],
  "last_run": {
-  "slot": "09:30 IST 29 Dec 2026",
-  "result": "Ep36 posted late: Short bA_6DAdkzV8 at 13:34 IST (Zapier) and episode RvNx0mFS_Uc (6:48) ~14:15 IST (vidIQ). Both routes were blocked at the 09:30 slot. Thumbnail, localizations, quiz comment, Short link, playlists via Zapier API. Comments: no new viewer comments, 0 replies.",
-  "upload_route": "Zapier (Short) + vidIQ (episode); Zapier API (metadata)"
+  "slot": "21:30 IST 29 Dec 2026",
+  "result": "Ep37 built (6:54) + 2-min reel; question Short MnyVkzU4iyE posted via vidIQ 21:08. Episode NOT posted: Zapier throttled (20:57, 21:07, 21:30, 21:40) and vidIQ limit reached. Drafts waiting in vidIQ. Comments: none new, 0 replies. Ujjwal (29 Dec 21:25 IST): switch to 2-min mini-episode reels published together with the episode (PIPELINE.md).",
+  "upload_route": "vidIQ (Short); episode pending"
  },
  "in_progress": {},
  "upload_routes": {
@@ -345,7 +351,8 @@
   "33": "urn:aaid:sc:AP:da23fa51-ce1c-4420-ad26-99940097b914 p1 main \"WHO ENDED / THE MAURYAS?\" (Hindi: मौर्य साम्राज्य का अंत), p2 alt \"MURDER AT / THE PARADE\" (Hindi: परेड में राजा की हत्या). JPGs covers/ep33_cover.jpg, covers/ep33_cover_alt.jpg. Express link: https://new.express.adobe.com/id/urn:aaid:sc:AP:da23fa51-ce1c-4420-ad26-99940097b914 . Art: AdobeStock 364035296 (Great Sanchi Stupa, free licence), sky darkened and amber-graded locally (covers/art_ep33_sanchi_graded.jpg), embedded as base64; HTML hosted via Adobe CC upload.",
   "34": "urn:aaid:sc:AP:fcc5aaea-7fce-46e4-af08-3f7b68eff211 p1 main \"GREEK KING, / BUDDHIST?\" (Hindi: यूनानी राजा मिनांडर (मिलिंद)), p2 alt \"INDIA’S / GREEK KINGS\" (Hindi: हिंद-यूनानी और मिनांडर). JPGs covers/ep34_cover.jpg, covers/ep34_cover_alt.jpg. Express link: https://new.express.adobe.com/id/urn:aaid:sc:AP:fcc5aaea-7fce-46e4-af08-3f7b68eff211 . Art: public-domain British Museum Menander I coin photo (Wikimedia Commons, MenandrosCoin.jpg), masked and amber-graded locally (covers/art_ep34_menander_coin.jpg), embedded as base64; HTML hosted via Adobe CC upload (urn:aaid:sc:AP:13cd2fcf-cc69-4651-b507-d35f63151d57). No Adobe Stock licence used.",
   "35": "urn:aaid:sc:AP:6a176e53-e8a0-429c-9dc3-8d21fe376848 p1 main \"KANISHKA / THE GREAT\" (Hindi: कनिष्क महान: शक और कुषाण), p2 alt \"NOMADS / TO KINGS\" (Hindi: चीन की सीमा से गंगा तक). JPGs covers/ep35_cover.jpg, covers/ep35_cover_alt.jpg. Express link: https://new.express.adobe.com/id/urn:aaid:sc:AP:6a176e53-e8a0-429c-9dc3-8d21fe376848 . HTML hosted via Adobe CC upload (urn:aaid:sc:AP:83416a3a-7e49-476d-826c-c6efae45a29c). No Adobe Stock licence used.",
-  "36": "urn:aaid:sc:AP:7a496fb5-9c67-4e84-b273-cfa33764ad56 p1 main \"LORDS OF / THE DECCAN\" (Hindi: सातवाहन: दक्कन के राजा), p2 alt \"SON OF / GAUTAMI\" (Hindi: गौतमीपुत्र सातकर्णी: सातवाहन). JPGs covers/ep36_cover.jpg, covers/ep36_cover_alt.jpg. Express link: https://new.express.adobe.com/id/urn:aaid:sc:AP:7a496fb5-9c67-4e84-b273-cfa33764ad56 . HTML hosted via Adobe CC upload (urn:aaid:sc:AP:5b8656e8-a1e0-4440-a3a5-30f61f38fbd7). No Adobe Stock licence used."
+  "36": "urn:aaid:sc:AP:7a496fb5-9c67-4e84-b273-cfa33764ad56 p1 main \"LORDS OF / THE DECCAN\" (Hindi: सातवाहन: दक्कन के राजा), p2 alt \"SON OF / GAUTAMI\" (Hindi: गौतमीपुत्र सातकर्णी: सातवाहन). JPGs covers/ep36_cover.jpg, covers/ep36_cover_alt.jpg. Express link: https://new.express.adobe.com/id/urn:aaid:sc:AP:7a496fb5-9c67-4e84-b273-cfa33764ad56 . HTML hosted via Adobe CC upload (urn:aaid:sc:AP:5b8656e8-a1e0-4440-a3a5-30f61f38fbd7). No Adobe Stock licence used.",
+  "37": "urn:aaid:sc:AP:e01a0b2e-44ef-4de4-884b-1c903fb07f91 p1 main \"THREE / CROWNED KINGS\" (Hindi: संगम युग: चेर, चोल, पांड्य), p2 alt \"POETS AND / ROMAN GOLD\" (Hindi: संगम युग के कवि और राजा). JPGs covers/ep37_cover.jpg, covers/ep37_cover_alt.jpg. Express: https://new.express.adobe.com/id/urn:aaid:sc:AP:e01a0b2e-44ef-4de4-884b-1c903fb07f91 . HTML via Adobe CC upload (urn:aaid:sc:AP:9c32efd2-f82e-4024-9dba-6cb65647a34d). Adobe Stock 139529174 (free licence)."
  },
  "cover_art_source": "Adobe Stock (free, licensed) rendered via Adobe Express HTML import; Canva AI quota exhausted",
  "cover_tool": {
@@ -398,7 +405,8 @@
   "33": "6:54",
   "34": "6:48",
   "35": "6:50",
-  "36": "6:48"
+  "36": "6:48",
+  "37": "6:54"
  },
  "cover_art_used": {
   "13": "Met 49.40.1 Indus seal impression (public domain)",
@@ -424,7 +432,8 @@
   "33": "AdobeStock 364035296 The Great Sanchi Stupa with its gateway (free licence), sky darkened, amber-graded",
   "34": "Menander I silver coin, British Museum photo (public domain, Wikimedia Commons), amber-graded on near-black",
   "35": "Gandhara Buddha, Tokyo National Museum (public domain, Wikimedia Commons), amber-graded on near-black",
-  "36": "Entrance of the Great Chaitya Cave at Karli, 19th-c. lithograph (public domain, Wikimedia Commons), amber-graded on near-black"
+  "36": "Entrance of the Great Chaitya Cave at Karli, 19th-c. lithograph (public domain, Wikimedia Commons), amber-graded on near-black",
+  "37": "AdobeStock 139529174 palm-leaf manuscript (free licence), amber-graded"
  },
  "specials": {
   "sp01": {
@@ -457,7 +466,7 @@
   "next_index": 0,
   "log": []
  },
- "vidiq_quota_note": "vidIQ free plan: 3 YouTube uploads/day, resets 08:00 UTC (13:30 IST). 29 Dec window (from 13:30 IST): the Ep36 episode used 2 of 3 (a first publish that failed after YouTube rate-limiting still counted); 1 left until 30 Dec 13:30 IST.",
+ "vidiq_quota_note": "vidIQ free plan: 3 YouTube uploads/day, resets 08:00 UTC (13:30 IST). 29 Dec window: all 3 used (Ep36 episode x2 attempts, Ep37 question Short). Next available 30 Dec 13:30 IST.",
  "pd_images": {
   "30": {
    "episode": "9 image scenes (7 distinct images: Athenaeus page x3 incl. 2 highlighted, Kumrahar ASI 1912-13, Bulandi Bagh ASI 1926-27, Sarnath head (Commons), Yaksha head + punch-marked coin (Cleveland CC0)); 4 planned Commons images (satraps map, Masarh lion, Joppen map, Sanchi pillar 1913) fell back to animated scenes after Wikimedia 429s",
@@ -488,6 +497,12 @@
   "36": {
    "episode": "12 image scenes (12 distinct PD/CC0 images: 11 Wikimedia Commons, 1 Cleveland Museum of Art CC0)",
    "short": "4 PD images via episode clips (Naneghat inscription, Nashik Cave 3 doorway, Gautamiputra coins, Pulumavi coin)"
+  },
+  "37": {
+   "episode": 4,
+   "short": 2,
+   "reel": 3,
+   "note": "Wikimedia 429 blocked most downloads"
   }
  }
 }
