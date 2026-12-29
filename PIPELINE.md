@@ -47,6 +47,13 @@ Voice: Onyx (ENSPEED=0.95) reads the questions. Sound: soft ambient pad, a gentl
 Never reveal the answers. Post the Short shortly before its episode, title "<question>? 🤔 #Shorts", description links the episode.
 Run from the pipeline folder: `node shorts_q_text.mjs` is called by build_q.py (it expects fonts in pipeline/node_modules; adjust the cwd in build_q.py).
 
+## Mini-episode reel (Ujjwal, 29 Dec 2026) — REPLACES the question Short from Ep 37 on
+Ujjwal: "Make Reels not as a question form but as a mini episode in itself. Push both long form video and 2 min reel on YouTube together from here on."
+- Every episode gets ONE vertical 9:16 Short of about 2 minutes (aim 1:50–2:15, never over 2:55) that tells the episode's story on its own: hook line, what/when/where, the key people and facts, ending on a short "Full episode: Ep N" card. Not questions; it may include facts and answers (but not the quiz answers verbatim as a quiz).
+- Build: pipeline/build_reel.py + reel_text.mjs with a spec like pipeline/reel_ep37.json (lines = indices of the episode's narration lines, picked to make ~2 min and a complete mini-story; usually the hook, the framing question, dates, 8–12 key-fact lines incl. public-domain image scenes, and the Key-facts line). It cuts those lines (picture, EN voice and music) out of episodes/epNN/epNN.mp4, frames them in the gold card over a blurred copy, adds the EP header and EN + HI caption of each line, and ends on a still CTA card. -14 LUFS. Output shorts/Reel_epNN_mini_episode.mp4.
+- Publish TOGETHER with the episode: upload the episode at the slot and the reel right after it (same few minutes), never one without the other. Title: "<Topic> in 2 Minutes: <hook> #Shorts" (under 100 chars); description: 2–3 line summary, "▶️ Full episode: <episode link>", series playlist link, schedule line, Images line, #Shorts #IndianHistory #UPSC. After both are up, put the reel link in the episode description ("🎬 2-minute version: …").
+- The question Shorts (build_q.py) and the Wed/Sat "Did you know?" fact Shorts are no longer made by the episode runs unless Ujjwal asks again.
+
 ## Upload route (from 8 Dec 2026)
 1. Zapier YouTube upload_video (connection 02ae6a33-dd23-8e59-afba-1e59553f57c6 only), one retry after 10 min if "throttled".
 2. If that fails: vidIQ (channel UCT0rRfdaL2x4Rni2hyN4Vgg connected, canPublish true): vidiq_video_upload from the raw GitHub URL → vidiq_social_post_draft_create (YOUTUBE, categoryId 27, public) → vidiq_social_post_publish. YouTube posting through vidIQ costs no credits. Custom thumbnails through vidIQ need a phone-verified channel.
