@@ -39,14 +39,10 @@
   "33": "BplV3DJiR7g",
   "34": "FTaCiIBZMGM",
   "35": "AQ33TlEw3-c",
-  "36": "RvNx0mFS_Uc"
+  "36": "RvNx0mFS_Uc",
+  "37": "NFC7kvQO3zQ"
  },
- "built_not_posted": {
-  "37": {
-   "episode": "episodes/ep37/ep37.mp4 (6:54) — Zapier upload_video throttled at 21:30 and 21:40 IST 29 Dec; vidIQ daily limit used (by the Ep37 question Short). vidIQ drafts ready: episode post ed6999e7-c3ae-4076-9704-871611389827, reel post 7430543f-4b13-4227-8330-78594c0ba499 (vidIQ resets 13:30 IST 30 Dec). Publish episode + reel together, then thumbnail covers/ep37_cover.jpg, full description (episodes/ep37/desc_en_upload.txt + reel link), localizations, quiz comment, playlists (all_in_order + Sangam/South era playlist: new era, create it).",
-   "reel": "shorts/Reel_ep37_mini_episode.mp4 (2:05), title 'The Sangam Age in 2 Minutes: Cheras, Cholas & Pandyas #Shorts'"
-  }
- },
+ "built_not_posted": {},
  "shorts_posted": {
   "series": "4ihpePKfhUs",
   "ep1": "kK5Y0L2xWIg",
@@ -142,7 +138,8 @@
   "33": "Ugz-ktqEnHNhmbq5SBh4AaABAg",
   "34": "UgxYTnfJa5tAjP820bx4AaABAg",
   "35": "UgymGr1geXxzamCAbuJ4AaABAg",
-  "36": "UgyX_aEzXC0Ub_0UD3l4AaABAg"
+  "36": "UgyX_aEzXC0Ub_0UD3l4AaABAg",
+  "37": "UgyKJ3Mg0UN3u0UU3tJ4AaABAg"
  },
  "playlists": {
   "all_in_order": "PLY_QE-2Q_8yg",
@@ -163,9 +160,9 @@
  },
  "replied_comments": [],
  "last_run": {
-  "slot": "21:30 IST 29 Dec 2026",
-  "result": "Ep37 built (6:54) + 2-min reel; question Short MnyVkzU4iyE posted via vidIQ 21:08. Episode NOT posted: Zapier throttled (20:57, 21:07, 21:30, 21:40) and vidIQ limit reached. Drafts waiting in vidIQ. Comments: none new, 0 replies. Ujjwal (29 Dec 21:25 IST): switch to 2-min mini-episode reels published together with the episode (PIPELINE.md).",
-  "upload_route": "vidIQ (Short); episode pending"
+  "slot": "09:30 IST 30 Dec 2026",
+  "result": "Published the waiting Ep37 (NFC7kvQO3zQ, 6:55) + its 2-min mini-episode reel (sUtbmwCtAUw, 2:05) together via Zapier at 09:30. Thumbnail, localizations, quiz comment, reel link, playlists done. No new viewer comments, 0 replies. Next run (21:30 IST 30 Dec) builds Ep38 Kharavela of Kalinga.",
+  "upload_route": "Zapier (both)"
  },
  "in_progress": {},
  "upload_routes": {
@@ -199,7 +196,8 @@
   "33": "Short via vidIQ (post 7eafda80, 21:08 IST) and episode via vidIQ (post 57e56de4, live 21:37 IST): Zapier upload_video throttled at 20:57, 21:07 (Short) and 21:30 IST (episode); after the morning's three Zapier 429s, switched to vidIQ without the second 10-min wait to keep the slot. Thumbnail (raw GitHub covers/ep33_cover.jpg, Adobe export), snippet + localizations (hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests.",
   "34": "question Short via vidIQ 09:11 IST (post 00deeb20; Zapier 429 at 09:00 and 09:10 IST). Episode: Zapier 429 at 09:30 and 09:40 IST; vidIQ daily limit, so published from vidIQ draft ed960f15 after the reset, live ~13:40 IST (vidIQ retried after a YouTube rateLimitExceeded). Thumbnail (raw GitHub covers/ep34_cover.jpg, Adobe export), snippet + localizations (hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests.",
   "35": "question Short via vidIQ 21:07 IST (post eb35f266; Zapier 429 at 20:56 and throttled 21:06). Episode: Zapier throttled at 21:30 IST; to keep the slot switched to vidIQ without the second 10-min wait (as Ep33), post 191a10c8, live 21:36 IST. vidIQ daily uploads now 3/3 used until 29 Dec 13:30 IST. Thumbnail (raw GitHub covers/ep35_cover.jpg, Adobe export), snippet + localizations (hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests.",
-  "36": "question Short via Zapier upload_video at 13:34 IST (Zapier 429 at 09:00, 09:10, 09:30, 09:40 IST; vidIQ daily limit until 13:30 IST). Episode: Zapier throttled again at 13:35 and ~14:05 IST; vidIQ post 374fb8e2 (first attempt failed with YouTube rate limiting after 6 tries, retried with allowDeferral) live ~14:15 IST. Thumbnail (raw GitHub covers/ep36_cover.jpg, Adobe export), snippet + localizations (hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests."
+  "36": "question Short via Zapier upload_video at 13:34 IST (Zapier 429 at 09:00, 09:10, 09:30, 09:40 IST; vidIQ daily limit until 13:30 IST). Episode: Zapier throttled again at 13:35 and ~14:05 IST; vidIQ post 374fb8e2 (first attempt failed with YouTube rate limiting after 6 tries, retried with allowDeferral) live ~14:15 IST. Thumbnail (raw GitHub covers/ep36_cover.jpg, Adobe export), snippet + localizations (hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests.",
+  "37": "Episode NFC7kvQO3zQ and reel sUtbmwCtAUw via Zapier upload_video at 09:30 IST 30 Dec (first try, no throttle). Thumbnail (raw GitHub covers/ep37_cover.jpg, Adobe export), snippet + localizations (hi/ta/te/bn/mr, localize/ep37.json), quiz comment, reel link in description and playlists via Zapier API requests. vidIQ drafts ed6999e7 (episode) and 7430543f (reel) left UNPUBLISHED and no longer needed: never publish them (would duplicate)."
  },
  "playlist_additions": {
   "7": [
@@ -321,6 +319,10 @@
   "36": [
    "PLY_QE-2Q_8yg",
    "PLQvZRoGBGAx0"
+  ],
+  "37": [
+   "PLY_QE-2Q_8yg (all in order, pos 36)",
+   "PLQvZRoGBGAx0 (Mauryas to Guptas, roadmap era of Ep37)"
   ]
  },
  "thumbnail_template": "DAHdPY7mKxA",
@@ -379,7 +381,8 @@
   "33": "Adobe (Stock 364035296 + Express HTML import)",
   "34": "Adobe (Express HTML import; art = public-domain Menander coin photo graded locally)",
   "35": "Adobe (Express HTML import; art = public-domain Gandhara Buddha, Tokyo National Museum, graded locally)",
-  "36": "Adobe (Express HTML import; art = public-domain Karle chaitya lithograph, graded locally)"
+  "36": "Adobe (Express HTML import; art = public-domain Karle chaitya lithograph, graded locally)",
+  "37": "Adobe (Stock 139529174 + Express HTML import, made 29 Dec run)"
  },
  "episode_lengths": {
   "13": "6:54",
@@ -406,7 +409,7 @@
   "34": "6:48",
   "35": "6:50",
   "36": "6:48",
-  "37": "6:54"
+  "37": "6:54 (YouTube 6:55); reel 2:05"
  },
  "cover_art_used": {
   "13": "Met 49.40.1 Indus seal impression (public domain)",
@@ -466,7 +469,7 @@
   "next_index": 0,
   "log": []
  },
- "vidiq_quota_note": "vidIQ free plan: 3 YouTube uploads/day, resets 08:00 UTC (13:30 IST). 29 Dec window: all 3 used (Ep36 episode x2 attempts, Ep37 question Short). Next available 30 Dec 13:30 IST.",
+ "vidiq_quota_note": "vidIQ free plan: 3 YouTube uploads/day, resets 08:00 UTC (13:30 IST). 30 Dec window (from 13:30 IST): 0 used so far. Ep37 vidIQ drafts are obsolete (posted via Zapier).",
  "pd_images": {
   "30": {
    "episode": "9 image scenes (7 distinct images: Athenaeus page x3 incl. 2 highlighted, Kumrahar ASI 1912-13, Bulandi Bagh ASI 1926-27, Sarnath head (Commons), Yaksha head + punch-marked coin (Cleveland CC0)); 4 planned Commons images (satraps map, Masarh lion, Joppen map, Sanchi pillar 1913) fell back to animated scenes after Wikimedia 429s",
@@ -502,7 +505,11 @@
    "episode": 4,
    "short": 2,
    "reel": 3,
-   "note": "Wikimedia 429 blocked most downloads"
+   "note": "Wikimedia 429 blocked most downloads",
+   "reel_posted": "sUtbmwCtAUw"
   }
+ },
+ "reels_posted": {
+  "37": "sUtbmwCtAUw (2-min mini-episode reel, 2:05, via Zapier 09:30 IST 30 Dec, right after the episode)"
  }
 }
