@@ -41,7 +41,8 @@
   "35": "AQ33TlEw3-c",
   "36": "RvNx0mFS_Uc",
   "37": "NFC7kvQO3zQ",
-  "38": "kB2-D2E4ivA"
+  "38": "kB2-D2E4ivA",
+  "39": "UyIQzKQaX5A"
  },
  "built_not_posted": {},
  "shorts_posted": {
@@ -141,7 +142,8 @@
   "35": "UgymGr1geXxzamCAbuJ4AaABAg",
   "36": "UgyX_aEzXC0Ub_0UD3l4AaABAg",
   "37": "UgyKJ3Mg0UN3u0UU3tJ4AaABAg",
-  "38": "UgwZUHgijZBlpZLHImN4AaABAg"
+  "38": "UgwZUHgijZBlpZLHImN4AaABAg",
+  "39": "UgzE6SdvfswbGuczeqJ4AaABAg"
  },
  "playlists": {
   "all_in_order": "PLY_QE-2Q_8yg",
@@ -162,8 +164,8 @@
  },
  "replied_comments": [],
  "last_run": {
-  "slot": "21:30 IST 30 Dec 2026",
-  "result": "Built and published Ep38 Kharavela of Kalinga (kB2-D2E4ivA, 6:55) + its 2-min mini-episode reel (XKnxB_LDYGs, 2:15) together via Zapier at 21:30. Thumbnail, localizations, quiz comment, reel link, playlists done. No new viewer comments, 0 replies. Next run (09:30 IST 31 Dec) builds Ep39 The Silk Road and Roman trade.",
+  "slot": "09:30 IST 31 Dec 2026",
+  "result": "Built and published Ep39 Silk Road and Roman Trade (UyIQzKQaX5A, 6:53) + its 2-min mini-episode reel (PVmG7W00raw, 2:16) together via Zapier at 09:30. Thumbnail, localizations, quiz comment, reel link, playlists done. No new viewer comments, 0 replies. Next run (21:30 IST 31 Dec) builds Ep40 Rise of the Guptas: Chandragupta I.",
   "upload_route": "Zapier (both)"
  },
  "in_progress": {},
@@ -200,7 +202,8 @@
   "35": "question Short via vidIQ 21:07 IST (post eb35f266; Zapier 429 at 20:56 and throttled 21:06). Episode: Zapier throttled at 21:30 IST; to keep the slot switched to vidIQ without the second 10-min wait (as Ep33), post 191a10c8, live 21:36 IST. vidIQ daily uploads now 3/3 used until 29 Dec 13:30 IST. Thumbnail (raw GitHub covers/ep35_cover.jpg, Adobe export), snippet + localizations (hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests.",
   "36": "question Short via Zapier upload_video at 13:34 IST (Zapier 429 at 09:00, 09:10, 09:30, 09:40 IST; vidIQ daily limit until 13:30 IST). Episode: Zapier throttled again at 13:35 and ~14:05 IST; vidIQ post 374fb8e2 (first attempt failed with YouTube rate limiting after 6 tries, retried with allowDeferral) live ~14:15 IST. Thumbnail (raw GitHub covers/ep36_cover.jpg, Adobe export), snippet + localizations (hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests.",
   "37": "Episode NFC7kvQO3zQ and reel sUtbmwCtAUw via Zapier upload_video at 09:30 IST 30 Dec (first try, no throttle). Thumbnail (raw GitHub covers/ep37_cover.jpg, Adobe export), snippet + localizations (hi/ta/te/bn/mr, localize/ep37.json), quiz comment, reel link in description and playlists via Zapier API requests. vidIQ drafts ed6999e7 (episode) and 7430543f (reel) left UNPUBLISHED and no longer needed: never publish them (would duplicate).",
-  "38": "Episode + reel via Zapier upload_video at 21:30 IST (no throttling); thumbnail (raw GitHub covers/ep38_cover.jpg, Adobe Express export), snippet + localizations (hi/ta/te/bn/mr), quiz comment, reel link and playlists via Zapier API requests."
+  "38": "Episode + reel via Zapier upload_video at 21:30 IST (no throttling); thumbnail (raw GitHub covers/ep38_cover.jpg, Adobe Express export), snippet + localizations (hi/ta/te/bn/mr), quiz comment, reel link and playlists via Zapier API requests.",
+  "39": "Episode + reel via Zapier upload_video at 09:30 IST (no throttling; first episode try refused \"invalid video keywords\" = tags over 500 chars, retried with fewer tags). Thumbnail (raw GitHub covers/ep39_cover.jpg, Adobe export), snippet + localizations (hi/ta/te/bn/mr, localize/ep39.json), quiz comment, reel link and playlists via Zapier API requests."
  },
  "playlist_additions": {
   "7": [
@@ -330,7 +333,8 @@
   "38": [
    "PLY_QE-2Q_8yg (all in order, pos 37)",
    "PLQvZRoGBGAx0 (Mauryas to Guptas, pos 10)"
-  ]
+  ],
+  "39": "PLY_QE-2Q_8yg (All Episodes in Order, pos 38) + PLQvZRoGBGAx0 (Mauryas to Guptas, pos 11)"
  },
  "thumbnail_template": "DAHdPY7mKxA",
  "adobe_express_covers": {
@@ -362,7 +366,8 @@
   "35": "urn:aaid:sc:AP:6a176e53-e8a0-429c-9dc3-8d21fe376848 p1 main \"KANISHKA / THE GREAT\" (Hindi: कनिष्क महान: शक और कुषाण), p2 alt \"NOMADS / TO KINGS\" (Hindi: चीन की सीमा से गंगा तक). JPGs covers/ep35_cover.jpg, covers/ep35_cover_alt.jpg. Express link: https://new.express.adobe.com/id/urn:aaid:sc:AP:6a176e53-e8a0-429c-9dc3-8d21fe376848 . HTML hosted via Adobe CC upload (urn:aaid:sc:AP:83416a3a-7e49-476d-826c-c6efae45a29c). No Adobe Stock licence used.",
   "36": "urn:aaid:sc:AP:7a496fb5-9c67-4e84-b273-cfa33764ad56 p1 main \"LORDS OF / THE DECCAN\" (Hindi: सातवाहन: दक्कन के राजा), p2 alt \"SON OF / GAUTAMI\" (Hindi: गौतमीपुत्र सातकर्णी: सातवाहन). JPGs covers/ep36_cover.jpg, covers/ep36_cover_alt.jpg. Express link: https://new.express.adobe.com/id/urn:aaid:sc:AP:7a496fb5-9c67-4e84-b273-cfa33764ad56 . HTML hosted via Adobe CC upload (urn:aaid:sc:AP:5b8656e8-a1e0-4440-a3a5-30f61f38fbd7). No Adobe Stock licence used.",
   "37": "urn:aaid:sc:AP:e01a0b2e-44ef-4de4-884b-1c903fb07f91 p1 main \"THREE / CROWNED KINGS\" (Hindi: संगम युग: चेर, चोल, पांड्य), p2 alt \"POETS AND / ROMAN GOLD\" (Hindi: संगम युग के कवि और राजा). JPGs covers/ep37_cover.jpg, covers/ep37_cover_alt.jpg. Express: https://new.express.adobe.com/id/urn:aaid:sc:AP:e01a0b2e-44ef-4de4-884b-1c903fb07f91 . HTML via Adobe CC upload (urn:aaid:sc:AP:9c32efd2-f82e-4024-9dba-6cb65647a34d). Adobe Stock 139529174 (free licence).",
-  "38": "urn:aaid:sc:AP:f78313c5-5a13-4620-9ae8-49eb52f0781b p1 main \"THE JAIN KING / OF KALINGA\" (Hindi: खारवेल: कलिंग का जैन राजा), p2 alt \"17 LINES / IN STONE\" (Hindi: हाथीगुंफा अभिलेख का रहस्य). JPGs covers/ep38_cover.jpg, covers/ep38_cover_alt.jpg. Express link: https://new.express.adobe.com/id/urn:aaid:sc:AP:f78313c5-5a13-4620-9ae8-49eb52f0781b . HTML hosted via Adobe CC upload (urn:aaid:sc:AP:07b62a31-4024-4751-ad32-46a663ec88bb). No Adobe Stock licence used (Stock results for Udayagiri were all paid/core)."
+  "38": "urn:aaid:sc:AP:f78313c5-5a13-4620-9ae8-49eb52f0781b p1 main \"THE JAIN KING / OF KALINGA\" (Hindi: खारवेल: कलिंग का जैन राजा), p2 alt \"17 LINES / IN STONE\" (Hindi: हाथीगुंफा अभिलेख का रहस्य). JPGs covers/ep38_cover.jpg, covers/ep38_cover_alt.jpg. Express link: https://new.express.adobe.com/id/urn:aaid:sc:AP:f78313c5-5a13-4620-9ae8-49eb52f0781b . HTML hosted via Adobe CC upload (urn:aaid:sc:AP:07b62a31-4024-4751-ad32-46a663ec88bb). No Adobe Stock licence used (Stock results for Udayagiri were all paid/core).",
+  "39": "urn:aaid:sc:AP:7916e287-ded4-4f9f-ad44-e67b20471d49 p1 main \"GOLD FOR / PEPPER\" (Hindi: रोम का सोना, भारत की मिर्च), p2 alt \"ROME'S / INDIA TRADE\" (Hindi: सिल्क रोड और रोमन व्यापार). JPGs covers/ep39_cover.jpg, covers/ep39_cover_alt.jpg. Express: https://new.express.adobe.com/id/urn:aaid:sc:AP:7916e287-ded4-4f9f-ad44-e67b20471d49 . HTML via Adobe CC upload (urn:aaid:sc:AP:b6e87d57-a18d-40ea-bf52-35182d311649). Adobe Stock 534487182 (free licence)."
  },
  "cover_art_source": "Adobe Stock (free, licensed) rendered via Adobe Express HTML import; Canva AI quota exhausted",
  "cover_tool": {
@@ -391,7 +396,8 @@
   "35": "Adobe (Express HTML import; art = public-domain Gandhara Buddha, Tokyo National Museum, graded locally)",
   "36": "Adobe (Express HTML import; art = public-domain Karle chaitya lithograph, graded locally)",
   "37": "Adobe (Stock 139529174 + Express HTML import, made 29 Dec run)",
-  "38": "Adobe (HTML -> Express -> download_design)"
+  "38": "Adobe (HTML -> Express -> download_design)",
+  "39": "Adobe (Stock + HTML -> Express)"
  },
  "episode_lengths": {
   "13": "6:54",
@@ -419,7 +425,8 @@
   "35": "6:50",
   "36": "6:48",
   "37": "6:54 (YouTube 6:55); reel 2:05",
-  "38": "6:55; reel 2:15"
+  "38": "6:55; reel 2:15",
+  "39": "6:53; reel 2:16"
  },
  "cover_art_used": {
   "13": "Met 49.40.1 Indus seal impression (public domain)",
@@ -447,7 +454,8 @@
   "35": "Gandhara Buddha, Tokyo National Museum (public domain, Wikimedia Commons), amber-graded on near-black",
   "36": "Entrance of the Great Chaitya Cave at Karli, 19th-c. lithograph (public domain, Wikimedia Commons), amber-graded on near-black",
   "37": "AdobeStock 139529174 palm-leaf manuscript (free licence), amber-graded",
-  "38": "Manchapuri cave relief, Udayagiri (pre-1923 photo, public domain, Wikimedia Commons), amber-graded on near-black"
+  "38": "Manchapuri cave relief, Udayagiri (pre-1923 photo, public domain, Wikimedia Commons), amber-graded on near-black",
+  "39": "AdobeStock 534487182 Augustus aureus replica (free licence) cut out over the Ortelius Periplus map (public domain), amber-graded on near-black"
  },
  "specials": {
   "sp01": {
@@ -519,10 +527,15 @@
    "note": "Wikimedia 429 blocked most downloads",
    "reel_posted": "sUtbmwCtAUw"
   },
-  "38": "episode: 9 image scenes from 8 public-domain/CC0 Wikimedia Commons files (see episodes/ep38/media_credits.md); reel: 4 of them (Hathigumpha plate, coin, Manchapuri relief, Rani Gumpha plan)"
+  "38": "episode: 9 image scenes from 8 public-domain/CC0 Wikimedia Commons files (see episodes/ep38/media_credits.md); reel: 4 of them (Hathigumpha plate, coin, Manchapuri relief, Rani Gumpha plan)",
+  "39": {
+   "episode": "10 image scenes from 8 public-domain/CC0 images (6 Wikimedia Commons, 1 Art Institute of Chicago, 1 Cleveland Museum of Art); see episodes/ep39/media_credits.md",
+   "reel": "5 image scenes (Tiberius aureus x2, Ortelius Periplus map, Köhler pepper plate, Claudius aureus, Arikamedu)"
+  }
  },
  "reels_posted": {
   "37": "sUtbmwCtAUw (2-min mini-episode reel, 2:05, via Zapier 09:30 IST 30 Dec, right after the episode)",
-  "38": "XKnxB_LDYGs (2-min mini-episode reel, 2:15, via Zapier 21:30 IST 30 Dec, right after the episode)"
+  "38": "XKnxB_LDYGs (2-min mini-episode reel, 2:15, via Zapier 21:30 IST 30 Dec, right after the episode)",
+  "39": "PVmG7W00raw (2-min mini-episode reel, 2:16, via Zapier 09:30 IST 31 Dec, right after the episode)"
  }
 }
