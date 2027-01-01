@@ -563,5 +563,18 @@
   "39": "PVmG7W00raw (2-min mini-episode reel, 2:16, via Zapier 09:30 IST 31 Dec, right after the episode)",
   "40": "lAnfeYpOsXs (2-min mini-episode reel, 2:10, via Zapier 21:30 IST 31 Dec, right after the episode)",
   "41": "QmMDk6urXi8 (2-min mini-episode reel, 2:14, via Zapier 09:30 IST 1 Jan, right after the episode)"
+ },
+ "follow_trials": {
+  "requested": "Ujjwal, 1 Jan 2027: upload trial reels that ask viewers to follow (chose: series trailer + fact-and-follow teasers, 5, public now)",
+  "built": "pipeline/build_follow.py + follow_text.mjs, specs pipeline/follow_f*.json, videos shorts/trial/Follow_*.mp4",
+  "posted": {
+   "f0_trailer": "Kq_JFxFh8E8 (0:57, 06:01 UTC 1 Jan)",
+   "f1_ep41": "VEj3zClWKH4 (0:25)",
+   "f2_ep39": "aogP-4Pu91c (0:28)"
+  },
+  "waiting": {
+   "f3_ep38": "shorts/trial/Follow_f3_ep38.mp4 (0:29) — Zapier throttled twice (06:02 and 06:12 UTC); not sent via vidIQ (reserved for episodes)",
+   "f4_ep33": "shorts/trial/Follow_f4_ep33.mp4 (0:27) — not tried after throttling; title \"The Day India's First Great Empire Fell in a Single Moment #Shorts\", links episode BplV3DJiR7g"
+  }
  }
 }
