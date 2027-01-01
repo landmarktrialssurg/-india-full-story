@@ -1,554 +1,567 @@
 {
-  "channel": "INDIA : The full Story (UCT0rRfdaL2x4Rni2hyN4Vgg)",
-  "zapier_youtube_connection_id": "02ae6a33-dd23-8e59-afba-1e59553f57c6",
-  "never_use_connection": "02443250-7a21-87c3-ae4c-7923547ac1cf (Landmark Trials channel)",
-  "schedule": "2 episodes a day, published at 09:30 and 21:30 IST",
-  "posted": {
-    "1": "Hp1rK7QwpVU",
-    "2": "C0-Mo3IkaII",
-    "3": "ydj1c9c1V5M",
-    "4": "6GDSBO8BHb4",
-    "5": "Rt26YhGbtnM",
-    "6": "nXFzlFQ2et8",
-    "7": "X2Him-DHSqg",
-    "8": "slTidysik74",
-    "9": "1gzONIE8ayc",
-    "10": "_GAXg90GtMg",
-    "11": "4geW43bq8sw",
-    "12": "2FWOpwhWRow",
-    "13": "8eeEHJm06JE",
-    "14": "f-94DtinLWU",
-    "15": "Uxpa1_nY6Bg",
-    "16": "-swyZod_InM",
-    "17": "DHGVuwNLWSI",
-    "18": "Vwi9JisOEJk",
-    "19": "e7Eh9cXsE5o",
-    "20": "SSEHlvpkMAw",
-    "21": "tHpOzF_6Fqc",
-    "22": "Gsg0TULGfbo",
-    "23": "AWraOoz0Zv0",
-    "24": "S_4C-lxFUgI",
-    "25": "hn4Ga53LBJg",
-    "26": "MTcGKpRM1hE",
-    "27": "aofsGkUWGdQ",
-    "28": "uc397PJatqI",
-    "29": "KjtpPBqod8g",
-    "30": "8ce7FvW4KM8",
-    "31": "dCaT7yhMKAk",
-    "32": "bNjEZcRWwDk",
-    "33": "BplV3DJiR7g",
-    "34": "FTaCiIBZMGM",
-    "35": "AQ33TlEw3-c",
-    "36": "RvNx0mFS_Uc",
-    "37": "NFC7kvQO3zQ",
-    "38": "kB2-D2E4ivA",
-    "39": "UyIQzKQaX5A",
-    "40": "0uTSYnJDxmE"
-  },
-  "built_not_posted": {},
-  "shorts_posted": {
-    "series": "4ihpePKfhUs",
-    "ep1": "kK5Y0L2xWIg",
-    "ep2": "WdjJbGbIy8g",
-    "ep3": "OmY7UE8GHtI",
-    "ep4": "ZynPia8TQKk",
-    "ep5": "kBhYCQbmCjg",
-    "ep6": "rgN_RE1zAKk",
-    "ep7": "PbiHyIYjmfg",
-    "fact1_ep6_dogs": "yuljWZkNq6I",
-    "ep8": "QKeZeyGLYHQ",
-    "ep9": "ObFJnouoPao",
-    "ep10": "gs52Ewv7AsU",
-    "ep11": "MMXexGjAhM8",
-    "ep12": "zCJLzEboMqI",
-    "ep13": "ya5lhwucIq8",
-    "fact2_ep12_interpreter": "sjExsnGW-S0",
-    "ep14": "78SsDZo_DoQ",
-    "ep15": "8_1rQxdnAuA",
-    "ep16": "iShR-lCMln0",
-    "ep17": "DzXNuOChXAw",
-    "ep18": "Yj7UGsZ7dW8",
-    "ep19": "K-TjTU4foaw",
-    "ep20": "bRCSC7UhiBg",
-    "fact3_ep19_darashikoh": "AWMF3WuVMPc",
-    "ep21": "Byu9xQrt2aY",
-    "ep22": "QFCcnaRCDKQ",
-    "ep23": "62jCbMQOcFw",
-    "ep24": "kUuafUxcv5g",
-    "ep25": "MAFqRhlw_PA",
-    "ep26": "bt5-sD1P3f0",
-    "ep27": "KfH3KB1nquA",
-    "ep28": "nI2Up8sTTkk",
-    "29": "ODKCMDIYlHg",
-    "30": "QNfAqXDG6Ao",
-    "31": "UGDWqPl1MN8",
-    "fact5_ep31_elephant": "hVRKTIRonx0",
-    "32": "YHmPqv_7XEU",
-    "33": "Elh7_UfLcQs",
-    "34": "MAT08GKQ99g",
-    "35": "5sLZC4VFIaQ",
-    "36": "bA_6DAdkzV8",
-    "37": "MnyVkzU4iyE (question Short, via vidIQ 21:08 IST 29 Dec; last question-style Short — from Ep37 on, 2-min mini-episode reels per Ujjwal 29 Dec)"
-  },
-  "shorts_pending": [
-    "fact4_ep25_persepolis (shorts/Short_fact4_ep25_persepolis.mp4): Zapier throttled 23 Dec, not posted"
+ "channel": "INDIA : The full Story (UCT0rRfdaL2x4Rni2hyN4Vgg)",
+ "zapier_youtube_connection_id": "02ae6a33-dd23-8e59-afba-1e59553f57c6",
+ "never_use_connection": "02443250-7a21-87c3-ae4c-7923547ac1cf (Landmark Trials channel)",
+ "schedule": "2 episodes a day, published at 09:30 and 21:30 IST",
+ "posted": {
+  "1": "Hp1rK7QwpVU",
+  "2": "C0-Mo3IkaII",
+  "3": "ydj1c9c1V5M",
+  "4": "6GDSBO8BHb4",
+  "5": "Rt26YhGbtnM",
+  "6": "nXFzlFQ2et8",
+  "7": "X2Him-DHSqg",
+  "8": "slTidysik74",
+  "9": "1gzONIE8ayc",
+  "10": "_GAXg90GtMg",
+  "11": "4geW43bq8sw",
+  "12": "2FWOpwhWRow",
+  "13": "8eeEHJm06JE",
+  "14": "f-94DtinLWU",
+  "15": "Uxpa1_nY6Bg",
+  "16": "-swyZod_InM",
+  "17": "DHGVuwNLWSI",
+  "18": "Vwi9JisOEJk",
+  "19": "e7Eh9cXsE5o",
+  "20": "SSEHlvpkMAw",
+  "21": "tHpOzF_6Fqc",
+  "22": "Gsg0TULGfbo",
+  "23": "AWraOoz0Zv0",
+  "24": "S_4C-lxFUgI",
+  "25": "hn4Ga53LBJg",
+  "26": "MTcGKpRM1hE",
+  "27": "aofsGkUWGdQ",
+  "28": "uc397PJatqI",
+  "29": "KjtpPBqod8g",
+  "30": "8ce7FvW4KM8",
+  "31": "dCaT7yhMKAk",
+  "32": "bNjEZcRWwDk",
+  "33": "BplV3DJiR7g",
+  "34": "FTaCiIBZMGM",
+  "35": "AQ33TlEw3-c",
+  "36": "RvNx0mFS_Uc",
+  "37": "NFC7kvQO3zQ",
+  "38": "kB2-D2E4ivA",
+  "39": "UyIQzKQaX5A",
+  "40": "0uTSYnJDxmE",
+  "41": "nY0e7t0CaJU"
+ },
+ "built_not_posted": {},
+ "shorts_posted": {
+  "series": "4ihpePKfhUs",
+  "ep1": "kK5Y0L2xWIg",
+  "ep2": "WdjJbGbIy8g",
+  "ep3": "OmY7UE8GHtI",
+  "ep4": "ZynPia8TQKk",
+  "ep5": "kBhYCQbmCjg",
+  "ep6": "rgN_RE1zAKk",
+  "ep7": "PbiHyIYjmfg",
+  "fact1_ep6_dogs": "yuljWZkNq6I",
+  "ep8": "QKeZeyGLYHQ",
+  "ep9": "ObFJnouoPao",
+  "ep10": "gs52Ewv7AsU",
+  "ep11": "MMXexGjAhM8",
+  "ep12": "zCJLzEboMqI",
+  "ep13": "ya5lhwucIq8",
+  "fact2_ep12_interpreter": "sjExsnGW-S0",
+  "ep14": "78SsDZo_DoQ",
+  "ep15": "8_1rQxdnAuA",
+  "ep16": "iShR-lCMln0",
+  "ep17": "DzXNuOChXAw",
+  "ep18": "Yj7UGsZ7dW8",
+  "ep19": "K-TjTU4foaw",
+  "ep20": "bRCSC7UhiBg",
+  "fact3_ep19_darashikoh": "AWMF3WuVMPc",
+  "ep21": "Byu9xQrt2aY",
+  "ep22": "QFCcnaRCDKQ",
+  "ep23": "62jCbMQOcFw",
+  "ep24": "kUuafUxcv5g",
+  "ep25": "MAFqRhlw_PA",
+  "ep26": "bt5-sD1P3f0",
+  "ep27": "KfH3KB1nquA",
+  "ep28": "nI2Up8sTTkk",
+  "29": "ODKCMDIYlHg",
+  "30": "QNfAqXDG6Ao",
+  "31": "UGDWqPl1MN8",
+  "fact5_ep31_elephant": "hVRKTIRonx0",
+  "32": "YHmPqv_7XEU",
+  "33": "Elh7_UfLcQs",
+  "34": "MAT08GKQ99g",
+  "35": "5sLZC4VFIaQ",
+  "36": "bA_6DAdkzV8",
+  "37": "MnyVkzU4iyE (question Short, via vidIQ 21:08 IST 29 Dec; last question-style Short — from Ep37 on, 2-min mini-episode reels per Ujjwal 29 Dec)"
+ },
+ "shorts_pending": [
+  "fact4_ep25_persepolis (shorts/Short_fact4_ep25_persepolis.mp4): Zapier throttled 23 Dec, not posted"
+ ],
+ "canva_thumbnail_designs": {
+  "1": "DAHbo61inNM",
+  "2": "DAHb0nfXxpk",
+  "3": "DAHc-JXTHzk",
+  "4": "DAHdDT6P7Ao",
+  "5": "DAHdGjfaXbc",
+  "6": "DAHdPd3U7rs",
+  "7": "DAHdPY7mKxA",
+  "8": "DAHdPkZGBCY",
+  "9": "DAHdSs1ZXX8",
+  "10": "DAHdVheRrhc",
+  "11": "DAHdYloieRM",
+  "12": "DAHdbo-F0rY"
+ },
+ "quiz_comments": {
+  "3": "UgxSj1ur9PxANPcbMUN4AaABAg",
+  "4": "UgweYWVswB4-voSiRIF4AaABAg",
+  "5": "UgzPurbIzJZFDZBWvBF4AaABAg",
+  "6": "UgzoJKtPWGOLC9mHeZx4AaABAg",
+  "7": "Ugwvb-4ywR2GN5xGgEx4AaABAg",
+  "8": "Ugzm7MqiVHYoreQzrBx4AaABAg",
+  "9": "UgxuTdLGvEbkcI4Dip54AaABAg",
+  "10": "Ugz_6okV3WcwwDcLq594AaABAg",
+  "11": "Ugxpq2er2f5ke7r7xIh4AaABAg",
+  "12": "UgxyiOUN8HohlJ7nRIV4AaABAg",
+  "13": "UgxhyZauhleTJG3YeCJ4AaABAg",
+  "14": "UgzMpyIffdbiLXYbykJ4AaABAg",
+  "15": "UgynL6o0AwLTofKw_MB4AaABAg",
+  "16": "Ugxz7iTwvxrkAV8aTtR4AaABAg",
+  "17": "Ugw0OviA0LtiC1NWGG54AaABAg",
+  "18": "UgwksCy35XowoU-THaJ4AaABAg",
+  "19": "UgwnETm9Qro7JPcYXXd4AaABAg",
+  "20": "Ugxoo_-bn4K7LVtQfzB4AaABAg",
+  "21": "Ugz79hZ1kn7TM1O61fZ4AaABAg",
+  "22": "UgwhvY9lR9F7s3G6bZx4AaABAg",
+  "23": "UgxzIXtZqQiTtfF4MoV4AaABAg",
+  "24": "UgyY7UINMBia0ynjiFx4AaABAg",
+  "25": "UgzdCqPpO8a8JNHCmAp4AaABAg",
+  "26": "UgzsVUIbdYxCBQGM0Xl4AaABAg",
+  "27": "Ugy0YLxUZzuZeCJTqoh4AaABAg",
+  "28": "UgwxBOHBlBLbSmZy-u94AaABAg",
+  "29": "Ugwn5UoVGUEi4zqHS3x4AaABAg",
+  "30": "UgzN9YcaORq1Lne3aVJ4AaABAg",
+  "31": "Ugzqu8oINGrma7R0pWh4AaABAg",
+  "32": "UgxsFVIK8G-LwUG-sI54AaABAg",
+  "33": "Ugz-ktqEnHNhmbq5SBh4AaABAg",
+  "34": "UgxYTnfJa5tAjP820bx4AaABAg",
+  "35": "UgymGr1geXxzamCAbuJ4AaABAg",
+  "36": "UgyX_aEzXC0Ub_0UD3l4AaABAg",
+  "37": "UgyKJ3Mg0UN3u0UU3tJ4AaABAg",
+  "38": "UgwZUHgijZBlpZLHImN4AaABAg",
+  "39": "UgzE6SdvfswbGuczeqJ4AaABAg",
+  "40": "UgyHOgkism8-YprUYBN4AaABAg",
+  "41": "UgyKn2AWvtPVjHX1QUF4AaABAg"
+ },
+ "playlists": {
+  "all_in_order": "PLY_QE-2Q_8yg",
+  "stone_age": "PLElYDiVyyvK4",
+  "indus_valley": "PLFlbodZrLE1I",
+  "vedic": "PLOsTTDj2b8HI",
+  "vedic_note": "PLOsTTDj2b8HI = \"Vedic Age & Mahajanapadas | वैदिक युग | UPSC Ancient History\" (created 13 Dec 2026, Eps 16-23)",
+  "mauryas_guptas": "PLQvZRoGBGAx0",
+  "mauryas_guptas_note": "PLQvZRoGBGAx0 = \"Mauryas to Guptas | मौर्य से गुप्त तक | UPSC Ancient History\" (created 24 Dec 2026, from Ep28)"
+ },
+ "canva_thumbnail_alt_designs": {
+  "5": "DAHdGhqpiYU",
+  "8": "DAHdPiUxCdk",
+  "9": "DAHdSteIjDE",
+  "10": "DAHdVoT78f8",
+  "11": "DAHdYgm_Fps",
+  "12": "DAHdbvtUtCE"
+ },
+ "replied_comments": [],
+ "last_run": {
+  "slot": "09:30 IST 1 Jan 2027",
+  "result": "Built and published Ep41 Samudragupta's Campaigns (nY0e7t0CaJU, 6:58) + 2-min mini-episode reel (QmMDk6urXi8, 2:14) together via Zapier at 09:30. Thumbnail, localizations, quiz comment, reel link, playlists done. No new viewer comments, 0 replies. Research limited: web page fetches (Wikipedia, Britannica, NCERT PDF) timed out waiting for approval; script kept to standard textbook facts, see episodes/ep41/sources.md. Next run (21:30 IST 1 Jan) builds Ep42 Chandragupta II Vikramaditya and Fa-Hien.",
+  "upload_route": "Zapier (both)"
+ },
+ "in_progress": {},
+ "upload_routes": {
+  "6": "episode via vidIQ (Zapier throttled), Short via Zapier",
+  "7": "episode, question Short and fact Short all via Zapier (connection 02ae6a33)",
+  "8": "episode and question Short via vidIQ (Zapier upload_video throttled 3 times, 21:03-21:30 IST); thumbnail, Hindi localization, quiz comment, Short link and playlists via Zapier API requests",
+  "9": "episode and question Short via Zapier upload_video (connection 02ae6a33); thumbnail, Hindi localization, quiz comment, Short link, playlists via Zapier API requests",
+  "10": "episode and question Short via vidIQ (Zapier upload_video throttled 3 times, 21:00-21:30 IST); thumbnail, Hindi localization, quiz comment, Short link and playlists via Zapier API requests",
+  "11": "episode and question Short via Zapier upload_video (connection 02ae6a33); thumbnail, Hindi localization, quiz comment, Short link, playlists via Zapier API requests",
+  "12": "question Short via Zapier upload_video; episode via vidIQ (Zapier upload_video throttled twice, 21:29 and 21:39 IST); thumbnail, Hindi localization, quiz comment, Short link and playlists via Zapier API requests",
+  "13": "episode, question Short and fact Short all via Zapier upload_video (connection 02ae6a33); thumbnail, localizations (hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests",
+  "14": "episode and question Short via vidIQ (Zapier upload_video throttled: Short 20:59 and 21:09, episode 21:30 and 21:40 IST); thumbnail, localizations (hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests",
+  "15": "episode and question Short via Zapier upload_video (connection 02ae6a33); thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests",
+  "16": "episode and question Short via vidIQ (Zapier upload_video throttled: Short 21:00 and 21:10, episode 21:30 and 21:40 IST); thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests",
+  "17": "episode and question Short via vidIQ (Zapier upload_video throttled: Short 21:00 and 21:10, episode 21:30 and 21:40 IST); thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests",
+  "18": "episode and question Short via Zapier upload_video (connection 02ae6a33), both first try; thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests",
+  "19": "question Short via Zapier upload_video (21:01 IST, first try); episode via vidIQ (Zapier upload_video throttled twice, 21:30 and 21:40 IST); thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests",
+  "20": "episode, question Short and fact Short 3 all via Zapier upload_video (connection 02ae6a33), first try; thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests",
+  "21": "question Short (09:00 IST) and episode (09:30 IST) via Zapier upload_video (connection 02ae6a33), first try; thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests",
+  "22": "question Short (20:58 IST) via Zapier upload_video (connection 02ae6a33), first try; episode: Zapier upload_video throttled at 21:30 and again at 21:41 IST, so published via vidIQ (upload 3d494787…, post ddd9e10d…) at 21:41 IST; thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests",
+  "23": "episode and question Short via Zapier upload_video (connection 02ae6a33); thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link and playlists via Zapier API requests",
+  "24": "Zapier upload_video returned 429/throttled for the Short (09:00 and 09:10 IST) and the episode (09:30 and 09:40 IST), so both published via vidIQ: Short post 7f64f08e (09:10 IST), episode post ad53c7e4 (09:41 IST). Thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link and playlists via Zapier API requests.",
+  "25": "Zapier upload_video throttled for the Short (20:59 and 21:09 IST) and the episode (21:30 and 21:40 IST), so both published via vidIQ: Short post a3a98204 (21:10 IST), episode post 277e3cbd (21:41 IST). Thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link and playlists via Zapier API requests.",
+  "26": "question Short via vidIQ 09:14 IST (Zapier 429 at 09:03 and 09:13); episode via vidIQ 13:33 IST, late (Zapier 429 at 09:30, 09:40, 09:50, throttled 13:32; vidIQ daily limit of 3 reached until 13:30 IST); thumbnail, localizations (hi, ta, te, bn, mr), quiz comment, Short link and playlists via Zapier API requests",
+  "27": "episode and question Short via vidIQ (Zapier upload_video throttled 21:00, 21:11, 21:30, 21:40 IST); thumbnail, localizations (en/hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests",
+  "28": "question Short (21:09 IST) and episode (21:41 IST) via vidIQ saved drafts (Zapier upload_video throttled: Short 21:00 and 21:10, episode 21:30 and 21:40 IST); thumbnail (raw GitHub covers/ep28_cover.jpg, Adobe export), localizations (en/hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests",
+  "29": "question Short via vidIQ 09:12 IST (Zapier 429 at 09:00 and 09:10 IST; last vidIQ upload of the day). Episode: Zapier 429 at 09:30 and 09:40 IST, vidIQ daily limit, so published from vidIQ draft 3cca873f at 13:34 IST after the reset (late). Thumbnail (raw GitHub covers/ep29_cover.jpg, Adobe export), localizations (en/hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests.",
+  "30": "question Short via Zapier 21:00 IST (QNfAqXDG6Ao). Episode: Zapier upload_video throttled at 21:30 and 21:40 IST, published via vidIQ (draft 296d9bd9) at 21:41 IST. Thumbnail (raw GitHub covers/ep30_cover.jpg), localizations (en/hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests.",
+  "31": "question Short via vidIQ 09:11 IST (Zapier 429 at 09:00 and 09:10 IST; last vidIQ upload of the day). Episode: Zapier 429 at 09:30 and 09:40 IST, vidIQ daily limit, so published from vidIQ draft aa8ef5f0 at 13:34 IST after the reset (late; first vidIQ attempt hit a YouTube rateLimitExceeded and vidIQ retried). Thumbnail (raw GitHub covers/ep31_cover.jpg, Adobe export), localizations (en/hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests. Fact Short 5 via Zapier upload_video 13:42 IST.",
+  "32": "question Short via vidIQ 21:09 IST (Zapier throttled 20:56, then a 500 'outcome unknown' at 21:06; channel checked, no duplicate) — post cefb7526. Episode: Zapier throttled at 21:30 and 21:40 IST, published via vidIQ (post 708817fb) at 21:41 IST; last vidIQ upload until 27 Dec 13:30 IST. Thumbnail (raw GitHub covers/ep32_cover.jpg, Adobe export), snippet + localizations (hi/ta/te/bn/mr; en = default snippet), quiz comment, Short link and playlists via Zapier API requests.",
+  "33": "Short via vidIQ (post 7eafda80, 21:08 IST) and episode via vidIQ (post 57e56de4, live 21:37 IST): Zapier upload_video throttled at 20:57, 21:07 (Short) and 21:30 IST (episode); after the morning's three Zapier 429s, switched to vidIQ without the second 10-min wait to keep the slot. Thumbnail (raw GitHub covers/ep33_cover.jpg, Adobe export), snippet + localizations (hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests.",
+  "34": "question Short via vidIQ 09:11 IST (post 00deeb20; Zapier 429 at 09:00 and 09:10 IST). Episode: Zapier 429 at 09:30 and 09:40 IST; vidIQ daily limit, so published from vidIQ draft ed960f15 after the reset, live ~13:40 IST (vidIQ retried after a YouTube rateLimitExceeded). Thumbnail (raw GitHub covers/ep34_cover.jpg, Adobe export), snippet + localizations (hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests.",
+  "35": "question Short via vidIQ 21:07 IST (post eb35f266; Zapier 429 at 20:56 and throttled 21:06). Episode: Zapier throttled at 21:30 IST; to keep the slot switched to vidIQ without the second 10-min wait (as Ep33), post 191a10c8, live 21:36 IST. vidIQ daily uploads now 3/3 used until 29 Dec 13:30 IST. Thumbnail (raw GitHub covers/ep35_cover.jpg, Adobe export), snippet + localizations (hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests.",
+  "36": "question Short via Zapier upload_video at 13:34 IST (Zapier 429 at 09:00, 09:10, 09:30, 09:40 IST; vidIQ daily limit until 13:30 IST). Episode: Zapier throttled again at 13:35 and ~14:05 IST; vidIQ post 374fb8e2 (first attempt failed with YouTube rate limiting after 6 tries, retried with allowDeferral) live ~14:15 IST. Thumbnail (raw GitHub covers/ep36_cover.jpg, Adobe export), snippet + localizations (hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests.",
+  "37": "Episode NFC7kvQO3zQ and reel sUtbmwCtAUw via Zapier upload_video at 09:30 IST 30 Dec (first try, no throttle). Thumbnail (raw GitHub covers/ep37_cover.jpg, Adobe export), snippet + localizations (hi/ta/te/bn/mr, localize/ep37.json), quiz comment, reel link in description and playlists via Zapier API requests. vidIQ drafts ed6999e7 (episode) and 7430543f (reel) left UNPUBLISHED and no longer needed: never publish them (would duplicate).",
+  "38": "Episode + reel via Zapier upload_video at 21:30 IST (no throttling); thumbnail (raw GitHub covers/ep38_cover.jpg, Adobe Express export), snippet + localizations (hi/ta/te/bn/mr), quiz comment, reel link and playlists via Zapier API requests.",
+  "39": "Episode + reel via Zapier upload_video at 09:30 IST (no throttling; first episode try refused \"invalid video keywords\" = tags over 500 chars, retried with fewer tags). Thumbnail (raw GitHub covers/ep39_cover.jpg, Adobe export), snippet + localizations (hi/ta/te/bn/mr, localize/ep39.json), quiz comment, reel link and playlists via Zapier API requests.",
+  "40": "Episode 0uTSYnJDxmE + reel lAnfeYpOsXs via Zapier upload_video at 21:30 IST (first try, no throttling). Thumbnail (raw GitHub covers/ep40_cover.jpg, Adobe Express export), snippet + localizations (hi/ta/te/bn/mr, localize/ep40.json; reel link added), quiz comment, playlists via Zapier API requests.",
+  "41": "Episode nY0e7t0CaJU + reel QmMDk6urXi8 via Zapier upload_video at 09:30 IST (first try, no throttling). Thumbnail (raw GitHub covers/ep41_cover.jpg, Adobe Express export), snippet + localizations (hi/ta/te/bn/mr, localize/ep41.json; reel link added), quiz comment, playlists via Zapier API requests."
+ },
+ "playlist_additions": {
+  "7": [
+   "all_in_order",
+   "stone_age"
   ],
-  "canva_thumbnail_designs": {
-    "1": "DAHbo61inNM",
-    "2": "DAHb0nfXxpk",
-    "3": "DAHc-JXTHzk",
-    "4": "DAHdDT6P7Ao",
-    "5": "DAHdGjfaXbc",
-    "6": "DAHdPd3U7rs",
-    "7": "DAHdPY7mKxA",
-    "8": "DAHdPkZGBCY",
-    "9": "DAHdSs1ZXX8",
-    "10": "DAHdVheRrhc",
-    "11": "DAHdYloieRM",
-    "12": "DAHdbo-F0rY"
-  },
-  "quiz_comments": {
-    "3": "UgxSj1ur9PxANPcbMUN4AaABAg",
-    "4": "UgweYWVswB4-voSiRIF4AaABAg",
-    "5": "UgzPurbIzJZFDZBWvBF4AaABAg",
-    "6": "UgzoJKtPWGOLC9mHeZx4AaABAg",
-    "7": "Ugwvb-4ywR2GN5xGgEx4AaABAg",
-    "8": "Ugzm7MqiVHYoreQzrBx4AaABAg",
-    "9": "UgxuTdLGvEbkcI4Dip54AaABAg",
-    "10": "Ugz_6okV3WcwwDcLq594AaABAg",
-    "11": "Ugxpq2er2f5ke7r7xIh4AaABAg",
-    "12": "UgxyiOUN8HohlJ7nRIV4AaABAg",
-    "13": "UgxhyZauhleTJG3YeCJ4AaABAg",
-    "14": "UgzMpyIffdbiLXYbykJ4AaABAg",
-    "15": "UgynL6o0AwLTofKw_MB4AaABAg",
-    "16": "Ugxz7iTwvxrkAV8aTtR4AaABAg",
-    "17": "Ugw0OviA0LtiC1NWGG54AaABAg",
-    "18": "UgwksCy35XowoU-THaJ4AaABAg",
-    "19": "UgwnETm9Qro7JPcYXXd4AaABAg",
-    "20": "Ugxoo_-bn4K7LVtQfzB4AaABAg",
-    "21": "Ugz79hZ1kn7TM1O61fZ4AaABAg",
-    "22": "UgwhvY9lR9F7s3G6bZx4AaABAg",
-    "23": "UgxzIXtZqQiTtfF4MoV4AaABAg",
-    "24": "UgyY7UINMBia0ynjiFx4AaABAg",
-    "25": "UgzdCqPpO8a8JNHCmAp4AaABAg",
-    "26": "UgzsVUIbdYxCBQGM0Xl4AaABAg",
-    "27": "Ugy0YLxUZzuZeCJTqoh4AaABAg",
-    "28": "UgwxBOHBlBLbSmZy-u94AaABAg",
-    "29": "Ugwn5UoVGUEi4zqHS3x4AaABAg",
-    "30": "UgzN9YcaORq1Lne3aVJ4AaABAg",
-    "31": "Ugzqu8oINGrma7R0pWh4AaABAg",
-    "32": "UgxsFVIK8G-LwUG-sI54AaABAg",
-    "33": "Ugz-ktqEnHNhmbq5SBh4AaABAg",
-    "34": "UgxYTnfJa5tAjP820bx4AaABAg",
-    "35": "UgymGr1geXxzamCAbuJ4AaABAg",
-    "36": "UgyX_aEzXC0Ub_0UD3l4AaABAg",
-    "37": "UgyKJ3Mg0UN3u0UU3tJ4AaABAg",
-    "38": "UgwZUHgijZBlpZLHImN4AaABAg",
-    "39": "UgzE6SdvfswbGuczeqJ4AaABAg",
-    "40": "UgyHOgkism8-YprUYBN4AaABAg"
-  },
-  "playlists": {
-    "all_in_order": "PLY_QE-2Q_8yg",
-    "stone_age": "PLElYDiVyyvK4",
-    "indus_valley": "PLFlbodZrLE1I",
-    "vedic": "PLOsTTDj2b8HI",
-    "vedic_note": "PLOsTTDj2b8HI = \"Vedic Age & Mahajanapadas | वैदिक युग | UPSC Ancient History\" (created 13 Dec 2026, Eps 16-23)",
-    "mauryas_guptas": "PLQvZRoGBGAx0",
-    "mauryas_guptas_note": "PLQvZRoGBGAx0 = \"Mauryas to Guptas | मौर्य से गुप्त तक | UPSC Ancient History\" (created 24 Dec 2026, from Ep28)"
-  },
-  "canva_thumbnail_alt_designs": {
-    "5": "DAHdGhqpiYU",
-    "8": "DAHdPiUxCdk",
-    "9": "DAHdSteIjDE",
-    "10": "DAHdVoT78f8",
-    "11": "DAHdYgm_Fps",
-    "12": "DAHdbvtUtCE"
-  },
-  "replied_comments": [],
-  "last_run": {
-    "slot": "21:30 IST 31 Dec 2026",
-    "result": "Built and published Ep40 Rise of the Guptas: Chandragupta I (0uTSYnJDxmE, 6:57) + 2-min mini-episode reel (lAnfeYpOsXs, 2:10) together via Zapier at 21:30. Thumbnail, localizations, quiz comment, reel link, playlists done. No new viewer comments, 0 replies. Research limited: web reader could only open NIOS Lesson 7 and World History Encyclopedia (Wikipedia/Britannica/NCERT fetches not approved while unattended). Next run (09:30 IST 1 Jan) builds Ep41 Samudragupta's campaigns.",
-    "upload_route": "Zapier (both)"
-  },
-  "in_progress": {},
-  "upload_routes": {
-    "6": "episode via vidIQ (Zapier throttled), Short via Zapier",
-    "7": "episode, question Short and fact Short all via Zapier (connection 02ae6a33)",
-    "8": "episode and question Short via vidIQ (Zapier upload_video throttled 3 times, 21:03-21:30 IST); thumbnail, Hindi localization, quiz comment, Short link and playlists via Zapier API requests",
-    "9": "episode and question Short via Zapier upload_video (connection 02ae6a33); thumbnail, Hindi localization, quiz comment, Short link, playlists via Zapier API requests",
-    "10": "episode and question Short via vidIQ (Zapier upload_video throttled 3 times, 21:00-21:30 IST); thumbnail, Hindi localization, quiz comment, Short link and playlists via Zapier API requests",
-    "11": "episode and question Short via Zapier upload_video (connection 02ae6a33); thumbnail, Hindi localization, quiz comment, Short link, playlists via Zapier API requests",
-    "12": "question Short via Zapier upload_video; episode via vidIQ (Zapier upload_video throttled twice, 21:29 and 21:39 IST); thumbnail, Hindi localization, quiz comment, Short link and playlists via Zapier API requests",
-    "13": "episode, question Short and fact Short all via Zapier upload_video (connection 02ae6a33); thumbnail, localizations (hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests",
-    "14": "episode and question Short via vidIQ (Zapier upload_video throttled: Short 20:59 and 21:09, episode 21:30 and 21:40 IST); thumbnail, localizations (hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests",
-    "15": "episode and question Short via Zapier upload_video (connection 02ae6a33); thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests",
-    "16": "episode and question Short via vidIQ (Zapier upload_video throttled: Short 21:00 and 21:10, episode 21:30 and 21:40 IST); thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests",
-    "17": "episode and question Short via vidIQ (Zapier upload_video throttled: Short 21:00 and 21:10, episode 21:30 and 21:40 IST); thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests",
-    "18": "episode and question Short via Zapier upload_video (connection 02ae6a33), both first try; thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests",
-    "19": "question Short via Zapier upload_video (21:01 IST, first try); episode via vidIQ (Zapier upload_video throttled twice, 21:30 and 21:40 IST); thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests",
-    "20": "episode, question Short and fact Short 3 all via Zapier upload_video (connection 02ae6a33), first try; thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests",
-    "21": "question Short (09:00 IST) and episode (09:30 IST) via Zapier upload_video (connection 02ae6a33), first try; thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests",
-    "22": "question Short (20:58 IST) via Zapier upload_video (connection 02ae6a33), first try; episode: Zapier upload_video throttled at 21:30 and again at 21:41 IST, so published via vidIQ (upload 3d494787…, post ddd9e10d…) at 21:41 IST; thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link, playlists via Zapier API requests",
-    "23": "episode and question Short via Zapier upload_video (connection 02ae6a33); thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link and playlists via Zapier API requests",
-    "24": "Zapier upload_video returned 429/throttled for the Short (09:00 and 09:10 IST) and the episode (09:30 and 09:40 IST), so both published via vidIQ: Short post 7f64f08e (09:10 IST), episode post ad53c7e4 (09:41 IST). Thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link and playlists via Zapier API requests.",
-    "25": "Zapier upload_video throttled for the Short (20:59 and 21:09 IST) and the episode (21:30 and 21:40 IST), so both published via vidIQ: Short post a3a98204 (21:10 IST), episode post 277e3cbd (21:41 IST). Thumbnail, localizations (en, hi, ta, te, bn, mr), quiz comment, Short link and playlists via Zapier API requests.",
-    "26": "question Short via vidIQ 09:14 IST (Zapier 429 at 09:03 and 09:13); episode via vidIQ 13:33 IST, late (Zapier 429 at 09:30, 09:40, 09:50, throttled 13:32; vidIQ daily limit of 3 reached until 13:30 IST); thumbnail, localizations (hi, ta, te, bn, mr), quiz comment, Short link and playlists via Zapier API requests",
-    "27": "episode and question Short via vidIQ (Zapier upload_video throttled 21:00, 21:11, 21:30, 21:40 IST); thumbnail, localizations (en/hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests",
-    "28": "question Short (21:09 IST) and episode (21:41 IST) via vidIQ saved drafts (Zapier upload_video throttled: Short 21:00 and 21:10, episode 21:30 and 21:40 IST); thumbnail (raw GitHub covers/ep28_cover.jpg, Adobe export), localizations (en/hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests",
-    "29": "question Short via vidIQ 09:12 IST (Zapier 429 at 09:00 and 09:10 IST; last vidIQ upload of the day). Episode: Zapier 429 at 09:30 and 09:40 IST, vidIQ daily limit, so published from vidIQ draft 3cca873f at 13:34 IST after the reset (late). Thumbnail (raw GitHub covers/ep29_cover.jpg, Adobe export), localizations (en/hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests.",
-    "30": "question Short via Zapier 21:00 IST (QNfAqXDG6Ao). Episode: Zapier upload_video throttled at 21:30 and 21:40 IST, published via vidIQ (draft 296d9bd9) at 21:41 IST. Thumbnail (raw GitHub covers/ep30_cover.jpg), localizations (en/hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests.",
-    "31": "question Short via vidIQ 09:11 IST (Zapier 429 at 09:00 and 09:10 IST; last vidIQ upload of the day). Episode: Zapier 429 at 09:30 and 09:40 IST, vidIQ daily limit, so published from vidIQ draft aa8ef5f0 at 13:34 IST after the reset (late; first vidIQ attempt hit a YouTube rateLimitExceeded and vidIQ retried). Thumbnail (raw GitHub covers/ep31_cover.jpg, Adobe export), localizations (en/hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests. Fact Short 5 via Zapier upload_video 13:42 IST.",
-    "32": "question Short via vidIQ 21:09 IST (Zapier throttled 20:56, then a 500 'outcome unknown' at 21:06; channel checked, no duplicate) — post cefb7526. Episode: Zapier throttled at 21:30 and 21:40 IST, published via vidIQ (post 708817fb) at 21:41 IST; last vidIQ upload until 27 Dec 13:30 IST. Thumbnail (raw GitHub covers/ep32_cover.jpg, Adobe export), snippet + localizations (hi/ta/te/bn/mr; en = default snippet), quiz comment, Short link and playlists via Zapier API requests.",
-    "33": "Short via vidIQ (post 7eafda80, 21:08 IST) and episode via vidIQ (post 57e56de4, live 21:37 IST): Zapier upload_video throttled at 20:57, 21:07 (Short) and 21:30 IST (episode); after the morning's three Zapier 429s, switched to vidIQ without the second 10-min wait to keep the slot. Thumbnail (raw GitHub covers/ep33_cover.jpg, Adobe export), snippet + localizations (hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests.",
-    "34": "question Short via vidIQ 09:11 IST (post 00deeb20; Zapier 429 at 09:00 and 09:10 IST). Episode: Zapier 429 at 09:30 and 09:40 IST; vidIQ daily limit, so published from vidIQ draft ed960f15 after the reset, live ~13:40 IST (vidIQ retried after a YouTube rateLimitExceeded). Thumbnail (raw GitHub covers/ep34_cover.jpg, Adobe export), snippet + localizations (hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests.",
-    "35": "question Short via vidIQ 21:07 IST (post eb35f266; Zapier 429 at 20:56 and throttled 21:06). Episode: Zapier throttled at 21:30 IST; to keep the slot switched to vidIQ without the second 10-min wait (as Ep33), post 191a10c8, live 21:36 IST. vidIQ daily uploads now 3/3 used until 29 Dec 13:30 IST. Thumbnail (raw GitHub covers/ep35_cover.jpg, Adobe export), snippet + localizations (hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests.",
-    "36": "question Short via Zapier upload_video at 13:34 IST (Zapier 429 at 09:00, 09:10, 09:30, 09:40 IST; vidIQ daily limit until 13:30 IST). Episode: Zapier throttled again at 13:35 and ~14:05 IST; vidIQ post 374fb8e2 (first attempt failed with YouTube rate limiting after 6 tries, retried with allowDeferral) live ~14:15 IST. Thumbnail (raw GitHub covers/ep36_cover.jpg, Adobe export), snippet + localizations (hi/ta/te/bn/mr), quiz comment, Short link and playlists via Zapier API requests.",
-    "37": "Episode NFC7kvQO3zQ and reel sUtbmwCtAUw via Zapier upload_video at 09:30 IST 30 Dec (first try, no throttle). Thumbnail (raw GitHub covers/ep37_cover.jpg, Adobe export), snippet + localizations (hi/ta/te/bn/mr, localize/ep37.json), quiz comment, reel link in description and playlists via Zapier API requests. vidIQ drafts ed6999e7 (episode) and 7430543f (reel) left UNPUBLISHED and no longer needed: never publish them (would duplicate).",
-    "38": "Episode + reel via Zapier upload_video at 21:30 IST (no throttling); thumbnail (raw GitHub covers/ep38_cover.jpg, Adobe Express export), snippet + localizations (hi/ta/te/bn/mr), quiz comment, reel link and playlists via Zapier API requests.",
-    "39": "Episode + reel via Zapier upload_video at 09:30 IST (no throttling; first episode try refused \"invalid video keywords\" = tags over 500 chars, retried with fewer tags). Thumbnail (raw GitHub covers/ep39_cover.jpg, Adobe export), snippet + localizations (hi/ta/te/bn/mr, localize/ep39.json), quiz comment, reel link and playlists via Zapier API requests.",
-    "40": "Episode 0uTSYnJDxmE + reel lAnfeYpOsXs via Zapier upload_video at 21:30 IST (first try, no throttling). Thumbnail (raw GitHub covers/ep40_cover.jpg, Adobe Express export), snippet + localizations (hi/ta/te/bn/mr, localize/ep40.json; reel link added), quiz comment, playlists via Zapier API requests."
-  },
-  "playlist_additions": {
-    "7": [
-      "all_in_order",
-      "stone_age"
-    ],
-    "8": [
-      "all_in_order",
-      "stone_age"
-    ],
-    "9": [
-      "all_in_order",
-      "indus_valley"
-    ],
-    "10": [
-      "all_in_order",
-      "indus_valley"
-    ],
-    "11": [
-      "all_in_order",
-      "indus_valley"
-    ],
-    "12": [
-      "all_in_order",
-      "indus_valley"
-    ],
-    "13": [
-      "all_in_order",
-      "indus_valley"
-    ],
-    "14": [
-      "all_in_order",
-      "indus_valley"
-    ],
-    "15": [
-      "all_in_order",
-      "indus_valley"
-    ],
-    "16": [
-      "all_in_order",
-      "vedic"
-    ],
-    "17": [
-      "all_in_order",
-      "vedic"
-    ],
-    "18": [
-      "all_in_order",
-      "vedic"
-    ],
-    "19": [
-      "all_in_order",
-      "vedic"
-    ],
-    "20": [
-      "all_in_order",
-      "vedic"
-    ],
-    "21": [
-      "all_in_order",
-      "vedic"
-    ],
-    "22": [
-      "all_in_order",
-      "vedic"
-    ],
-    "23": [
-      "all_in_order",
-      "vedic"
-    ],
-    "24": [
-      "PLY_QE-2Q_8yg",
-      "PLOsTTDj2b8HI"
-    ],
-    "25": [
-      "PLY_QE-2Q_8yg",
-      "PLOsTTDj2b8HI"
-    ],
-    "26": [
-      "PLY_QE-2Q_8yg",
-      "PLOsTTDj2b8HI"
-    ],
-    "27": [
-      "PLY_QE-2Q_8yg",
-      "PLOsTTDj2b8HI"
-    ],
-    "28": [
-      "PLY_QE-2Q_8yg",
-      "PLQvZRoGBGAx0"
-    ],
-    "29": [
-      "PLY_QE-2Q_8yg (all in order, position 28)",
-      "PLQvZRoGBGAx0 (Mauryas to Guptas)"
-    ],
-    "30": [
-      "PLY_QE-2Q_8yg (all in order, position 29)",
-      "PLQvZRoGBGAx0 (Mauryas to Guptas, position 2)"
-    ],
-    "31": [
-      "PLY_QE-2Q_8yg (all in order, pos 30)",
-      "PLQvZRoGBGAx0 (Mauryas to Guptas, pos 3)"
-    ],
-    "32": [
-      "PLY_QE-2Q_8yg (all in order, pos 31)",
-      "PLQvZRoGBGAx0 (Mauryas to Guptas, pos 4)"
-    ],
-    "33": [
-      "PLY_QE-2Q_8yg (all in order, pos 32)",
-      "PLQvZRoGBGAx0 (Mauryas to Guptas, pos 5)"
-    ],
-    "34": [
-      "PLY_QE-2Q_8yg (all in order, pos 33)",
-      "PLQvZRoGBGAx0 (Mauryas to Guptas, pos 6)"
-    ],
-    "35": [
-      "PLY_QE-2Q_8yg (all in order)",
-      "PLQvZRoGBGAx0 (Mauryas to Guptas)"
-    ],
-    "36": [
-      "PLY_QE-2Q_8yg",
-      "PLQvZRoGBGAx0"
-    ],
-    "37": [
-      "PLY_QE-2Q_8yg (all in order, pos 36)",
-      "PLQvZRoGBGAx0 (Mauryas to Guptas, roadmap era of Ep37)"
-    ],
-    "38": [
-      "PLY_QE-2Q_8yg (all in order, pos 37)",
-      "PLQvZRoGBGAx0 (Mauryas to Guptas, pos 10)"
-    ],
-    "39": "PLY_QE-2Q_8yg (All Episodes in Order, pos 38) + PLQvZRoGBGAx0 (Mauryas to Guptas, pos 11)",
-    "40": "all_in_order PLY_QE-2Q_8yg (pos 39) + mauryas_guptas PLQvZRoGBGAx0 (pos 12)"
-  },
-  "thumbnail_template": "DAHdPY7mKxA",
-  "adobe_express_covers": {
-    "10": "urn:aaid:sc:AP:816b0e40-9c7e-4eb5-8cae-a679df2f77a9#p1 (AdobeStock 281849696)",
-    "11": "same doc p2 (AdobeStock 365761479)",
-    "12": "same doc p3 (AdobeStock 301744944)",
-    "13": "v2 (live, 12 Dec): urn:aaid:sc:AP:81888a60-4e19-4df3-a819-207e264f2c05 p1 main \"NO ONE CAN / READ THIS\" (https://to.adobe.com/RQy6zBHU), p2 alt \"CAN YOU / READ IT?\" (https://to.adobe.com/0COs1eMj). Art: Indus stamp-seal impression with script, The Met 49.40.1 (public domain), cropped, graded with Adobe image_apply_adjustments. v1 (replaced): urn:aaid:sc:AP:eabb2a89-... AdobeStock 1862401796 brick well.",
-    "14": "urn:aaid:sc:AP:ae76d588-20bd-43c0-baf1-da15120983e1 p1 main \"WHY THE INDUS / CITIES DIED\" (https://to.adobe.com/M94qL0b3), p2 alt \"WHAT KILLED / THESE CITIES?\" (https://to.adobe.com/DBkqyMo1). Art: AdobeStock 281849319 (Mohenjo-daro, free). Graded version (covers/art_ep14_AdobeStock_281849319_graded.jpg, Adobe image_apply_adjustments) failed to import into Express (image came through blank), so the ungraded cover is live.",
-    "15": "urn:aaid:sc:AP:0fac6983-6c0f-4ba1-aa07-7f6121a98077 p1 main \"THE WHOLE / INDUS STORY\" (https://to.adobe.com/VqAX7F15), p2 alt \"HOW MUCH DO / YOU KNOW?\" (https://to.adobe.com/vTiBLQtK). Art: AdobeStock 281683590 (Harappa site, free). Warm overlay 0.42. (First ungraded export urn:aaid:sc:AP:eedb25df-... not used.)",
-    "16": "urn:aaid:sc:AP:2b78d91a-bda1-4e1c-a515-2478b1560521 p1 main \"WHO WERE THE / VEDIC PEOPLE?\" (https://to.adobe.com/ZG0stExR), p2 alt \"INVASION OR / MIGRATION?\" (https://to.adobe.com/cqL4380X). Art: AdobeStock 572871895 (yajna fire, free), offset right, warm overlay 0.22.",
-    "17": "urn:aaid:sc:AP:26ad9e56-a288-4cd2-b3bd-d230471adab0 p1 main \"10 KINGS / VS 1 KING\" (https://to.adobe.com/0H4I6Ez0), p2 alt \"THE RIVER / DECIDED IT\" (https://to.adobe.com/apiWUEfN). Art: AdobeStock 162592506 (free), ungraded with warm overlay 0.45 + top fade (Adobe image_apply_adjustments failed: session token expiring; an ffmpeg-graded copy uploaded via GitHub URL came through blank in Express, urn:aaid:sc:AP:3be78383-... not used).",
-    "18": "urn:aaid:sc:AP:7680e42f-4731-4063-b61f-3efa14581c99 p1 main \"IRON AGE / KINGS\" (https://to.adobe.com/QXAS97R4), p2 alt \"TRIBES TO / KINGDOMS\" (https://to.adobe.com/hhS0pdYM). Art: AdobeStock 373227696 (hammer on glowing iron, free), ungraded, warm overlay 0.12. Stock presigned URL in the HTML imports fine (use it, not a GitHub URL).",
-    "19": "urn:aaid:sc:AP:ff813177-0f32-45bd-b3a4-091289f82192 p1 main \"WHAT COMES / AFTER DEATH?\" (https://to.adobe.com/sqXfxa2l), p2 alt \"WHO / AM I?\" (https://to.adobe.com/yEQqMJUg). Art: AdobeStock 244000485 (sadhu in saffron by the Ganga, Varanasi, free), ungraded, scaled 2050px wide at top -520, warm overlay 0.42.",
-    "20": "urn:aaid:sc:AP:c7a91577-348e-48f8-8d3d-01c335899d73 p1 main \"16 STATES, / 1 WINNER\" (https://to.adobe.com/ILDRRxbA), p2 alt \"ONE MAP, / 16 RIVALS\" (https://to.adobe.com/nVr2s3oJ). Art: AdobeStock 483253599, ungraded, 1680px wide at left 215 top -285 (right-hand figure cropped out), warm overlay rgba(140,66,0,0.30).",
-    "21": "urn:aaid:sc:AP:64cfa256-825b-4dc4-95e4-7dfeb8bbc4b2 p1 main \"FATHER VS / SON\" (https://to.adobe.com/FqMvB6tm), p2 alt \"HOW MAGADHA / WON\" (https://to.adobe.com/JNtZ4w4n). Art: AdobeStock 323352277 (Nalanda Mahavihara ruins, free), ungraded, 1300px wide at left 330 top -150, warm overlay rgba(140,66,0,0.38).",
-    "22": "urn:aaid:sc:AP:264f2cb4-3ac2-47b1-a9c8-52650ee3ac97 p1 main \"HE LEFT / EVERYTHING\" (https://to.adobe.com/XenWgiEV), p2 alt \"WHO WAS / THE BUDDHA?\" (https://to.adobe.com/QrOJwyTx). Art: AdobeStock 581180001 (meditating Buddha statue, free), ungraded, 1150px wide at left 420 top -40, warm overlay rgba(140,66,0,0.34).",
-    "23": "urn:aaid:sc:AP:c881cbef-26e7-400c-a46a-c050246418a6 p1 main \"THE GREAT / HERO\" (https://to.adobe.com/e9GuMYCg), p2 alt \"WHO WAS / MAHAVIRA?\" (https://to.adobe.com/KLhknJWz). Art: AdobeStock 829438437 (Badami Jain cave carvings, free), 1350px wide at left 150 top -20, warm overlay rgba(110,50,0,0.22). (AdobeStock 402580162 Ranakpur also licensed free but not used: tourist in frame.)",
-    "24": "urn:aaid:sc:AP:b9d365e4-d684-423f-bf36-2c01f6be1c7e p1 main \"THE BARBER / KING?\" (https://to.adobe.com/jjVkzAVM), p2 alt \"TOO BIG FOR / ALEXANDER?\" (https://to.adobe.com/Hbcx8UbJ). Art: AdobeStock 139081963 (treasure chest, coins and lantern on dark cloth, free), 1130px wide at left 300 top -20, warm overlay rgba(110,50,0,0.18).",
-    "25": "urn:aaid:sc:AP:0b1f80f7-37ca-4c6d-a169-596247a820b1 p1 main \"INDIA PAID / IN GOLD\" (Hindi: जब भारत ने फ़ारस को सोना दिया), p2 alt \"PERSIA RULED / INDIA?\" (Hindi: भारत में फ़ारस का राज?). JPGs committed as covers/ep25_cover.jpg and covers/ep25_cover_alt.jpg (download_design gave S3 links, no to.adobe.com short link this time). Art: AdobeStock 355736329 (Gate of All Nations, Persepolis, silhouetted at sunset, free), 1260px wide at left 240 top -120, warm overlay rgba(120,55,0,0.26).",
-    "26": "urn:aaid:sc:AP:d851a872-38d3-4b13-8617-c3be69daacf7 p1 main \"PORUS VS / ALEXANDER\" (Hindi: पोरस बनाम सिकंदर), p2 alt \"TREAT ME / LIKE A KING\" (Hindi: झेलम का महायुद्ध). JPGs committed as covers/ep26_cover.jpg and covers/ep26_cover_alt.jpg (download_design gave S3 links). Art: AdobeStock 255547406 (mahout on elephant silhouetted at sunset, free), 1200px wide at left 330 top -110, warm overlay rgba(30,10,0,0.30).",
-    "27": "urn:aaid:sc:AP:e38f98fb-8238-4c62-a473-69d7ec0489f6 p1 main \"VEDAS TO / MAGADHA\" (Hindi: वेदों से मगध तक), p2 alt \"16 STATES, / ONE WINNER\" (Hindi: 16 महाजनपद, एक विजेता). JPGs committed as covers/ep27_cover.jpg and covers/ep27_cover_alt.jpg (download_design gave S3 links; thumbnail set from the raw GitHub copy of the Adobe export). Art: AdobeStock 880850122, 1350px wide at left 300 top -110, warm overlay rgba(40,16,0,0.18).",
-    "28": "urn:aaid:sc:AP:b9de5cef-a630-4b0b-8c67-0538b5fc28da p1 main \"CHANAKYA'S / MASTER MOVE\" (Hindi: चाणक्य की चाल), p2 alt \"THE KING / MAKER\" (Hindi: नंदों का अंत). JPGs covers/ep28_cover.jpg, covers/ep28_cover_alt.jpg. Art: AdobeStock 396072931 (golden chess king, free) at left 650 top 100 width 1622, seam gradient; CSS transform (mirror) is dropped by the Express importer and raw.githubusercontent images do not import.",
-    "29": "urn:aaid:sc:AP:cad473bc-b456-444d-bd98-3b0a0e6ec0af p1 main \"500 ELEPHANTS / FOR A FRONTIER\" (Hindi: 500 हाथी, एक संधि), p2 alt \"A GREEK IN / PATALIPUTRA\" (Hindi: मेगस्थनीज़ की इंडिका). JPGs covers/ep29_cover.jpg, covers/ep29_cover_alt.jpg. Art: AdobeStock 314116312 (Spartan/Greek bronze helmet on grunge background, free) at left 560 top -70 width 1400 with seam gradient, warm overlay rgba(90,42,4,0.30). A data-processed copy uploaded to CC (at.adobe.com link) did NOT import; the Stock S3 URL did.",
-    "30": "urn:aaid:sc:AP:137ac185-a552-4a5a-a7d9-0db4ba864eea p1 main \"FORGOTTEN / EMPEROR\" (Hindi: भूला हुआ मौर्य सम्राट), p2 alt \"SLAYER OF / ENEMIES\" (Hindi: अमित्रघात बिन्दुसार). JPGs covers/ep30_cover.jpg, covers/ep30_cover_alt.jpg. Express link: https://new.express.adobe.com/id/urn:aaid:sc:AP:137ac185-a552-4a5a-a7d9-0db4ba864eea . HTML hosted via Adobe CC upload (asset_initialize/finalize -> at.adobe.com URL) because base64 HTML could not be passed inline.",
-    "31": "urn:aaid:sc:AP:8db48177-1f9c-4346-a026-140a70a05cd8 p1 main \"THE WAR HE / REGRETTED\" (Hindi: कलिंग का पछतावा), p2 alt \"100,000 / DEAD\" (Hindi: एक लाख मौतें, एक पछतावा). JPGs covers/ep31_cover.jpg, covers/ep31_cover_alt.jpg. Express link: https://new.express.adobe.com/id/urn:aaid:sc:AP:8db48177-1f9c-4346-a026-140a70a05cd8 . Art: AdobeStock 1899888938 (Ashokan pillar replica at Dhauli, free), sky darkened and amber-graded locally, embedded as base64; HTML hosted via Adobe CC upload.",
-    "32": "urn:aaid:sc:AP:059ec46a-56c6-4c1c-be99-4a24acb95fc5 p1 main \"WHAT WAS / DHAMMA?\" (Hindi: अशोक का धम्म क्या था?), p2 alt \"HIS RULES / IN STONE\" (Hindi: पत्थर पर लिखे शिलालेख). JPGs covers/ep32_cover.jpg, covers/ep32_cover_alt.jpg. Express link: https://new.express.adobe.com/id/urn:aaid:sc:AP:059ec46a-56c6-4c1c-be99-4a24acb95fc5 . Art: public-domain Sarnath Lion Capital photo (Sarnath Museum catalogue, Wikimedia Commons), masked and amber-graded locally (covers/art_ep32_lioncap_graded.jpg); no Adobe Stock photo licensed (free Stock results were a lion-pillar replica too close to Ep31's cover, or wrong period). HTML hosted via Adobe CC upload.",
-    "33": "urn:aaid:sc:AP:da23fa51-ce1c-4420-ad26-99940097b914 p1 main \"WHO ENDED / THE MAURYAS?\" (Hindi: मौर्य साम्राज्य का अंत), p2 alt \"MURDER AT / THE PARADE\" (Hindi: परेड में राजा की हत्या). JPGs covers/ep33_cover.jpg, covers/ep33_cover_alt.jpg. Express link: https://new.express.adobe.com/id/urn:aaid:sc:AP:da23fa51-ce1c-4420-ad26-99940097b914 . Art: AdobeStock 364035296 (Great Sanchi Stupa, free licence), sky darkened and amber-graded locally (covers/art_ep33_sanchi_graded.jpg), embedded as base64; HTML hosted via Adobe CC upload.",
-    "34": "urn:aaid:sc:AP:fcc5aaea-7fce-46e4-af08-3f7b68eff211 p1 main \"GREEK KING, / BUDDHIST?\" (Hindi: यूनानी राजा मिनांडर (मिलिंद)), p2 alt \"INDIA’S / GREEK KINGS\" (Hindi: हिंद-यूनानी और मिनांडर). JPGs covers/ep34_cover.jpg, covers/ep34_cover_alt.jpg. Express link: https://new.express.adobe.com/id/urn:aaid:sc:AP:fcc5aaea-7fce-46e4-af08-3f7b68eff211 . Art: public-domain British Museum Menander I coin photo (Wikimedia Commons, MenandrosCoin.jpg), masked and amber-graded locally (covers/art_ep34_menander_coin.jpg), embedded as base64; HTML hosted via Adobe CC upload (urn:aaid:sc:AP:13cd2fcf-cc69-4651-b507-d35f63151d57). No Adobe Stock licence used.",
-    "35": "urn:aaid:sc:AP:6a176e53-e8a0-429c-9dc3-8d21fe376848 p1 main \"KANISHKA / THE GREAT\" (Hindi: कनिष्क महान: शक और कुषाण), p2 alt \"NOMADS / TO KINGS\" (Hindi: चीन की सीमा से गंगा तक). JPGs covers/ep35_cover.jpg, covers/ep35_cover_alt.jpg. Express link: https://new.express.adobe.com/id/urn:aaid:sc:AP:6a176e53-e8a0-429c-9dc3-8d21fe376848 . HTML hosted via Adobe CC upload (urn:aaid:sc:AP:83416a3a-7e49-476d-826c-c6efae45a29c). No Adobe Stock licence used.",
-    "36": "urn:aaid:sc:AP:7a496fb5-9c67-4e84-b273-cfa33764ad56 p1 main \"LORDS OF / THE DECCAN\" (Hindi: सातवाहन: दक्कन के राजा), p2 alt \"SON OF / GAUTAMI\" (Hindi: गौतमीपुत्र सातकर्णी: सातवाहन). JPGs covers/ep36_cover.jpg, covers/ep36_cover_alt.jpg. Express link: https://new.express.adobe.com/id/urn:aaid:sc:AP:7a496fb5-9c67-4e84-b273-cfa33764ad56 . HTML hosted via Adobe CC upload (urn:aaid:sc:AP:5b8656e8-a1e0-4440-a3a5-30f61f38fbd7). No Adobe Stock licence used.",
-    "37": "urn:aaid:sc:AP:e01a0b2e-44ef-4de4-884b-1c903fb07f91 p1 main \"THREE / CROWNED KINGS\" (Hindi: संगम युग: चेर, चोल, पांड्य), p2 alt \"POETS AND / ROMAN GOLD\" (Hindi: संगम युग के कवि और राजा). JPGs covers/ep37_cover.jpg, covers/ep37_cover_alt.jpg. Express: https://new.express.adobe.com/id/urn:aaid:sc:AP:e01a0b2e-44ef-4de4-884b-1c903fb07f91 . HTML via Adobe CC upload (urn:aaid:sc:AP:9c32efd2-f82e-4024-9dba-6cb65647a34d). Adobe Stock 139529174 (free licence).",
-    "38": "urn:aaid:sc:AP:f78313c5-5a13-4620-9ae8-49eb52f0781b p1 main \"THE JAIN KING / OF KALINGA\" (Hindi: खारवेल: कलिंग का जैन राजा), p2 alt \"17 LINES / IN STONE\" (Hindi: हाथीगुंफा अभिलेख का रहस्य). JPGs covers/ep38_cover.jpg, covers/ep38_cover_alt.jpg. Express link: https://new.express.adobe.com/id/urn:aaid:sc:AP:f78313c5-5a13-4620-9ae8-49eb52f0781b . HTML hosted via Adobe CC upload (urn:aaid:sc:AP:07b62a31-4024-4751-ad32-46a663ec88bb). No Adobe Stock licence used (Stock results for Udayagiri were all paid/core).",
-    "39": "urn:aaid:sc:AP:7916e287-ded4-4f9f-ad44-e67b20471d49 p1 main \"GOLD FOR / PEPPER\" (Hindi: रोम का सोना, भारत की मिर्च), p2 alt \"ROME'S / INDIA TRADE\" (Hindi: सिल्क रोड और रोमन व्यापार). JPGs covers/ep39_cover.jpg, covers/ep39_cover_alt.jpg. Express: https://new.express.adobe.com/id/urn:aaid:sc:AP:7916e287-ded4-4f9f-ad44-e67b20471d49 . HTML via Adobe CC upload (urn:aaid:sc:AP:b6e87d57-a18d-40ea-bf52-35182d311649). Adobe Stock 534487182 (free licence).",
-    "40": "urn:aaid:sc:AP:deef06ce-37b7-403f-b59d-0acff74ef5cd p1 main \"KING OF / KINGS\" (Hindi: महाराजाधिराज चंद्रगुप्त), p2 alt \"A ROYAL / MARRIAGE\" (Hindi: गुप्त साम्राज्य की शुरुआत). JPGs covers/ep40_cover.jpg, covers/ep40_cover_alt.jpg. Express: https://new.express.adobe.com/id/urn:aaid:sc:AP:deef06ce-37b7-403f-b59d-0acff74ef5cd . HTML via Adobe CC upload (urn:aaid:sc:AP:ae9c37e7-d25e-4ece-9be2-60eb171fe0c0). No Stock licence: art is the public-domain LACMA dinar of Chandragupta I and Kumaradevi."
-  },
-  "cover_art_source": "Adobe Stock (free, licensed) rendered via Adobe Express HTML import; Canva AI quota exhausted",
-  "cover_tool": {
-    "13": "Adobe (Stock + Express)",
-    "14": "Adobe (Stock + Express)",
-    "15": "Adobe (Stock + Express)",
-    "16": "Adobe (Stock + Express)",
-    "17": "Adobe (Stock + Express)",
-    "18": "Adobe (Stock + Express)",
-    "19": "Adobe (Stock + Express)",
-    "20": "Adobe (Stock + Express)",
-    "21": "Adobe (Stock + Express)",
-    "22": "Adobe (Stock + Express)",
-    "23": "Adobe (Stock + Express)",
-    "24": "Adobe (Stock + Express)",
-    "25": "Adobe (Stock + Express)",
-    "26": "Adobe (Stock + Express)",
-    "27": "Adobe (Stock + Express)",
-    "28": "Adobe (Stock + Express)",
-    "29": "Adobe (Stock + Express)",
-    "30": "Adobe (Express HTML import; art = CC0 Cleveland Museum of Art head, background darkened locally; Adobe Stock 764122188 licensed free but not used: European crown, wrong culture)",
-    "31": "Adobe (Stock + Express)",
-    "32": "Adobe (Express HTML import; art = public-domain Lion Capital photo graded locally)",
-    "33": "Adobe (Stock 364035296 + Express HTML import)",
-    "34": "Adobe (Express HTML import; art = public-domain Menander coin photo graded locally)",
-    "35": "Adobe (Express HTML import; art = public-domain Gandhara Buddha, Tokyo National Museum, graded locally)",
-    "36": "Adobe (Express HTML import; art = public-domain Karle chaitya lithograph, graded locally)",
-    "37": "Adobe (Stock 139529174 + Express HTML import, made 29 Dec run)",
-    "38": "Adobe (HTML -> Express -> download_design)",
-    "39": "Adobe (Stock + HTML -> Express)",
-    "40": "Adobe (HTML -> Express), public-domain art"
-  },
-  "episode_lengths": {
-    "13": "6:54",
-    "14": "6:41",
-    "15": "6:49",
-    "16": "6:37",
-    "17": "6:43",
-    "18": "6:56",
-    "19": "6:45",
-    "20": "6:31",
-    "21": "6:45",
-    "22": "6:53",
-    "23": "6:55",
-    "24": "6:39",
-    "25": "6:52",
-    "26": "6:31",
-    "27": "6:52",
-    "28": "6:47",
-    "29": "6:34",
-    "30": "6:39",
-    "31": "6:23",
-    "32": "6:59",
-    "33": "6:54",
-    "34": "6:48",
-    "35": "6:50",
-    "36": "6:48",
-    "37": "6:54 (YouTube 6:55); reel 2:05",
-    "38": "6:55; reel 2:15",
-    "39": "6:53; reel 2:16",
-    "40": "6:57; reel 2:10"
-  },
-  "cover_art_used": {
-    "13": "Met 49.40.1 Indus seal impression (public domain)",
-    "14": "AdobeStock 281849319 Mohenjo-daro ruins (free licence)",
-    "15": "AdobeStock 281683590 Harappa archaeological site (free licence)",
-    "16": "AdobeStock 572871895 yajna fire ritual (free licence)",
-    "17": "AdobeStock 162592506 Krishna-Arjuna bronze chariot, Brahma Sarovar, Kurukshetra (free licence)",
-    "18": "AdobeStock 373227696 blacksmith forging iron, sparks (free licence)",
-    "19": "AdobeStock 244000485 sadhu by the Ganga at sunrise, Varanasi (free licence)",
-    "20": "AdobeStock 483253599 Sanchi Stupa 1 East Gateway, royal elephant (free licence)",
-    "21": "AdobeStock 323352277 Nalanda Mahavihara ruins, Bihar (free licence)",
-    "22": "AdobeStock 581180001 meditating Buddha statue on dark background (free licence)",
-    "23": "AdobeStock 829438437 Jain tirthankara carvings, Badami Caves, Karnataka (free licence)",
-    "24": "AdobeStock 139081963 treasure chest with coins and lantern, dark background (free licence)",
-    "25": "AdobeStock 355736329 Persepolis Gate of All Nations silhouette at sunset (free licence)",
-    "26": "AdobeStock 255547406 elephant and mahout silhouette at sunset (free licence)",
-    "27": "AdobeStock 880850122 Ganga aarti lamp flame at night, Varanasi (free licence)",
-    "28": "AdobeStock 396072931 golden chess king with fallen silver king, dark background (free licence)",
-    "29": "AdobeStock 314116312 Greek (Spartan) bronze helmet, grunge background (free licence)",
-    "30": "Cleveland Museum of Art 1986.72, Male head possibly a Yaksha, 300s BCE (CC0), on near-black background",
-    "31": "AdobeStock 1899888938 Ashokan pillar with lion capital at Dhauli, Odisha (free licence), graded to near-black amber",
-    "32": "Sarnath Lion Capital, Catalogue of the Museum of Archaeology at Sarnath (public domain, Wikimedia Commons), amber-graded on near-black",
-    "33": "AdobeStock 364035296 The Great Sanchi Stupa with its gateway (free licence), sky darkened, amber-graded",
-    "34": "Menander I silver coin, British Museum photo (public domain, Wikimedia Commons), amber-graded on near-black",
-    "35": "Gandhara Buddha, Tokyo National Museum (public domain, Wikimedia Commons), amber-graded on near-black",
-    "36": "Entrance of the Great Chaitya Cave at Karli, 19th-c. lithograph (public domain, Wikimedia Commons), amber-graded on near-black",
-    "37": "AdobeStock 139529174 palm-leaf manuscript (free licence), amber-graded",
-    "38": "Manchapuri cave relief, Udayagiri (pre-1923 photo, public domain, Wikimedia Commons), amber-graded on near-black",
-    "39": "AdobeStock 534487182 Augustus aureus replica (free licence) cut out over the Ortelius Periplus map (public domain), amber-graded on near-black",
-    "40": "Public-domain gold dinar of Chandragupta I and Kumaradevi (LACMA M.77.55.15, Wikimedia Commons), cut out, amber glow over faint prashasti texture"
-  },
-  "specials": {
-    "sp01": {
-      "title": "11 Types of Megalithic Burials (Keeladi Museum panels)",
-      "video": "CbnfDUjovA4",
-      "short": "ldu8hfWPuQ4",
-      "status": "Short public 08:58 IST, video public 09:30 IST, 14 Dec 2026",
-      "length": "6:26",
-      "cover": "Adobe Express urn:aaid:sc:AP:840c8cee-16ec-4cbe-9c7a-d1a454a98d67 p1 \"11 TYPES OF / STONE GRAVES\" (chosen by Ujjwal), p2 alt \"GRAVES OF / GIANT STONES\"; AdobeStock 247986461 (dolmen, Salvatierra, Spain, free)",
-      "playlists": [
-        "stone_age"
-      ],
-      "upload_route": "Zapier upload_video (private), then videos.update to public",
-      "quiz_comment": "Ugygb-X83yU6iAD1Hgh4AaABAg",
-      "localizations": "en, hi, ta, te, bn, mr"
-    }
-  },
-  "trial_shorts": {
-    "started": "2026-12-22",
-    "slot": "13:00 IST",
-    "formats": [
-      "map",
-      "myth",
-      "object",
-      "rapid",
-      "hindi",
-      "era",
-      "story"
-    ],
-    "next_index": 0,
-    "log": []
-  },
-  "vidiq_quota_note": "vidIQ free plan: 3 YouTube uploads/day, resets 08:00 UTC (13:30 IST). 30 Dec window (from 13:30 IST): 0 used.",
-  "pd_images": {
-    "30": {
-      "episode": "9 image scenes (7 distinct images: Athenaeus page x3 incl. 2 highlighted, Kumrahar ASI 1912-13, Bulandi Bagh ASI 1926-27, Sarnath head (Commons), Yaksha head + punch-marked coin (Cleveland CC0)); 4 planned Commons images (satraps map, Masarh lion, Joppen map, Sanchi pillar 1913) fell back to animated scenes after Wikimedia 429s",
-      "short": "2 (Yaksha head CC0, Sarnath head PD) + 2 episode clips"
-    },
-    "31": {
-      "episode": "10 image scenes (9 distinct PD images, all Wikimedia Commons: Dhauli rock+elephant photo x2, Kumrahar ASI 1912-13, Girnar and Kalsi plates, Kandahar inscription, Jaugada rock photo, Dhauli Kalinga Edict plate (Cunningham 1877), Prinsep Brahmi table 1838, Sanchi drawing); empire map fell back to animated map",
-      "short": "2 PD images (Dhauli Kalinga Edict plate, Jaugada rock) + 1 episode map clip",
-      "fact_short": "Dhauli rock and elephant photo (2 beats)"
-    },
-    "32": {
-      "episode": "13 image scenes (12 distinct PD images, all Wikimedia Commons: Delhi-Topra Dhamma lipi x2 incl. highlight, Shahbazgarhi Kharosthi, Kandahar, Girnar 'Amtiyako' (highlight), Kalsi Greek kings, Lumbini 1896, Rummindei, Prinsep table, Devanampiya Piyadasi, Cunningham Sanchi lion pillar, Sarnath 1907, Lion Capital); Dhamek 1814 watercolour not downloaded (Wikimedia 429)",
-      "short": "4 PD images (Devanampiya Piyadasi, Kalsi Greek kings, Lumbini 1896, Delhi-Topra) via episode clips"
-    },
-    "33": {
-      "episode": 11,
-      "short": 3,
-      "sources": "Wikimedia Commons (incl. Freer Gallery CC0 photo)"
-    },
-    "34": {
-      "episode": "14 image scenes (14 distinct PD/CC0 images, all Wikimedia Commons)",
-      "short": "4 PD images via episode clips (Milinda illustration, Ptolemy map, Shinkot casket, Menander tetradrachm)"
-    },
-    "35": {
-      "episode": "14 image scenes (14 distinct PD/CC0 images: 12 Wikimedia Commons, 2 Cleveland Museum of Art CC0)",
-      "short": "4 PD images via episode clips (Noin-Ula textile, Chashtana coin, Surkh Kotal inscription, Gandhara Buddha)"
-    },
-    "36": {
-      "episode": "12 image scenes (12 distinct PD/CC0 images: 11 Wikimedia Commons, 1 Cleveland Museum of Art CC0)",
-      "short": "4 PD images via episode clips (Naneghat inscription, Nashik Cave 3 doorway, Gautamiputra coins, Pulumavi coin)"
-    },
-    "37": {
-      "episode": 4,
-      "short": 2,
-      "reel": 3,
-      "note": "Wikimedia 429 blocked most downloads",
-      "reel_posted": "sUtbmwCtAUw"
-    },
-    "38": "episode: 9 image scenes from 8 public-domain/CC0 Wikimedia Commons files (see episodes/ep38/media_credits.md); reel: 4 of them (Hathigumpha plate, coin, Manchapuri relief, Rani Gumpha plan)",
-    "39": {
-      "episode": "10 image scenes from 8 public-domain/CC0 images (6 Wikimedia Commons, 1 Art Institute of Chicago, 1 Cleveland Museum of Art); see episodes/ep39/media_credits.md",
-      "reel": "5 image scenes (Tiberius aureus x2, Ortelius Periplus map, Köhler pepper plate, Claudius aureus, Arikamedu)"
-    },
-    "40": {
-      "episode": "13 image scenes from 9 public-domain/CC0 images (8 Wikimedia Commons, 1 Cleveland Museum of Art); see episodes/ep40/media_credits.md",
-      "reel": "6 image scenes (Chandragupta-Kumaradevi dinar x3, Sri Gupta and Chandragupta inscription plates, Kumrahar ASI photo)"
-    }
-  },
-  "reels_posted": {
-    "37": "sUtbmwCtAUw (2-min mini-episode reel, 2:05, via Zapier 09:30 IST 30 Dec, right after the episode)",
-    "38": "XKnxB_LDYGs (2-min mini-episode reel, 2:15, via Zapier 21:30 IST 30 Dec, right after the episode)",
-    "39": "PVmG7W00raw (2-min mini-episode reel, 2:16, via Zapier 09:30 IST 31 Dec, right after the episode)",
-    "40": "lAnfeYpOsXs (2-min mini-episode reel, 2:10, via Zapier 21:30 IST 31 Dec, right after the episode)"
+  "8": [
+   "all_in_order",
+   "stone_age"
+  ],
+  "9": [
+   "all_in_order",
+   "indus_valley"
+  ],
+  "10": [
+   "all_in_order",
+   "indus_valley"
+  ],
+  "11": [
+   "all_in_order",
+   "indus_valley"
+  ],
+  "12": [
+   "all_in_order",
+   "indus_valley"
+  ],
+  "13": [
+   "all_in_order",
+   "indus_valley"
+  ],
+  "14": [
+   "all_in_order",
+   "indus_valley"
+  ],
+  "15": [
+   "all_in_order",
+   "indus_valley"
+  ],
+  "16": [
+   "all_in_order",
+   "vedic"
+  ],
+  "17": [
+   "all_in_order",
+   "vedic"
+  ],
+  "18": [
+   "all_in_order",
+   "vedic"
+  ],
+  "19": [
+   "all_in_order",
+   "vedic"
+  ],
+  "20": [
+   "all_in_order",
+   "vedic"
+  ],
+  "21": [
+   "all_in_order",
+   "vedic"
+  ],
+  "22": [
+   "all_in_order",
+   "vedic"
+  ],
+  "23": [
+   "all_in_order",
+   "vedic"
+  ],
+  "24": [
+   "PLY_QE-2Q_8yg",
+   "PLOsTTDj2b8HI"
+  ],
+  "25": [
+   "PLY_QE-2Q_8yg",
+   "PLOsTTDj2b8HI"
+  ],
+  "26": [
+   "PLY_QE-2Q_8yg",
+   "PLOsTTDj2b8HI"
+  ],
+  "27": [
+   "PLY_QE-2Q_8yg",
+   "PLOsTTDj2b8HI"
+  ],
+  "28": [
+   "PLY_QE-2Q_8yg",
+   "PLQvZRoGBGAx0"
+  ],
+  "29": [
+   "PLY_QE-2Q_8yg (all in order, position 28)",
+   "PLQvZRoGBGAx0 (Mauryas to Guptas)"
+  ],
+  "30": [
+   "PLY_QE-2Q_8yg (all in order, position 29)",
+   "PLQvZRoGBGAx0 (Mauryas to Guptas, position 2)"
+  ],
+  "31": [
+   "PLY_QE-2Q_8yg (all in order, pos 30)",
+   "PLQvZRoGBGAx0 (Mauryas to Guptas, pos 3)"
+  ],
+  "32": [
+   "PLY_QE-2Q_8yg (all in order, pos 31)",
+   "PLQvZRoGBGAx0 (Mauryas to Guptas, pos 4)"
+  ],
+  "33": [
+   "PLY_QE-2Q_8yg (all in order, pos 32)",
+   "PLQvZRoGBGAx0 (Mauryas to Guptas, pos 5)"
+  ],
+  "34": [
+   "PLY_QE-2Q_8yg (all in order, pos 33)",
+   "PLQvZRoGBGAx0 (Mauryas to Guptas, pos 6)"
+  ],
+  "35": [
+   "PLY_QE-2Q_8yg (all in order)",
+   "PLQvZRoGBGAx0 (Mauryas to Guptas)"
+  ],
+  "36": [
+   "PLY_QE-2Q_8yg",
+   "PLQvZRoGBGAx0"
+  ],
+  "37": [
+   "PLY_QE-2Q_8yg (all in order, pos 36)",
+   "PLQvZRoGBGAx0 (Mauryas to Guptas, roadmap era of Ep37)"
+  ],
+  "38": [
+   "PLY_QE-2Q_8yg (all in order, pos 37)",
+   "PLQvZRoGBGAx0 (Mauryas to Guptas, pos 10)"
+  ],
+  "39": "PLY_QE-2Q_8yg (All Episodes in Order, pos 38) + PLQvZRoGBGAx0 (Mauryas to Guptas, pos 11)",
+  "40": "all_in_order PLY_QE-2Q_8yg (pos 39) + mauryas_guptas PLQvZRoGBGAx0 (pos 12)",
+  "41": "all_in_order PLY_QE-2Q_8yg + mauryas_guptas PLQvZRoGBGAx0"
+ },
+ "thumbnail_template": "DAHdPY7mKxA",
+ "adobe_express_covers": {
+  "10": "urn:aaid:sc:AP:816b0e40-9c7e-4eb5-8cae-a679df2f77a9#p1 (AdobeStock 281849696)",
+  "11": "same doc p2 (AdobeStock 365761479)",
+  "12": "same doc p3 (AdobeStock 301744944)",
+  "13": "v2 (live, 12 Dec): urn:aaid:sc:AP:81888a60-4e19-4df3-a819-207e264f2c05 p1 main \"NO ONE CAN / READ THIS\" (https://to.adobe.com/RQy6zBHU), p2 alt \"CAN YOU / READ IT?\" (https://to.adobe.com/0COs1eMj). Art: Indus stamp-seal impression with script, The Met 49.40.1 (public domain), cropped, graded with Adobe image_apply_adjustments. v1 (replaced): urn:aaid:sc:AP:eabb2a89-... AdobeStock 1862401796 brick well.",
+  "14": "urn:aaid:sc:AP:ae76d588-20bd-43c0-baf1-da15120983e1 p1 main \"WHY THE INDUS / CITIES DIED\" (https://to.adobe.com/M94qL0b3), p2 alt \"WHAT KILLED / THESE CITIES?\" (https://to.adobe.com/DBkqyMo1). Art: AdobeStock 281849319 (Mohenjo-daro, free). Graded version (covers/art_ep14_AdobeStock_281849319_graded.jpg, Adobe image_apply_adjustments) failed to import into Express (image came through blank), so the ungraded cover is live.",
+  "15": "urn:aaid:sc:AP:0fac6983-6c0f-4ba1-aa07-7f6121a98077 p1 main \"THE WHOLE / INDUS STORY\" (https://to.adobe.com/VqAX7F15), p2 alt \"HOW MUCH DO / YOU KNOW?\" (https://to.adobe.com/vTiBLQtK). Art: AdobeStock 281683590 (Harappa site, free). Warm overlay 0.42. (First ungraded export urn:aaid:sc:AP:eedb25df-... not used.)",
+  "16": "urn:aaid:sc:AP:2b78d91a-bda1-4e1c-a515-2478b1560521 p1 main \"WHO WERE THE / VEDIC PEOPLE?\" (https://to.adobe.com/ZG0stExR), p2 alt \"INVASION OR / MIGRATION?\" (https://to.adobe.com/cqL4380X). Art: AdobeStock 572871895 (yajna fire, free), offset right, warm overlay 0.22.",
+  "17": "urn:aaid:sc:AP:26ad9e56-a288-4cd2-b3bd-d230471adab0 p1 main \"10 KINGS / VS 1 KING\" (https://to.adobe.com/0H4I6Ez0), p2 alt \"THE RIVER / DECIDED IT\" (https://to.adobe.com/apiWUEfN). Art: AdobeStock 162592506 (free), ungraded with warm overlay 0.45 + top fade (Adobe image_apply_adjustments failed: session token expiring; an ffmpeg-graded copy uploaded via GitHub URL came through blank in Express, urn:aaid:sc:AP:3be78383-... not used).",
+  "18": "urn:aaid:sc:AP:7680e42f-4731-4063-b61f-3efa14581c99 p1 main \"IRON AGE / KINGS\" (https://to.adobe.com/QXAS97R4), p2 alt \"TRIBES TO / KINGDOMS\" (https://to.adobe.com/hhS0pdYM). Art: AdobeStock 373227696 (hammer on glowing iron, free), ungraded, warm overlay 0.12. Stock presigned URL in the HTML imports fine (use it, not a GitHub URL).",
+  "19": "urn:aaid:sc:AP:ff813177-0f32-45bd-b3a4-091289f82192 p1 main \"WHAT COMES / AFTER DEATH?\" (https://to.adobe.com/sqXfxa2l), p2 alt \"WHO / AM I?\" (https://to.adobe.com/yEQqMJUg). Art: AdobeStock 244000485 (sadhu in saffron by the Ganga, Varanasi, free), ungraded, scaled 2050px wide at top -520, warm overlay 0.42.",
+  "20": "urn:aaid:sc:AP:c7a91577-348e-48f8-8d3d-01c335899d73 p1 main \"16 STATES, / 1 WINNER\" (https://to.adobe.com/ILDRRxbA), p2 alt \"ONE MAP, / 16 RIVALS\" (https://to.adobe.com/nVr2s3oJ). Art: AdobeStock 483253599, ungraded, 1680px wide at left 215 top -285 (right-hand figure cropped out), warm overlay rgba(140,66,0,0.30).",
+  "21": "urn:aaid:sc:AP:64cfa256-825b-4dc4-95e4-7dfeb8bbc4b2 p1 main \"FATHER VS / SON\" (https://to.adobe.com/FqMvB6tm), p2 alt \"HOW MAGADHA / WON\" (https://to.adobe.com/JNtZ4w4n). Art: AdobeStock 323352277 (Nalanda Mahavihara ruins, free), ungraded, 1300px wide at left 330 top -150, warm overlay rgba(140,66,0,0.38).",
+  "22": "urn:aaid:sc:AP:264f2cb4-3ac2-47b1-a9c8-52650ee3ac97 p1 main \"HE LEFT / EVERYTHING\" (https://to.adobe.com/XenWgiEV), p2 alt \"WHO WAS / THE BUDDHA?\" (https://to.adobe.com/QrOJwyTx). Art: AdobeStock 581180001 (meditating Buddha statue, free), ungraded, 1150px wide at left 420 top -40, warm overlay rgba(140,66,0,0.34).",
+  "23": "urn:aaid:sc:AP:c881cbef-26e7-400c-a46a-c050246418a6 p1 main \"THE GREAT / HERO\" (https://to.adobe.com/e9GuMYCg), p2 alt \"WHO WAS / MAHAVIRA?\" (https://to.adobe.com/KLhknJWz). Art: AdobeStock 829438437 (Badami Jain cave carvings, free), 1350px wide at left 150 top -20, warm overlay rgba(110,50,0,0.22). (AdobeStock 402580162 Ranakpur also licensed free but not used: tourist in frame.)",
+  "24": "urn:aaid:sc:AP:b9d365e4-d684-423f-bf36-2c01f6be1c7e p1 main \"THE BARBER / KING?\" (https://to.adobe.com/jjVkzAVM), p2 alt \"TOO BIG FOR / ALEXANDER?\" (https://to.adobe.com/Hbcx8UbJ). Art: AdobeStock 139081963 (treasure chest, coins and lantern on dark cloth, free), 1130px wide at left 300 top -20, warm overlay rgba(110,50,0,0.18).",
+  "25": "urn:aaid:sc:AP:0b1f80f7-37ca-4c6d-a169-596247a820b1 p1 main \"INDIA PAID / IN GOLD\" (Hindi: जब भारत ने फ़ारस को सोना दिया), p2 alt \"PERSIA RULED / INDIA?\" (Hindi: भारत में फ़ारस का राज?). JPGs committed as covers/ep25_cover.jpg and covers/ep25_cover_alt.jpg (download_design gave S3 links, no to.adobe.com short link this time). Art: AdobeStock 355736329 (Gate of All Nations, Persepolis, silhouetted at sunset, free), 1260px wide at left 240 top -120, warm overlay rgba(120,55,0,0.26).",
+  "26": "urn:aaid:sc:AP:d851a872-38d3-4b13-8617-c3be69daacf7 p1 main \"PORUS VS / ALEXANDER\" (Hindi: पोरस बनाम सिकंदर), p2 alt \"TREAT ME / LIKE A KING\" (Hindi: झेलम का महायुद्ध). JPGs committed as covers/ep26_cover.jpg and covers/ep26_cover_alt.jpg (download_design gave S3 links). Art: AdobeStock 255547406 (mahout on elephant silhouetted at sunset, free), 1200px wide at left 330 top -110, warm overlay rgba(30,10,0,0.30).",
+  "27": "urn:aaid:sc:AP:e38f98fb-8238-4c62-a473-69d7ec0489f6 p1 main \"VEDAS TO / MAGADHA\" (Hindi: वेदों से मगध तक), p2 alt \"16 STATES, / ONE WINNER\" (Hindi: 16 महाजनपद, एक विजेता). JPGs committed as covers/ep27_cover.jpg and covers/ep27_cover_alt.jpg (download_design gave S3 links; thumbnail set from the raw GitHub copy of the Adobe export). Art: AdobeStock 880850122, 1350px wide at left 300 top -110, warm overlay rgba(40,16,0,0.18).",
+  "28": "urn:aaid:sc:AP:b9de5cef-a630-4b0b-8c67-0538b5fc28da p1 main \"CHANAKYA'S / MASTER MOVE\" (Hindi: चाणक्य की चाल), p2 alt \"THE KING / MAKER\" (Hindi: नंदों का अंत). JPGs covers/ep28_cover.jpg, covers/ep28_cover_alt.jpg. Art: AdobeStock 396072931 (golden chess king, free) at left 650 top 100 width 1622, seam gradient; CSS transform (mirror) is dropped by the Express importer and raw.githubusercontent images do not import.",
+  "29": "urn:aaid:sc:AP:cad473bc-b456-444d-bd98-3b0a0e6ec0af p1 main \"500 ELEPHANTS / FOR A FRONTIER\" (Hindi: 500 हाथी, एक संधि), p2 alt \"A GREEK IN / PATALIPUTRA\" (Hindi: मेगस्थनीज़ की इंडिका). JPGs covers/ep29_cover.jpg, covers/ep29_cover_alt.jpg. Art: AdobeStock 314116312 (Spartan/Greek bronze helmet on grunge background, free) at left 560 top -70 width 1400 with seam gradient, warm overlay rgba(90,42,4,0.30). A data-processed copy uploaded to CC (at.adobe.com link) did NOT import; the Stock S3 URL did.",
+  "30": "urn:aaid:sc:AP:137ac185-a552-4a5a-a7d9-0db4ba864eea p1 main \"FORGOTTEN / EMPEROR\" (Hindi: भूला हुआ मौर्य सम्राट), p2 alt \"SLAYER OF / ENEMIES\" (Hindi: अमित्रघात बिन्दुसार). JPGs covers/ep30_cover.jpg, covers/ep30_cover_alt.jpg. Express link: https://new.express.adobe.com/id/urn:aaid:sc:AP:137ac185-a552-4a5a-a7d9-0db4ba864eea . HTML hosted via Adobe CC upload (asset_initialize/finalize -> at.adobe.com URL) because base64 HTML could not be passed inline.",
+  "31": "urn:aaid:sc:AP:8db48177-1f9c-4346-a026-140a70a05cd8 p1 main \"THE WAR HE / REGRETTED\" (Hindi: कलिंग का पछतावा), p2 alt \"100,000 / DEAD\" (Hindi: एक लाख मौतें, एक पछतावा). JPGs covers/ep31_cover.jpg, covers/ep31_cover_alt.jpg. Express link: https://new.express.adobe.com/id/urn:aaid:sc:AP:8db48177-1f9c-4346-a026-140a70a05cd8 . Art: AdobeStock 1899888938 (Ashokan pillar replica at Dhauli, free), sky darkened and amber-graded locally, embedded as base64; HTML hosted via Adobe CC upload.",
+  "32": "urn:aaid:sc:AP:059ec46a-56c6-4c1c-be99-4a24acb95fc5 p1 main \"WHAT WAS / DHAMMA?\" (Hindi: अशोक का धम्म क्या था?), p2 alt \"HIS RULES / IN STONE\" (Hindi: पत्थर पर लिखे शिलालेख). JPGs covers/ep32_cover.jpg, covers/ep32_cover_alt.jpg. Express link: https://new.express.adobe.com/id/urn:aaid:sc:AP:059ec46a-56c6-4c1c-be99-4a24acb95fc5 . Art: public-domain Sarnath Lion Capital photo (Sarnath Museum catalogue, Wikimedia Commons), masked and amber-graded locally (covers/art_ep32_lioncap_graded.jpg); no Adobe Stock photo licensed (free Stock results were a lion-pillar replica too close to Ep31's cover, or wrong period). HTML hosted via Adobe CC upload.",
+  "33": "urn:aaid:sc:AP:da23fa51-ce1c-4420-ad26-99940097b914 p1 main \"WHO ENDED / THE MAURYAS?\" (Hindi: मौर्य साम्राज्य का अंत), p2 alt \"MURDER AT / THE PARADE\" (Hindi: परेड में राजा की हत्या). JPGs covers/ep33_cover.jpg, covers/ep33_cover_alt.jpg. Express link: https://new.express.adobe.com/id/urn:aaid:sc:AP:da23fa51-ce1c-4420-ad26-99940097b914 . Art: AdobeStock 364035296 (Great Sanchi Stupa, free licence), sky darkened and amber-graded locally (covers/art_ep33_sanchi_graded.jpg), embedded as base64; HTML hosted via Adobe CC upload.",
+  "34": "urn:aaid:sc:AP:fcc5aaea-7fce-46e4-af08-3f7b68eff211 p1 main \"GREEK KING, / BUDDHIST?\" (Hindi: यूनानी राजा मिनांडर (मिलिंद)), p2 alt \"INDIA’S / GREEK KINGS\" (Hindi: हिंद-यूनानी और मिनांडर). JPGs covers/ep34_cover.jpg, covers/ep34_cover_alt.jpg. Express link: https://new.express.adobe.com/id/urn:aaid:sc:AP:fcc5aaea-7fce-46e4-af08-3f7b68eff211 . Art: public-domain British Museum Menander I coin photo (Wikimedia Commons, MenandrosCoin.jpg), masked and amber-graded locally (covers/art_ep34_menander_coin.jpg), embedded as base64; HTML hosted via Adobe CC upload (urn:aaid:sc:AP:13cd2fcf-cc69-4651-b507-d35f63151d57). No Adobe Stock licence used.",
+  "35": "urn:aaid:sc:AP:6a176e53-e8a0-429c-9dc3-8d21fe376848 p1 main \"KANISHKA / THE GREAT\" (Hindi: कनिष्क महान: शक और कुषाण), p2 alt \"NOMADS / TO KINGS\" (Hindi: चीन की सीमा से गंगा तक). JPGs covers/ep35_cover.jpg, covers/ep35_cover_alt.jpg. Express link: https://new.express.adobe.com/id/urn:aaid:sc:AP:6a176e53-e8a0-429c-9dc3-8d21fe376848 . HTML hosted via Adobe CC upload (urn:aaid:sc:AP:83416a3a-7e49-476d-826c-c6efae45a29c). No Adobe Stock licence used.",
+  "36": "urn:aaid:sc:AP:7a496fb5-9c67-4e84-b273-cfa33764ad56 p1 main \"LORDS OF / THE DECCAN\" (Hindi: सातवाहन: दक्कन के राजा), p2 alt \"SON OF / GAUTAMI\" (Hindi: गौतमीपुत्र सातकर्णी: सातवाहन). JPGs covers/ep36_cover.jpg, covers/ep36_cover_alt.jpg. Express link: https://new.express.adobe.com/id/urn:aaid:sc:AP:7a496fb5-9c67-4e84-b273-cfa33764ad56 . HTML hosted via Adobe CC upload (urn:aaid:sc:AP:5b8656e8-a1e0-4440-a3a5-30f61f38fbd7). No Adobe Stock licence used.",
+  "37": "urn:aaid:sc:AP:e01a0b2e-44ef-4de4-884b-1c903fb07f91 p1 main \"THREE / CROWNED KINGS\" (Hindi: संगम युग: चेर, चोल, पांड्य), p2 alt \"POETS AND / ROMAN GOLD\" (Hindi: संगम युग के कवि और राजा). JPGs covers/ep37_cover.jpg, covers/ep37_cover_alt.jpg. Express: https://new.express.adobe.com/id/urn:aaid:sc:AP:e01a0b2e-44ef-4de4-884b-1c903fb07f91 . HTML via Adobe CC upload (urn:aaid:sc:AP:9c32efd2-f82e-4024-9dba-6cb65647a34d). Adobe Stock 139529174 (free licence).",
+  "38": "urn:aaid:sc:AP:f78313c5-5a13-4620-9ae8-49eb52f0781b p1 main \"THE JAIN KING / OF KALINGA\" (Hindi: खारवेल: कलिंग का जैन राजा), p2 alt \"17 LINES / IN STONE\" (Hindi: हाथीगुंफा अभिलेख का रहस्य). JPGs covers/ep38_cover.jpg, covers/ep38_cover_alt.jpg. Express link: https://new.express.adobe.com/id/urn:aaid:sc:AP:f78313c5-5a13-4620-9ae8-49eb52f0781b . HTML hosted via Adobe CC upload (urn:aaid:sc:AP:07b62a31-4024-4751-ad32-46a663ec88bb). No Adobe Stock licence used (Stock results for Udayagiri were all paid/core).",
+  "39": "urn:aaid:sc:AP:7916e287-ded4-4f9f-ad44-e67b20471d49 p1 main \"GOLD FOR / PEPPER\" (Hindi: रोम का सोना, भारत की मिर्च), p2 alt \"ROME'S / INDIA TRADE\" (Hindi: सिल्क रोड और रोमन व्यापार). JPGs covers/ep39_cover.jpg, covers/ep39_cover_alt.jpg. Express: https://new.express.adobe.com/id/urn:aaid:sc:AP:7916e287-ded4-4f9f-ad44-e67b20471d49 . HTML via Adobe CC upload (urn:aaid:sc:AP:b6e87d57-a18d-40ea-bf52-35182d311649). Adobe Stock 534487182 (free licence).",
+  "40": "urn:aaid:sc:AP:deef06ce-37b7-403f-b59d-0acff74ef5cd p1 main \"KING OF / KINGS\" (Hindi: महाराजाधिराज चंद्रगुप्त), p2 alt \"A ROYAL / MARRIAGE\" (Hindi: गुप्त साम्राज्य की शुरुआत). JPGs covers/ep40_cover.jpg, covers/ep40_cover_alt.jpg. Express: https://new.express.adobe.com/id/urn:aaid:sc:AP:deef06ce-37b7-403f-b59d-0acff74ef5cd . HTML via Adobe CC upload (urn:aaid:sc:AP:ae9c37e7-d25e-4ece-9be2-60eb171fe0c0). No Stock licence: art is the public-domain LACMA dinar of Chandragupta I and Kumaradevi.",
+  "41": "urn:aaid:sc:AP:2179739c-a856-467f-b057-a67b0578f5dc p1 main \"HE CAPTURED / 12 KINGS\" (Hindi: समुद्रगुप्त के अभियान), p2 alt \"INDIA'S / NAPOLEON?\" (Hindi: इलाहाबाद स्तंभ का रहस्य). JPGs covers/ep41_cover.jpg, covers/ep41_cover_alt.jpg. Express: https://new.express.adobe.com/id/urn:aaid:sc:AP:2179739c-a856-467f-b057-a67b0578f5dc . HTML via Adobe CC upload (urn:aaid:sc:AP:ea1a2a14-060b-4022-8d7a-cbf6d813ae26). No Stock licence (Stock results for the Allahabad pillar were wrong-period or paid): art is the public-domain 1870 photograph of the Allahabad pillar."
+ },
+ "cover_art_source": "Adobe Stock (free, licensed) rendered via Adobe Express HTML import; Canva AI quota exhausted",
+ "cover_tool": {
+  "13": "Adobe (Stock + Express)",
+  "14": "Adobe (Stock + Express)",
+  "15": "Adobe (Stock + Express)",
+  "16": "Adobe (Stock + Express)",
+  "17": "Adobe (Stock + Express)",
+  "18": "Adobe (Stock + Express)",
+  "19": "Adobe (Stock + Express)",
+  "20": "Adobe (Stock + Express)",
+  "21": "Adobe (Stock + Express)",
+  "22": "Adobe (Stock + Express)",
+  "23": "Adobe (Stock + Express)",
+  "24": "Adobe (Stock + Express)",
+  "25": "Adobe (Stock + Express)",
+  "26": "Adobe (Stock + Express)",
+  "27": "Adobe (Stock + Express)",
+  "28": "Adobe (Stock + Express)",
+  "29": "Adobe (Stock + Express)",
+  "30": "Adobe (Express HTML import; art = CC0 Cleveland Museum of Art head, background darkened locally; Adobe Stock 764122188 licensed free but not used: European crown, wrong culture)",
+  "31": "Adobe (Stock + Express)",
+  "32": "Adobe (Express HTML import; art = public-domain Lion Capital photo graded locally)",
+  "33": "Adobe (Stock 364035296 + Express HTML import)",
+  "34": "Adobe (Express HTML import; art = public-domain Menander coin photo graded locally)",
+  "35": "Adobe (Express HTML import; art = public-domain Gandhara Buddha, Tokyo National Museum, graded locally)",
+  "36": "Adobe (Express HTML import; art = public-domain Karle chaitya lithograph, graded locally)",
+  "37": "Adobe (Stock 139529174 + Express HTML import, made 29 Dec run)",
+  "38": "Adobe (HTML -> Express -> download_design)",
+  "39": "Adobe (Stock + HTML -> Express)",
+  "40": "Adobe (HTML -> Express), public-domain art",
+  "41": "Adobe Express (HTML export); Canva not used"
+ },
+ "episode_lengths": {
+  "13": "6:54",
+  "14": "6:41",
+  "15": "6:49",
+  "16": "6:37",
+  "17": "6:43",
+  "18": "6:56",
+  "19": "6:45",
+  "20": "6:31",
+  "21": "6:45",
+  "22": "6:53",
+  "23": "6:55",
+  "24": "6:39",
+  "25": "6:52",
+  "26": "6:31",
+  "27": "6:52",
+  "28": "6:47",
+  "29": "6:34",
+  "30": "6:39",
+  "31": "6:23",
+  "32": "6:59",
+  "33": "6:54",
+  "34": "6:48",
+  "35": "6:50",
+  "36": "6:48",
+  "37": "6:54 (YouTube 6:55); reel 2:05",
+  "38": "6:55; reel 2:15",
+  "39": "6:53; reel 2:16",
+  "40": "6:57; reel 2:10",
+  "41": "6:58; reel 2:14"
+ },
+ "cover_art_used": {
+  "13": "Met 49.40.1 Indus seal impression (public domain)",
+  "14": "AdobeStock 281849319 Mohenjo-daro ruins (free licence)",
+  "15": "AdobeStock 281683590 Harappa archaeological site (free licence)",
+  "16": "AdobeStock 572871895 yajna fire ritual (free licence)",
+  "17": "AdobeStock 162592506 Krishna-Arjuna bronze chariot, Brahma Sarovar, Kurukshetra (free licence)",
+  "18": "AdobeStock 373227696 blacksmith forging iron, sparks (free licence)",
+  "19": "AdobeStock 244000485 sadhu by the Ganga at sunrise, Varanasi (free licence)",
+  "20": "AdobeStock 483253599 Sanchi Stupa 1 East Gateway, royal elephant (free licence)",
+  "21": "AdobeStock 323352277 Nalanda Mahavihara ruins, Bihar (free licence)",
+  "22": "AdobeStock 581180001 meditating Buddha statue on dark background (free licence)",
+  "23": "AdobeStock 829438437 Jain tirthankara carvings, Badami Caves, Karnataka (free licence)",
+  "24": "AdobeStock 139081963 treasure chest with coins and lantern, dark background (free licence)",
+  "25": "AdobeStock 355736329 Persepolis Gate of All Nations silhouette at sunset (free licence)",
+  "26": "AdobeStock 255547406 elephant and mahout silhouette at sunset (free licence)",
+  "27": "AdobeStock 880850122 Ganga aarti lamp flame at night, Varanasi (free licence)",
+  "28": "AdobeStock 396072931 golden chess king with fallen silver king, dark background (free licence)",
+  "29": "AdobeStock 314116312 Greek (Spartan) bronze helmet, grunge background (free licence)",
+  "30": "Cleveland Museum of Art 1986.72, Male head possibly a Yaksha, 300s BCE (CC0), on near-black background",
+  "31": "AdobeStock 1899888938 Ashokan pillar with lion capital at Dhauli, Odisha (free licence), graded to near-black amber",
+  "32": "Sarnath Lion Capital, Catalogue of the Museum of Archaeology at Sarnath (public domain, Wikimedia Commons), amber-graded on near-black",
+  "33": "AdobeStock 364035296 The Great Sanchi Stupa with its gateway (free licence), sky darkened, amber-graded",
+  "34": "Menander I silver coin, British Museum photo (public domain, Wikimedia Commons), amber-graded on near-black",
+  "35": "Gandhara Buddha, Tokyo National Museum (public domain, Wikimedia Commons), amber-graded on near-black",
+  "36": "Entrance of the Great Chaitya Cave at Karli, 19th-c. lithograph (public domain, Wikimedia Commons), amber-graded on near-black",
+  "37": "AdobeStock 139529174 palm-leaf manuscript (free licence), amber-graded",
+  "38": "Manchapuri cave relief, Udayagiri (pre-1923 photo, public domain, Wikimedia Commons), amber-graded on near-black",
+  "39": "AdobeStock 534487182 Augustus aureus replica (free licence) cut out over the Ortelius Periplus map (public domain), amber-graded on near-black",
+  "40": "Public-domain gold dinar of Chandragupta I and Kumaradevi (LACMA M.77.55.15, Wikimedia Commons), cut out, amber glow over faint prashasti texture",
+  "41": "Ashoka pillar, Allahabad, 1870 photograph (public domain, Wikimedia Commons), sky replaced with dark amber glow, duotone amber grade on near-black"
+ },
+ "specials": {
+  "sp01": {
+   "title": "11 Types of Megalithic Burials (Keeladi Museum panels)",
+   "video": "CbnfDUjovA4",
+   "short": "ldu8hfWPuQ4",
+   "status": "Short public 08:58 IST, video public 09:30 IST, 14 Dec 2026",
+   "length": "6:26",
+   "cover": "Adobe Express urn:aaid:sc:AP:840c8cee-16ec-4cbe-9c7a-d1a454a98d67 p1 \"11 TYPES OF / STONE GRAVES\" (chosen by Ujjwal), p2 alt \"GRAVES OF / GIANT STONES\"; AdobeStock 247986461 (dolmen, Salvatierra, Spain, free)",
+   "playlists": [
+    "stone_age"
+   ],
+   "upload_route": "Zapier upload_video (private), then videos.update to public",
+   "quiz_comment": "Ugygb-X83yU6iAD1Hgh4AaABAg",
+   "localizations": "en, hi, ta, te, bn, mr"
   }
+ },
+ "trial_shorts": {
+  "started": "2026-12-22",
+  "slot": "13:00 IST",
+  "formats": [
+   "map",
+   "myth",
+   "object",
+   "rapid",
+   "hindi",
+   "era",
+   "story"
+  ],
+  "next_index": 0,
+  "log": []
+ },
+ "vidiq_quota_note": "vidIQ free plan: 3 YouTube uploads/day, resets 08:00 UTC (13:30 IST). 30 Dec window (from 13:30 IST): 0 used.",
+ "pd_images": {
+  "30": {
+   "episode": "9 image scenes (7 distinct images: Athenaeus page x3 incl. 2 highlighted, Kumrahar ASI 1912-13, Bulandi Bagh ASI 1926-27, Sarnath head (Commons), Yaksha head + punch-marked coin (Cleveland CC0)); 4 planned Commons images (satraps map, Masarh lion, Joppen map, Sanchi pillar 1913) fell back to animated scenes after Wikimedia 429s",
+   "short": "2 (Yaksha head CC0, Sarnath head PD) + 2 episode clips"
+  },
+  "31": {
+   "episode": "10 image scenes (9 distinct PD images, all Wikimedia Commons: Dhauli rock+elephant photo x2, Kumrahar ASI 1912-13, Girnar and Kalsi plates, Kandahar inscription, Jaugada rock photo, Dhauli Kalinga Edict plate (Cunningham 1877), Prinsep Brahmi table 1838, Sanchi drawing); empire map fell back to animated map",
+   "short": "2 PD images (Dhauli Kalinga Edict plate, Jaugada rock) + 1 episode map clip",
+   "fact_short": "Dhauli rock and elephant photo (2 beats)"
+  },
+  "32": {
+   "episode": "13 image scenes (12 distinct PD images, all Wikimedia Commons: Delhi-Topra Dhamma lipi x2 incl. highlight, Shahbazgarhi Kharosthi, Kandahar, Girnar 'Amtiyako' (highlight), Kalsi Greek kings, Lumbini 1896, Rummindei, Prinsep table, Devanampiya Piyadasi, Cunningham Sanchi lion pillar, Sarnath 1907, Lion Capital); Dhamek 1814 watercolour not downloaded (Wikimedia 429)",
+   "short": "4 PD images (Devanampiya Piyadasi, Kalsi Greek kings, Lumbini 1896, Delhi-Topra) via episode clips"
+  },
+  "33": {
+   "episode": 11,
+   "short": 3,
+   "sources": "Wikimedia Commons (incl. Freer Gallery CC0 photo)"
+  },
+  "34": {
+   "episode": "14 image scenes (14 distinct PD/CC0 images, all Wikimedia Commons)",
+   "short": "4 PD images via episode clips (Milinda illustration, Ptolemy map, Shinkot casket, Menander tetradrachm)"
+  },
+  "35": {
+   "episode": "14 image scenes (14 distinct PD/CC0 images: 12 Wikimedia Commons, 2 Cleveland Museum of Art CC0)",
+   "short": "4 PD images via episode clips (Noin-Ula textile, Chashtana coin, Surkh Kotal inscription, Gandhara Buddha)"
+  },
+  "36": {
+   "episode": "12 image scenes (12 distinct PD/CC0 images: 11 Wikimedia Commons, 1 Cleveland Museum of Art CC0)",
+   "short": "4 PD images via episode clips (Naneghat inscription, Nashik Cave 3 doorway, Gautamiputra coins, Pulumavi coin)"
+  },
+  "37": {
+   "episode": 4,
+   "short": 2,
+   "reel": 3,
+   "note": "Wikimedia 429 blocked most downloads",
+   "reel_posted": "sUtbmwCtAUw"
+  },
+  "38": "episode: 9 image scenes from 8 public-domain/CC0 Wikimedia Commons files (see episodes/ep38/media_credits.md); reel: 4 of them (Hathigumpha plate, coin, Manchapuri relief, Rani Gumpha plan)",
+  "39": {
+   "episode": "10 image scenes from 8 public-domain/CC0 images (6 Wikimedia Commons, 1 Art Institute of Chicago, 1 Cleveland Museum of Art); see episodes/ep39/media_credits.md",
+   "reel": "5 image scenes (Tiberius aureus x2, Ortelius Periplus map, Köhler pepper plate, Claudius aureus, Arikamedu)"
+  },
+  "40": {
+   "episode": "13 image scenes from 9 public-domain/CC0 images (8 Wikimedia Commons, 1 Cleveland Museum of Art); see episodes/ep40/media_credits.md",
+   "reel": "6 image scenes (Chandragupta-Kumaradevi dinar x3, Sri Gupta and Chandragupta inscription plates, Kumrahar ASI photo)"
+  },
+  "41": {
+   "episode": "12 image scenes from 11 public-domain/CC0 Wikimedia Commons images; see episodes/ep41/media_credits.md",
+   "reel": "5 image scenes (Allahabad pillar 1870, prashasti plate, Tiefenthaler drawing, Daivaputra detail, Eran inscription)"
+  }
+ },
+ "reels_posted": {
+  "37": "sUtbmwCtAUw (2-min mini-episode reel, 2:05, via Zapier 09:30 IST 30 Dec, right after the episode)",
+  "38": "XKnxB_LDYGs (2-min mini-episode reel, 2:15, via Zapier 21:30 IST 30 Dec, right after the episode)",
+  "39": "PVmG7W00raw (2-min mini-episode reel, 2:16, via Zapier 09:30 IST 31 Dec, right after the episode)",
+  "40": "lAnfeYpOsXs (2-min mini-episode reel, 2:10, via Zapier 21:30 IST 31 Dec, right after the episode)",
+  "41": "QmMDk6urXi8 (2-min mini-episode reel, 2:14, via Zapier 09:30 IST 1 Jan, right after the episode)"
+ }
 }
