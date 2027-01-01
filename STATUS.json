@@ -44,7 +44,8 @@
   "38": "kB2-D2E4ivA",
   "39": "UyIQzKQaX5A",
   "40": "0uTSYnJDxmE",
-  "41": "nY0e7t0CaJU"
+  "41": "nY0e7t0CaJU",
+  "42": "j2wbhDyUjOM"
  },
  "built_not_posted": {},
  "shorts_posted": {
@@ -147,7 +148,8 @@
   "38": "UgwZUHgijZBlpZLHImN4AaABAg",
   "39": "UgzE6SdvfswbGuczeqJ4AaABAg",
   "40": "UgyHOgkism8-YprUYBN4AaABAg",
-  "41": "UgyKn2AWvtPVjHX1QUF4AaABAg"
+  "41": "UgyKn2AWvtPVjHX1QUF4AaABAg",
+  "42": "UgwZv6ZYLgH_pCz0V-R4AaABAg"
  },
  "playlists": {
   "all_in_order": "PLY_QE-2Q_8yg",
@@ -168,9 +170,9 @@
  },
  "replied_comments": [],
  "last_run": {
-  "slot": "09:30 IST 1 Jan 2027",
-  "result": "Built and published Ep41 Samudragupta's Campaigns (nY0e7t0CaJU, 6:58) + 2-min mini-episode reel (QmMDk6urXi8, 2:14) together via Zapier at 09:30. Thumbnail, localizations, quiz comment, reel link, playlists done. No new viewer comments, 0 replies. Research limited: web page fetches (Wikipedia, Britannica, NCERT PDF) timed out waiting for approval; script kept to standard textbook facts, see episodes/ep41/sources.md. Next run (21:30 IST 1 Jan) builds Ep42 Chandragupta II Vikramaditya and Fa-Hien.",
-  "upload_route": "Zapier (both)"
+  "slot": "21:30 IST 1 Jan 2027",
+  "result": "Built and published Ep42 Chandragupta II and Fa-Hien (j2wbhDyUjOM, 6:51) + 2-min reel (KJeWZC7-NLA, 2:14) together via vidIQ at ~21:42 IST after Zapier upload was throttled twice. Thumbnail, localizations, quiz comment, reel link, playlists done via Zapier. No new viewer comments, 0 replies. Research from Wikipedia (raw pages fetched from the shell) + Legge 1886 on Internet Archive. Next run (09:30 IST 2 Jan) builds Ep43 The Golden Age: Aryabhata, Kalidasa, Nalanda.",
+  "upload_route": "vidIQ (both), Zapier throttled"
  },
  "in_progress": {},
  "upload_routes": {
@@ -209,7 +211,8 @@
   "38": "Episode + reel via Zapier upload_video at 21:30 IST (no throttling); thumbnail (raw GitHub covers/ep38_cover.jpg, Adobe Express export), snippet + localizations (hi/ta/te/bn/mr), quiz comment, reel link and playlists via Zapier API requests.",
   "39": "Episode + reel via Zapier upload_video at 09:30 IST (no throttling; first episode try refused \"invalid video keywords\" = tags over 500 chars, retried with fewer tags). Thumbnail (raw GitHub covers/ep39_cover.jpg, Adobe export), snippet + localizations (hi/ta/te/bn/mr, localize/ep39.json), quiz comment, reel link and playlists via Zapier API requests.",
   "40": "Episode 0uTSYnJDxmE + reel lAnfeYpOsXs via Zapier upload_video at 21:30 IST (first try, no throttling). Thumbnail (raw GitHub covers/ep40_cover.jpg, Adobe Express export), snippet + localizations (hi/ta/te/bn/mr, localize/ep40.json; reel link added), quiz comment, playlists via Zapier API requests.",
-  "41": "Episode nY0e7t0CaJU + reel QmMDk6urXi8 via Zapier upload_video at 09:30 IST (first try, no throttling). Thumbnail (raw GitHub covers/ep41_cover.jpg, Adobe Express export), snippet + localizations (hi/ta/te/bn/mr, localize/ep41.json; reel link added), quiz comment, playlists via Zapier API requests."
+  "41": "Episode nY0e7t0CaJU + reel QmMDk6urXi8 via Zapier upload_video at 09:30 IST (first try, no throttling). Thumbnail (raw GitHub covers/ep41_cover.jpg, Adobe Express export), snippet + localizations (hi/ta/te/bn/mr, localize/ep41.json; reel link added), quiz comment, playlists via Zapier API requests.",
+  "42": "Zapier upload_video throttled at 21:30 IST and again at 21:41 (retry). Episode j2wbhDyUjOM + reel KJeWZC7-NLA published via vidIQ (drafts 1e9c3594…, 9b908328…), 21:42 IST. Thumbnail (raw GitHub covers/ep42_cover.jpg), snippet + localizations (hi/ta/te/bn/mr, localize/ep42.json; reel link added), quiz comment, playlists via Zapier API requests."
  },
  "playlist_additions": {
   "7": [
@@ -342,7 +345,8 @@
   ],
   "39": "PLY_QE-2Q_8yg (All Episodes in Order, pos 38) + PLQvZRoGBGAx0 (Mauryas to Guptas, pos 11)",
   "40": "all_in_order PLY_QE-2Q_8yg (pos 39) + mauryas_guptas PLQvZRoGBGAx0 (pos 12)",
-  "41": "all_in_order PLY_QE-2Q_8yg + mauryas_guptas PLQvZRoGBGAx0"
+  "41": "all_in_order PLY_QE-2Q_8yg + mauryas_guptas PLQvZRoGBGAx0",
+  "42": "all_in_order PLY_QE-2Q_8yg + mauryas_guptas PLQvZRoGBGAx0"
  },
  "thumbnail_template": "DAHdPY7mKxA",
  "adobe_express_covers": {
@@ -377,7 +381,8 @@
   "38": "urn:aaid:sc:AP:f78313c5-5a13-4620-9ae8-49eb52f0781b p1 main \"THE JAIN KING / OF KALINGA\" (Hindi: खारवेल: कलिंग का जैन राजा), p2 alt \"17 LINES / IN STONE\" (Hindi: हाथीगुंफा अभिलेख का रहस्य). JPGs covers/ep38_cover.jpg, covers/ep38_cover_alt.jpg. Express link: https://new.express.adobe.com/id/urn:aaid:sc:AP:f78313c5-5a13-4620-9ae8-49eb52f0781b . HTML hosted via Adobe CC upload (urn:aaid:sc:AP:07b62a31-4024-4751-ad32-46a663ec88bb). No Adobe Stock licence used (Stock results for Udayagiri were all paid/core).",
   "39": "urn:aaid:sc:AP:7916e287-ded4-4f9f-ad44-e67b20471d49 p1 main \"GOLD FOR / PEPPER\" (Hindi: रोम का सोना, भारत की मिर्च), p2 alt \"ROME'S / INDIA TRADE\" (Hindi: सिल्क रोड और रोमन व्यापार). JPGs covers/ep39_cover.jpg, covers/ep39_cover_alt.jpg. Express: https://new.express.adobe.com/id/urn:aaid:sc:AP:7916e287-ded4-4f9f-ad44-e67b20471d49 . HTML via Adobe CC upload (urn:aaid:sc:AP:b6e87d57-a18d-40ea-bf52-35182d311649). Adobe Stock 534487182 (free licence).",
   "40": "urn:aaid:sc:AP:deef06ce-37b7-403f-b59d-0acff74ef5cd p1 main \"KING OF / KINGS\" (Hindi: महाराजाधिराज चंद्रगुप्त), p2 alt \"A ROYAL / MARRIAGE\" (Hindi: गुप्त साम्राज्य की शुरुआत). JPGs covers/ep40_cover.jpg, covers/ep40_cover_alt.jpg. Express: https://new.express.adobe.com/id/urn:aaid:sc:AP:deef06ce-37b7-403f-b59d-0acff74ef5cd . HTML via Adobe CC upload (urn:aaid:sc:AP:ae9c37e7-d25e-4ece-9be2-60eb171fe0c0). No Stock licence: art is the public-domain LACMA dinar of Chandragupta I and Kumaradevi.",
-  "41": "urn:aaid:sc:AP:2179739c-a856-467f-b057-a67b0578f5dc p1 main \"HE CAPTURED / 12 KINGS\" (Hindi: समुद्रगुप्त के अभियान), p2 alt \"INDIA'S / NAPOLEON?\" (Hindi: इलाहाबाद स्तंभ का रहस्य). JPGs covers/ep41_cover.jpg, covers/ep41_cover_alt.jpg. Express: https://new.express.adobe.com/id/urn:aaid:sc:AP:2179739c-a856-467f-b057-a67b0578f5dc . HTML via Adobe CC upload (urn:aaid:sc:AP:ea1a2a14-060b-4022-8d7a-cbf6d813ae26). No Stock licence (Stock results for the Allahabad pillar were wrong-period or paid): art is the public-domain 1870 photograph of the Allahabad pillar."
+  "41": "urn:aaid:sc:AP:2179739c-a856-467f-b057-a67b0578f5dc p1 main \"HE CAPTURED / 12 KINGS\" (Hindi: समुद्रगुप्त के अभियान), p2 alt \"INDIA'S / NAPOLEON?\" (Hindi: इलाहाबाद स्तंभ का रहस्य). JPGs covers/ep41_cover.jpg, covers/ep41_cover_alt.jpg. Express: https://new.express.adobe.com/id/urn:aaid:sc:AP:2179739c-a856-467f-b057-a67b0578f5dc . HTML via Adobe CC upload (urn:aaid:sc:AP:ea1a2a14-060b-4022-8d7a-cbf6d813ae26). No Stock licence (Stock results for the Allahabad pillar were wrong-period or paid): art is the public-domain 1870 photograph of the Allahabad pillar.",
+  "42": "urn:aaid:sc:AP:f31086a9-e7ff-4bde-ad66-7d3614cf5a1d p1 main \"1600 YEARS, / NO RUST\" (Hindi: विक्रमादित्य का लौह स्तंभ), p2 alt \"THE REAL / VIKRAMADITYA\" (Hindi: चंद्रगुप्त द्वितीय और फ़ाहियान). JPGs covers/ep42_cover.jpg, covers/ep42_cover_alt.jpg. Express: https://new.express.adobe.com/id/urn:aaid:sc:AP:f31086a9-e7ff-4bde-ad66-7d3614cf5a1d . HTML via Adobe CC upload (urn:aaid:sc:AP:34bc585b-20c3-4ee4-ad5c-7545596c9675)."
  },
  "cover_art_source": "Adobe Stock (free, licensed) rendered via Adobe Express HTML import; Canva AI quota exhausted",
  "cover_tool": {
@@ -409,7 +414,8 @@
   "38": "Adobe (HTML -> Express -> download_design)",
   "39": "Adobe (Stock + HTML -> Express)",
   "40": "Adobe (HTML -> Express), public-domain art",
-  "41": "Adobe Express (HTML export); Canva not used"
+  "41": "Adobe Express (HTML export); Canva not used",
+  "42": "Adobe Express (HTML export); Canva not used"
  },
  "episode_lengths": {
   "13": "6:54",
@@ -440,7 +446,8 @@
   "38": "6:55; reel 2:15",
   "39": "6:53; reel 2:16",
   "40": "6:57; reel 2:10",
-  "41": "6:58; reel 2:14"
+  "41": "6:58; reel 2:14",
+  "42": "6:51; reel 2:14"
  },
  "cover_art_used": {
   "13": "Met 49.40.1 Indus seal impression (public domain)",
@@ -471,7 +478,8 @@
   "38": "Manchapuri cave relief, Udayagiri (pre-1923 photo, public domain, Wikimedia Commons), amber-graded on near-black",
   "39": "AdobeStock 534487182 Augustus aureus replica (free licence) cut out over the Ortelius Periplus map (public domain), amber-graded on near-black",
   "40": "Public-domain gold dinar of Chandragupta I and Kumaradevi (LACMA M.77.55.15, Wikimedia Commons), cut out, amber glow over faint prashasti texture",
-  "41": "Ashoka pillar, Allahabad, 1870 photograph (public domain, Wikimedia Commons), sky replaced with dark amber glow, duotone amber grade on near-black"
+  "41": "Ashoka pillar, Allahabad, 1870 photograph (public domain, Wikimedia Commons), sky replaced with dark amber glow, duotone amber grade on near-black",
+  "42": "Iron Pillar, Delhi (public-domain photo, Wikimedia Commons), amber duotone on near-black; no free Adobe Stock photo of the pillar/Udayagiri (only paid core licences), so no Stock licence used"
  },
  "specials": {
   "sp01": {
@@ -504,7 +512,7 @@
   "next_index": 0,
   "log": []
  },
- "vidiq_quota_note": "vidIQ free plan: 3 YouTube uploads/day, resets 08:00 UTC (13:30 IST). 30 Dec window (from 13:30 IST): 0 used.",
+ "vidiq_quota_note": "vidIQ free plan: 3 YouTube uploads/day, resets 08:00 UTC (13:30 IST). 1 Jan window (from 13:30 IST): 2 used (Ep42 + reel at 16:12 UTC), 1 left until 08:00 UTC 2 Jan.",
  "pd_images": {
   "30": {
    "episode": "9 image scenes (7 distinct images: Athenaeus page x3 incl. 2 highlighted, Kumrahar ASI 1912-13, Bulandi Bagh ASI 1926-27, Sarnath head (Commons), Yaksha head + punch-marked coin (Cleveland CC0)); 4 planned Commons images (satraps map, Masarh lion, Joppen map, Sanchi pillar 1913) fell back to animated scenes after Wikimedia 429s",
@@ -555,6 +563,10 @@
   "41": {
    "episode": "12 image scenes from 11 public-domain/CC0 Wikimedia Commons images; see episodes/ep41/media_credits.md",
    "reel": "5 image scenes (Allahabad pillar 1870, prashasti plate, Tiefenthaler drawing, Daivaputra detail, Eran inscription)"
+  },
+  "42": {
+   "episode": "11 image scenes from 9 public-domain/CC0 images (Legge 1886 pp. 42/43/79 via Internet Archive; CMA coin; Wikimedia Commons coins, Iron Pillar, Chandra detail, Gupta map); see episodes/ep42/media_credits.md",
+   "reel": "6 image scenes (Legge p.42, archer coin, Iron Pillar, Chandra on pillar, Legge pp. 79 and 43)"
   }
  },
  "reels_posted": {
@@ -562,7 +574,8 @@
   "38": "XKnxB_LDYGs (2-min mini-episode reel, 2:15, via Zapier 21:30 IST 30 Dec, right after the episode)",
   "39": "PVmG7W00raw (2-min mini-episode reel, 2:16, via Zapier 09:30 IST 31 Dec, right after the episode)",
   "40": "lAnfeYpOsXs (2-min mini-episode reel, 2:10, via Zapier 21:30 IST 31 Dec, right after the episode)",
-  "41": "QmMDk6urXi8 (2-min mini-episode reel, 2:14, via Zapier 09:30 IST 1 Jan, right after the episode)"
+  "41": "QmMDk6urXi8 (2-min mini-episode reel, 2:14, via Zapier 09:30 IST 1 Jan, right after the episode)",
+  "42": "KJeWZC7-NLA (2-min mini-episode reel, 2:14, via vidIQ 21:42 IST 1 Jan, right after the episode)"
  },
  "follow_trials": {
   "requested": "Ujjwal, 1 Jan 2027: upload trial reels that ask viewers to follow (chose: series trailer + fact-and-follow teasers, 5, public now)",
