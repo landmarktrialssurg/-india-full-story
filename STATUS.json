@@ -45,33 +45,10 @@
   "39": "UyIQzKQaX5A",
   "40": "0uTSYnJDxmE",
   "41": "nY0e7t0CaJU",
-  "42": "j2wbhDyUjOM"
+  "42": "j2wbhDyUjOM",
+  "43": "uthKQJ0EV2E"
  },
- "built_not_posted": {
-  "43": {
-   "episode": "episodes/ep43/ep43.mp4 (6:54)",
-   "reel": "shorts/Reel_ep43_mini_episode.mp4 (2:09)",
-   "title": "Aryabhata, Kalidasa & Nalanda: India's Golden Age under the Guptas | India: The Full Story Ep 43",
-   "reel_title": "India's Golden Age in 2 Minutes: Aryabhata, Kalidasa & Nalanda #Shorts",
-   "text": "episodes/ep43/yt.json + Ep43_YouTube_text.txt; localize/ep43.json",
-   "vidiq_drafts": {
-    "episode": {
-     "postId": "bfab0280-6070-4c6b-900c-ea3a5c750d9c",
-     "revision": "c211adfd",
-     "uploadId": "244c0506-85f5-4f87-91c9-08031bb1377b"
-    },
-    "reel": {
-     "postId": "f1b52963-6360-499a-a7e5-1e2669ec270c",
-     "revision": "27079f69",
-     "uploadId": "a7cde333-9e45-4737-b499-29a6d9ba8a42"
-    }
-   },
-   "why": "09:30 IST 2 Jan: Zapier upload_video throttled at 04:00 UTC and again at 04:10 UTC (retry); vidIQ had only 1 upload left until 08:00 UTC (2 used for Ep42 pair), so the pair was not started. Publish BOTH together next run (vidIQ drafts ready, or Zapier).",
-   "todo_after_publish": "thumbnail covers/ep43_cover.jpg; localizations localize/ep43.json (+ reel link line); quiz comment (yt.json quiz); reel description: replace the \"Full episode\" line with the episode link (the vidIQ reel draft has a placeholder line); add \"🎬 2-minute version\" to episode description; playlists all_in_order PLY_QE-2Q_8yg + mauryas_guptas PLQvZRoGBGAx0.",
-   "quiz_answers": "1 B 3.1416; 2 C Kumaragupta I; 3 A Aihole",
-   "hindi_reel": "shorts/Reel_ep43_mini_episode_hi.mp4 (2:27), title \"स्वर्ण युग 2 मिनट में: आर्यभट, कालिदास और नालंदा #Shorts\""
-  }
- },
+ "built_not_posted": {},
  "shorts_posted": {
   "series": "4ihpePKfhUs",
   "ep1": "kK5Y0L2xWIg",
@@ -173,7 +150,8 @@
   "39": "UgzE6SdvfswbGuczeqJ4AaABAg",
   "40": "UgyHOgkism8-YprUYBN4AaABAg",
   "41": "UgyKn2AWvtPVjHX1QUF4AaABAg",
-  "42": "UgwZv6ZYLgH_pCz0V-R4AaABAg"
+  "42": "UgwZv6ZYLgH_pCz0V-R4AaABAg",
+  "43": "UgyDdBk4ghdCXSr1PmN4AaABAg"
  },
  "playlists": {
   "all_in_order": "PLY_QE-2Q_8yg",
@@ -194,9 +172,9 @@
  },
  "replied_comments": [],
  "last_run": {
-  "slot": "09:30 IST 2 Jan 2027",
-  "result": "Built Ep43 The Golden Age: Aryabhata, Kalidasa, Nalanda (6:54) + 2-min reel (2:09), Adobe covers. NOT published: Zapier throttled twice, vidIQ had only 1 upload left, so the pair waits as vidIQ drafts (built_not_posted.43). No new viewer comments, 0 replies. Next run (21:30 IST 2 Jan) must publish the Ep43 pair first, then build Ep44 The Huns and the fall of the Guptas.",
-  "upload_route": "none (Zapier throttled; vidIQ quota <2)"
+  "slot": "evening 2 Jan 2027 (one-off run fired 19:26 IST; usual evening slot skipped after the schedule change)",
+  "result": "Backlog rule: published the waiting Ep43 (Aryabhata, Kalidasa & Nalanda, 6:54) with its EN reel (2:09) and HI reel (2:27) at ~19:40 IST; Adobe cover set; localizations en/hi/ta/te/bn/mr; quiz comment; reel link comments; playlists All Episodes + Mauryas to Guptas. S01 special moves to the 3 Jan evening run; no carousel tonight (not a special). No new viewer comments, 0 replies.",
+  "upload_route": "vidIQ (Zapier upload_video throttled twice)"
  },
  "in_progress": {},
  "upload_routes": {
@@ -237,7 +215,7 @@
   "40": "Episode 0uTSYnJDxmE + reel lAnfeYpOsXs via Zapier upload_video at 21:30 IST (first try, no throttling). Thumbnail (raw GitHub covers/ep40_cover.jpg, Adobe Express export), snippet + localizations (hi/ta/te/bn/mr, localize/ep40.json; reel link added), quiz comment, playlists via Zapier API requests.",
   "41": "Episode nY0e7t0CaJU + reel QmMDk6urXi8 via Zapier upload_video at 09:30 IST (first try, no throttling). Thumbnail (raw GitHub covers/ep41_cover.jpg, Adobe Express export), snippet + localizations (hi/ta/te/bn/mr, localize/ep41.json; reel link added), quiz comment, playlists via Zapier API requests.",
   "42": "Zapier upload_video throttled at 21:30 IST and again at 21:41 (retry). Episode j2wbhDyUjOM + reel KJeWZC7-NLA published via vidIQ (drafts 1e9c3594…, 9b908328…), 21:42 IST. Thumbnail (raw GitHub covers/ep42_cover.jpg), snippet + localizations (hi/ta/te/bn/mr, localize/ep42.json; reel link added), quiz comment, playlists via Zapier API requests.",
-  "43": "NOT POSTED at 09:30 IST 2 Jan: Zapier upload_video throttled twice (04:00, 04:10 UTC); vidIQ 1 upload left (<2), so both left as vidIQ drafts (see built_not_posted.43)."
+  "43": "episode + EN reel + HI reel via vidIQ (Zapier upload_video throttled 19:27 and 19:38 IST); thumbnail, localizations (en, hi, ta, te, bn, mr), reel localizations, quiz comment, reel link comments, playlists via Zapier API requests"
  },
  "playlist_additions": {
   "7": [
@@ -371,7 +349,11 @@
   "39": "PLY_QE-2Q_8yg (All Episodes in Order, pos 38) + PLQvZRoGBGAx0 (Mauryas to Guptas, pos 11)",
   "40": "all_in_order PLY_QE-2Q_8yg (pos 39) + mauryas_guptas PLQvZRoGBGAx0 (pos 12)",
   "41": "all_in_order PLY_QE-2Q_8yg + mauryas_guptas PLQvZRoGBGAx0",
-  "42": "all_in_order PLY_QE-2Q_8yg + mauryas_guptas PLQvZRoGBGAx0"
+  "42": "all_in_order PLY_QE-2Q_8yg + mauryas_guptas PLQvZRoGBGAx0",
+  "43": [
+   "PLY_QE-2Q_8yg",
+   "PLQvZRoGBGAx0"
+  ]
  },
  "thumbnail_template": "DAHdPY7mKxA",
  "adobe_express_covers": {
@@ -477,7 +459,7 @@
   "40": "6:57; reel 2:10",
   "41": "6:58; reel 2:14",
   "42": "6:51; reel 2:14",
-  "43": "6:54; reel 2:09",
+  "43": "6:54",
   "44": "6:56; reel 2:10"
  },
  "cover_art_used": {
@@ -545,7 +527,7 @@
   "next_index": 0,
   "log": []
  },
- "vidiq_quota_note": "vidIQ free plan: 3 YouTube uploads/day, resets 08:00 UTC (13:30 IST). 1 Jan window (from 13:30 IST 1 Jan): 2 used (Ep42 + reel at 16:12 UTC), 1 left until 08:00 UTC 2 Jan. From 08:00 UTC 2 Jan: 3 available (Ep43 pair drafts waiting).",
+ "vidiq_quota_note": "vidIQ free plan: 3 YouTube uploads/day, resets 08:00 UTC (13:30 IST). 2 Jan window (from 08:00 UTC 2 Jan): 3 used (Ep43 + EN reel + HI reel, 14:09-14:11 UTC), 0 left until 08:00 UTC 3 Jan (so the 09:30 IST 3 Jan slot has NO vidIQ fallback).",
  "pd_images": {
   "30": {
    "episode": "9 image scenes (7 distinct images: Athenaeus page x3 incl. 2 highlighted, Kumrahar ASI 1912-13, Bulandi Bagh ASI 1926-27, Sarnath head (Commons), Yaksha head + punch-marked coin (Cleveland CC0)); 4 planned Commons images (satraps map, Masarh lion, Joppen map, Sanchi pillar 1913) fell back to animated scenes after Wikimedia 429s",
@@ -616,7 +598,8 @@
   "39": "PVmG7W00raw (2-min mini-episode reel, 2:16, via Zapier 09:30 IST 31 Dec, right after the episode)",
   "40": "lAnfeYpOsXs (2-min mini-episode reel, 2:10, via Zapier 21:30 IST 31 Dec, right after the episode)",
   "41": "QmMDk6urXi8 (2-min mini-episode reel, 2:14, via Zapier 09:30 IST 1 Jan, right after the episode)",
-  "42": "KJeWZC7-NLA (2-min mini-episode reel, 2:14, via vidIQ 21:42 IST 1 Jan, right after the episode)"
+  "42": "KJeWZC7-NLA (2-min mini-episode reel, 2:14, via vidIQ 21:42 IST 1 Jan, right after the episode)",
+  "43": "bpleepqrFPM (EN 2-min reel, 2:09) + m_RgOFp6VsY (HI reel, 2:27), via vidIQ 19:41 IST 2 Jan, right after the episode"
  },
  "follow_trials": {
   "requested": "Ujjwal, 1 Jan 2027: upload trial reels that ask viewers to follow (chose: series trailer + fact-and-follow teasers, 5, public now)",
@@ -651,5 +634,5 @@
   "done": "52 Shorts linked to their episodes (2 Jan 2027)"
  },
  "evening_specials": {},
- "daily_plan": "From 3 Jan 2027 (Ujjwal, 2 Jan): 09:30 IST routine roadmap episode + EN reel + HI reel; 21:30 IST special from SPECIALS.md (king or monument/temple, 6-9 min) + EN reel + HI reel. Tonight (21:30 IST 2 Jan) publishes the waiting Ep43 with its EN + HI reels; 3 Jan 09:30 = Ep44 (already built) + EN + HI reels; first special S01 on 3 Jan 21:30."
+ "daily_plan": "From 3 Jan 2027 (Ujjwal, 2 Jan): 09:30 IST routine roadmap episode + EN reel + HI reel; EVENING special from SPECIALS.md (reels 18:00, video 18:30 IST) + carousel ~19:00. 2 Jan evening (one-off run, fired 19:26 IST) published the waiting Ep43 pair (backlog rule). 3 Jan 09:30 = Ep44 (already built) + EN + HI reels; first special S01 Chandragupta Maurya on 3 Jan evening."
 }
