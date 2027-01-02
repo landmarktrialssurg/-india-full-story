@@ -634,5 +634,11 @@
   "note": "Built in Ujjwal's live chat on 2 Jan 2027 (he asked for the whole episode with slower Kaz-Studio-style scenes and as many public-domain images as possible). episodes/ep44/ep44.mp4 (6:56), shorts/Reel_ep44_mini_episode.mp4 (2:10), covers/ep44_cover.jpg + alt, yt.json, localize/ep44.json, captions, Hindi MP3 are ready: the scheduled run should only publish it (after the waiting Ep43 pair), not rebuild it.",
   "kaz_scenes": "8 code-drawn scenes in the Kaz Studio styles (map routes x3, motion cards x3, flat globe x2), pipeline/kaz_styles/ (kaz.js, kaz_render.js, ep44_kaz.py), overlaid on the episode at their narration lines.",
   "quiz_answers": "1 B Skandagupta; 2 B Sakala (Sialkot); 3 A Yashodharman"
+ },
+ "channel_banner": {
+  "set": "2 Jan 2027 (Ujjwal approved)",
+  "file": "brand/Banner_2560x1440.png (source brand/banner_2027.html, Adobe Express urn:aaid:sc:AP:fb70a17d-82c3-4b45-806a-f199f4c16287)",
+  "youtube_url": "https://yt3.googleusercontent.com/tkbvGbqaqkYysGItkAxrYyaxjwp1dILLCt1RGnAg9YxLIia828AUze8ZZFCoApNvJaJ6RX2MnA",
+  "how": "channelBanners.insert resumable session opened via Zapier code action (connection 02ae6a33...), bytes PUT from the workspace, then channels.update brandingSettings via Zapier raw request (title/description kept)"
  }
 }
