@@ -407,7 +407,8 @@
   "40": "urn:aaid:sc:AP:deef06ce-37b7-403f-b59d-0acff74ef5cd p1 main \"KING OF / KINGS\" (Hindi: महाराजाधिराज चंद्रगुप्त), p2 alt \"A ROYAL / MARRIAGE\" (Hindi: गुप्त साम्राज्य की शुरुआत). JPGs covers/ep40_cover.jpg, covers/ep40_cover_alt.jpg. Express: https://new.express.adobe.com/id/urn:aaid:sc:AP:deef06ce-37b7-403f-b59d-0acff74ef5cd . HTML via Adobe CC upload (urn:aaid:sc:AP:ae9c37e7-d25e-4ece-9be2-60eb171fe0c0). No Stock licence: art is the public-domain LACMA dinar of Chandragupta I and Kumaradevi.",
   "41": "urn:aaid:sc:AP:2179739c-a856-467f-b057-a67b0578f5dc p1 main \"HE CAPTURED / 12 KINGS\" (Hindi: समुद्रगुप्त के अभियान), p2 alt \"INDIA'S / NAPOLEON?\" (Hindi: इलाहाबाद स्तंभ का रहस्य). JPGs covers/ep41_cover.jpg, covers/ep41_cover_alt.jpg. Express: https://new.express.adobe.com/id/urn:aaid:sc:AP:2179739c-a856-467f-b057-a67b0578f5dc . HTML via Adobe CC upload (urn:aaid:sc:AP:ea1a2a14-060b-4022-8d7a-cbf6d813ae26). No Stock licence (Stock results for the Allahabad pillar were wrong-period or paid): art is the public-domain 1870 photograph of the Allahabad pillar.",
   "42": "urn:aaid:sc:AP:f31086a9-e7ff-4bde-ad66-7d3614cf5a1d p1 main \"1600 YEARS, / NO RUST\" (Hindi: विक्रमादित्य का लौह स्तंभ), p2 alt \"THE REAL / VIKRAMADITYA\" (Hindi: चंद्रगुप्त द्वितीय और फ़ाहियान). JPGs covers/ep42_cover.jpg, covers/ep42_cover_alt.jpg. Express: https://new.express.adobe.com/id/urn:aaid:sc:AP:f31086a9-e7ff-4bde-ad66-7d3614cf5a1d . HTML via Adobe CC upload (urn:aaid:sc:AP:34bc585b-20c3-4ee4-ad5c-7545596c9675).",
-  "43": "urn:aaid:sc:AP:923526c8-1fad-40fc-a7c2-41efee35dd9d p1 main \"INDIA'S / GOLDEN AGE?\" (Hindi: आर्यभट · कालिदास · नालंदा), p2 alt \"THE WORLD'S / FIRST CAMPUS?\" (Hindi: नालंदा और स्वर्ण युग). JPGs covers/ep43_cover.jpg, covers/ep43_cover_alt.jpg. Express: https://new.express.adobe.com/id/urn:aaid:sc:AP:923526c8-1fad-40fc-a7c2-41efee35dd9d . HTML via Adobe CC upload (urn:aaid:sc:AP:51f555e2-6ecc-4df8-8398-ca8655766b77)."
+  "43": "urn:aaid:sc:AP:923526c8-1fad-40fc-a7c2-41efee35dd9d p1 main \"INDIA'S / GOLDEN AGE?\" (Hindi: आर्यभट · कालिदास · नालंदा), p2 alt \"THE WORLD'S / FIRST CAMPUS?\" (Hindi: नालंदा और स्वर्ण युग). JPGs covers/ep43_cover.jpg, covers/ep43_cover_alt.jpg. Express: https://new.express.adobe.com/id/urn:aaid:sc:AP:923526c8-1fad-40fc-a7c2-41efee35dd9d . HTML via Adobe CC upload (urn:aaid:sc:AP:51f555e2-6ecc-4df8-8398-ca8655766b77).",
+  "44": "urn:aaid:sc:AP:fa07494f-ecac-4929-8176-77b872be2bee p1 main \"THE HUNS / BROKE AN EMPIRE\" (Hindi: हूण और गुप्तों का पतन), p2 alt \"A HUN KING / ON THE BOAR\" (Hindi: तोरमाण और एरण का वराह). JPGs covers/ep44_cover.jpg, covers/ep44_cover_alt.jpg. Express: https://new.express.adobe.com/id/urn:aaid:sc:AP:fa07494f-ecac-4929-8176-77b872be2bee . HTML via Adobe CC upload (urn:aaid:sc:AP:597108c5-6de8-4486-b5bd-f06e7f10821c)."
  },
  "cover_art_source": "Adobe Stock (free, licensed) rendered via Adobe Express HTML import; Canva AI quota exhausted",
  "cover_tool": {
@@ -441,7 +442,8 @@
   "40": "Adobe (HTML -> Express), public-domain art",
   "41": "Adobe Express (HTML export); Canva not used",
   "42": "Adobe Express (HTML export); Canva not used",
-  "43": "Adobe Express (HTML export); Canva not used"
+  "43": "Adobe Express (HTML export); Canva not used",
+  "44": "Adobe Express (HTML export); Canva not used"
  },
  "episode_lengths": {
   "13": "6:54",
@@ -474,7 +476,8 @@
   "40": "6:57; reel 2:10",
   "41": "6:58; reel 2:14",
   "42": "6:51; reel 2:14",
-  "43": "6:54; reel 2:09"
+  "43": "6:54; reel 2:09",
+  "44": "6:56; reel 2:10"
  },
  "cover_art_used": {
   "13": "Met 49.40.1 Indus seal impression (public domain)",
@@ -507,7 +510,8 @@
   "40": "Public-domain gold dinar of Chandragupta I and Kumaradevi (LACMA M.77.55.15, Wikimedia Commons), cut out, amber glow over faint prashasti texture",
   "41": "Ashoka pillar, Allahabad, 1870 photograph (public domain, Wikimedia Commons), sky replaced with dark amber glow, duotone amber grade on near-black",
   "42": "Iron Pillar, Delhi (public-domain photo, Wikimedia Commons), amber duotone on near-black; no free Adobe Stock photo of the pillar/Udayagiri (only paid core licences), so no Stock licence used",
-  "43": "Adobe Stock 323352277 (free licence) \"Nalanda University Ruin\", amber duotone grade on near-black"
+  "43": "Adobe Stock 323352277 (free licence) \"Nalanda University Ruin\", amber duotone grade on near-black",
+  "44": "Public-domain 1892 photo of the colossal Varaha at Eran (Wikimedia Commons), amber duotone; no Stock licence"
  },
  "specials": {
   "sp01": {
@@ -599,6 +603,10 @@
   "43": {
    "episode": "10 image scenes from 10 public-domain/CC0 images (Wikimedia Commons: satellite Aryabhata, Kalidasa illustration, 2 Ravi Varma Shakuntala paintings, Nepali palm-leaf cover, Padmapani Ajanta, Nalanda reconstruction, Nalanda manuscript, Cunningham map; CMA Gupta Buddha); see episodes/ep43/media_credits.md",
    "reel": "4 image scenes (satellite Aryabhata, Kalidasa illustration, Ravi Varma Shakuntala, Nalanda reconstruction)"
+  },
+  "44": {
+   "episode": "18 image scenes from 18 public-domain images (Wikimedia Commons); see episodes/ep44/media_credits.md",
+   "reel": "7 public-domain image scenes (Eran Varaha, Bhitari pillar, Bhitari inscription, Toramana title, Gwalior inscription, Xuanzang text, Sondani 1908, White Huns illustration among the cut lines) plus Kaz-style map/flat/cards scenes"
   }
  },
  "reels_posted": {
@@ -621,5 +629,10 @@
    "f3_ep38": "shorts/trial/Follow_f3_ep38.mp4 (0:29) — Zapier throttled twice (06:02 and 06:12 UTC); not sent via vidIQ (reserved for episodes)",
    "f4_ep33": "shorts/trial/Follow_f4_ep33.mp4 (0:27) — not tried after throttling; title \"The Day India's First Great Empire Fell in a Single Moment #Shorts\", links episode BplV3DJiR7g"
   }
+ },
+ "ep44_prebuilt": {
+  "note": "Built in Ujjwal's live chat on 2 Jan 2027 (he asked for the whole episode with slower Kaz-Studio-style scenes and as many public-domain images as possible). episodes/ep44/ep44.mp4 (6:56), shorts/Reel_ep44_mini_episode.mp4 (2:10), covers/ep44_cover.jpg + alt, yt.json, localize/ep44.json, captions, Hindi MP3 are ready: the scheduled run should only publish it (after the waiting Ep43 pair), not rebuild it.",
+  "kaz_scenes": "8 code-drawn scenes in the Kaz Studio styles (map routes x3, motion cards x3, flat globe x2), pipeline/kaz_styles/ (kaz.js, kaz_render.js, ep44_kaz.py), overlaid on the episode at their narration lines.",
+  "quiz_answers": "1 B Skandagupta; 2 B Sakala (Sialkot); 3 A Yashodharman"
  }
 }
