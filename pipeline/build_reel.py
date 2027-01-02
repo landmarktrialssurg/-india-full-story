@@ -3,7 +3,7 @@
 # frames each in the gold card over a blurred copy, adds header + bilingual caption, ends on a CTA still.
 import json, subprocess, sys, os, re
 spec = json.load(open(sys.argv[1])); OUT = sys.argv[2]
-seg = json.load(open(spec['segments'])); work = f"work_reel_{spec['ep']}"; os.makedirs(work, exist_ok=True)
+seg = json.load(open(spec['segments'])); work = f"work_reel_{spec['ep']}" + ('_hi' if spec.get('lang') == 'hi' else ''); os.makedirs(work, exist_ok=True)
 here = os.path.dirname(os.path.abspath(__file__))
 subprocess.run(['node', 'reel_text.mjs', os.path.abspath(sys.argv[1]), os.path.abspath(work)], cwd=here, check=True)
 def run(a): subprocess.run(['ffmpeg', '-y', '-loglevel', 'error'] + a, check=True)
@@ -12,11 +12,12 @@ FC = ("[0:v]crop=1920:860:0:110,split[a][b];[a]scale=-2:1920,crop=1080:1920,boxb
       "[bg][clr]overlay=40:560[v1];[1:v]format=rgba[tx];[v1][tx]overlay=0:0,fade=in:st=0:d=0.3,fade=out:st={fo}:d=0.3,format=yuv420p[v];"
       "[0:a]afade=t=in:d=0.15,afade=t=out:st={fo}:d=0.3[a]")
 parts = []
+LANG = spec.get('lang', 'en')  # 'hi' = Hindi reel: Hindi audio track (audio_hi, same timeline as the episode) + Hindi-first text
 for k, li in enumerate(spec['lines']):
-    s = seg[li]; a = s['start']; d = s['en']['dur'] + 0.35
+    s = seg[li]; a = s['start']; d = s[LANG]['dur'] + 0.35
     out = f'{work}/p{k}.mp4'
     run(['-ss', f'{a:.3f}', '-t', f'{d:.3f}', '-i', spec['video'], '-loop', '1', '-t', f'{d:.3f}', '-i', f'{work}/t{k}.png',
-         '-loop', '1', '-t', f'{d:.3f}', '-i', f'{work}/mask.png', '-filter_complex', FC.format(fo=f'{d-0.3:.2f}'),
+         '-loop', '1', '-t', f'{d:.3f}', '-i', f'{work}/mask.png'] + (['-ss', f'{a:.3f}', '-t', f'{d:.3f}', '-i', spec['audio_hi']] if LANG == 'hi' else []) + ['-filter_complex', (FC.replace('[0:a]', '[3:a]') if LANG == 'hi' else FC).format(fo=f'{d-0.3:.2f}'),
          '-map', '[v]', '-map', '[a]', '-r', '30', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-c:a', 'aac', '-ar', '48000', '-ac', '2', out])
     parts.append(out)
 # CTA: still of the title card + a voice line from the episode's end card if given
